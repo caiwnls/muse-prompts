@@ -11,7 +11,7 @@ Build a fullstack Space named MusePrompts / AI提示词画廊 from `prompts.json
 - Favorites view, empty states, mobile-first
 
 ## Data
-Load `prompts.json` (48 verified entries; source total 132). Allow adding entries in same schema.
+Load `prompts.json` (all 132 verified entries). Allow adding entries in same schema.
 
 ## Verify
 Search, topic/tag/type filters, copy, favorite persistence all work.
