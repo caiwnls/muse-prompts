@@ -1,0 +1,542 @@
+{
+  "source": "https://www.museaigen.com/zh/gallery",
+  "total_on_source": 132,
+  "extracted": 48,
+  "topics": [
+    "Portrait",
+    "Selfie Vlog",
+    "Cinematic",
+    "Fashion",
+    "Dance",
+    "Oriental Aesthetics",
+    "Winter Snow",
+    "Night",
+    "Creative Style"
+  ],
+  "note": "Metadata only; prompt texts not copied. Remaining items require paginated extraction.",
+  "prompts": [
+    {
+      "id": 1,
+      "title": "Nine-Second Dark-Room Selfie Grimaces",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Close-Up",
+        "Portrait"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Cozy Sofa Lazy Selfie Close-Up",
+      "type": "Image",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Winter Fitting-Room Mirror Selfie",
+      "type": "Image",
+      "ratio": "3:4",
+      "tags": [
+        "Portrait",
+        "Fashion",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Carpet Selfie Peace Gesture Close-Up",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cafe Selfie with Iced Latte",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Handheld",
+        "Portrait"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Side-Lying Peace Sign Selfie Close-Up on Rug",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Evening Bedroom Japanese CCD Retro Portrait",
+      "type": "Image",
+      "ratio": "3:4",
+      "tags": [
+        "Portrait",
+        "Retro",
+        "Close-Up"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Seoul First Snow Night Selfie Vlog",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Winter Snow",
+        "Night"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Cold Tone Midnight Selfie Vlog",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Night"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Windblown Lolita Close-Up Under Fairground Streetlamp",
+      "type": "Video",
+      "ratio": "4:3",
+      "tags": [
+        "Portrait",
+        "Close-Up",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Neon Street Tweed Selfie Video",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Nine-Tailed White Fox Bows to Red-Clad Swordswoman",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Cinematic",
+        "Oriental Aesthetics",
+        "Ancient Mythology"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Windblown Hair by the Pine: Three Gazes",
+      "type": "Video",
+      "ratio": "4:3",
+      "tags": [
+        "Cinematic",
+        "Portrait",
+        "Close-Up"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Overhead Portrait of Tattooed Woman on Leather Sofa",
+      "type": "Image",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Close-Up"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Luxury Dressing Room Mirror Selfie",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Cinematic"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Maid Twintail Bathtub Wink Video",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Kamakura Seaside Tram Station Girl Glances Back",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Cinematic",
+        "Handheld",
+        "Coast"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Swiss Snowy Night Drive POV",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Cinematic",
+        "Night",
+        "Winter Snow"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Breezy Handheld Portrait by Snowy Mountain Pine",
+      "type": "Video",
+      "ratio": "4:3",
+      "tags": [
+        "Winter Snow",
+        "Portrait",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Handheld",
+        "Selfie Vlog"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Beach Selfie Vlog Lip-Sync Reveal",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Coast",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Underground Garage Preppy Girl Hip-Hop Dance",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Dance",
+        "Handheld",
+        "Night"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Blue Hour Snow Mountain Cinematic Portrait",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Cinematic",
+        "Winter Snow",
+        "Portrait"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Ferris Wheel Couple Selfie",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Interactive"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Urban Girl Daily Vlog: Day in the Life",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Selfie Vlog",
+        "Handheld",
+        "Night"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Car Selfie Gentle Smile",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "China in a Drop of Ink",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Oriental Aesthetics",
+        "Creative Style"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Christmas Car Toe-Tap Fashion Video",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Fashion",
+        "Close-Up",
+        "Night"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Japanese Short-Hair Window Selfie Vlog",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Overhead Chin-Rest Selfie Micro-Expression Close-Up",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Handheld",
+        "Selfie Vlog"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Heiress-Style White Gown Try-On",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Late Night Bedtime Selfie",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Handheld",
+        "Selfie Vlog"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Mall Bestie Mirror Selfie Vlog",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Selfie Vlog",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Cool-Toned Dreamcore Girl Portrait",
+      "type": "Image",
+      "ratio": "1:1",
+      "tags": [
+        "Portrait",
+        "Handheld",
+        "Close-Up"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Golden Hour Hillside Walking Selfie Vlog",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Sunset",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Girl Looking Back by an Amusement Park Streetlamp",
+      "type": "Video",
+      "ratio": "4:3",
+      "tags": [
+        "Portrait",
+        "Close-Up",
+        "Cinematic"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Pajamas to Black Dress Hard-Cut Outfit Change",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Fashion",
+        "Creative Style"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Rooftop A Cappella: Snap to Sunrise",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Portrait",
+        "Creative Style",
+        "Hand Gestures"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Chaka Salt Lake FPV Red Train Chase",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Cinematic",
+        "Action"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Dim Room Handheld Selfie Timeline",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Snowfield White-Hat Portrait: Rack Focus & Turn",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Winter Snow",
+        "Close-Up"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Side-Lying Carpet Peace Sign Selfie Video",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Selfie Vlog",
+        "Hand Gestures",
+        "Portrait"
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Cyber Girlfriend: Night Stroll POV",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Boyfriend POV",
+        "Close-Up",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Seoul Restaurant Candlelight Selfie Vlog",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Selfie Vlog",
+        "Portrait",
+        "Night"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Lazy Candlelit Gaze on Hotel Bed",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Boyfriend POV",
+        "Close-Up",
+        "Handheld"
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Midnight Apartment Cold-Vibe Selfie",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Selfie Vlog",
+        "Night",
+        "Portrait"
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Cinematic Single Tear Extreme Close-Up in Snow",
+      "type": "Video",
+      "ratio": "16:9",
+      "tags": [
+        "Close-Up",
+        "Cinematic",
+        "Winter Snow"
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Blonde Updo Sequin Dress K-Pop High-Energy Dance",
+      "type": "Video",
+      "ratio": "9:16",
+      "tags": [
+        "Portrait",
+        "Dance",
+        "Action"
+      ]
+    }
+  ]
+}
