@@ -12,7 +12,9 @@ Send this repo link to your Muse / Codex / Gemini CLI and say: **“Read this sk
 
 ## 💖 Sponsors
 
-> Sponsor slot available — AI image/video tools welcome. Contact via GitHub Issues.
+> [Higgsfield](https://higgsfield.ai?fpr=jack-4655ea) — AI video generation. *Affiliate link.*
+
+More sponsor slots available — contact via GitHub Issues.
 
 ---
 
