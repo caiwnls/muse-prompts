@@ -17,20 +17,20 @@ AI prompts for aerial landscapes, city timelapses, natural wonders, and document
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#african-elder-documentary-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/african-elder-documentary-portrait.jpg" alt="African Elder Documentary Portrait Close-Up" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#african-elder-documentary-portrait">African Elder Documentary Portrait Close-Up</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/african-elder-documentary-portrait.jpg" alt="African Elder Documentary Portrait Close-Up" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait">African Elder Documentary Portrait Close-Up</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Cinematic #Film</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#african-elder-documentary-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>African humanities documentary photography: BBC/National Geographic-grade African documentary film. 85mm cinematic portrait prime lens, shallow depth of field. Close-up of a weathered elderly Ethiopian Black man's head; ultra-detailed skin texture, deep calm gaze, grizzled stubble, profound age wrinkles, with very subtle natural breathing and eye micro-movements. Background: slightly blurred traditional open-air African spice market and passersby under harsh sun. Side backlight outlines the facial contour, deep restrained shadows, low-saturation film grade, authentic film grain. 16:9 landscape, 10 seconds, locked-off camera with slight micro-shake, one continuous take; strictly no AI over-smoothing or plastic sheen, retain raw gritty documentary texture.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#chaka-salt-lake-fpv-red-train-chase"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/chaka-salt-lake-fpv-red-train-chase.jpg" alt="Chaka Salt Lake FPV Red Train Chase" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#chaka-salt-lake-fpv-red-train-chase">Chaka Salt Lake FPV Red Train Chase</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/chaka-salt-lake-fpv-red-train-chase.jpg" alt="Chaka Salt Lake FPV Red Train Chase" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase">Chaka Salt Lake FPV Red Train Chase</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Action</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#chaka-salt-lake-fpv-red-train-chase"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Authentic outdoor live-action texture, FPV drone with professional cinema action camera, first-person ultra-wide long-take tracking video, full 30s one-take, natural ultra-wide slight barrel distortion, realistic shutter motion blur and fine aerial perspective, no CG or plastic render feel.
@@ -51,10 +51,10 @@ Full 30s, silky stable transition from high-speed water skimming to high-altitud
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#swiss-snowy-night-drive-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="Swiss Snowy Night Drive POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#swiss-snowy-night-drive-pov">Swiss Snowy Night Drive POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="Swiss Snowy Night Drive POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov">Swiss Snowy Night Drive POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Night #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#swiss-snowy-night-drive-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Vertical 9:16, 31.4s, generated in four segments then stitched; cinematic live action, authentic photographic texture, no text or watermark. Theme: first-person snowy-night drive through Zermatt, Switzerland.
@@ -67,10 +67,10 @@ Segment 4: back to windshield POV, car leaves the village, streetlights bloom in
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-autumn-ginkgo-avenue-cycling"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="Late-Autumn Ginkgo Avenue Ride" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-autumn-ginkgo-avenue-cycling">Late-Autumn Ginkgo Avenue Ride</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="Late-Autumn Ginkgo Avenue Ride" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling">Late-Autumn Ginkgo Avenue Ride</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Handheld #Sunset</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-autumn-ginkgo-avenue-cycling"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a 10-second realistic cinematic video, 4:3 aspect ratio, normal speed, one natural continuous long take.
@@ -84,10 +84,10 @@ Avoid over-smoothed skin, exaggerated blur, oversaturation, stiff posing, slow m
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#tibetan-old-town-stone-path-black-yak"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="Tibetan Old Town Stone Path and Black Yak" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#tibetan-old-town-stone-path-black-yak">Tibetan Old Town Stone Path and Black Yak</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="Tibetan Old Town Stone Path and Black Yak" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak">Tibetan Old Town Stone Path and Black Yak</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Handheld</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#tibetan-old-town-stone-path-black-yak"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibetan Plateau ancient town built into the mountainside, flanked by weathered, time-worn Tibetan-style whitewashed single-story houses with dark wooden painted doors and windows; colorful wind-horse prayer flags hanging from the rooftops flutter gently in a light breeze. In the background, steep, towering snow-capped mountain peaks shrouded in overcast clouds. In the midground, a Tibetan villager wearing a traditional dark-brown chuba robe walks slowly away from the camera, deeper into the stone path, seen from behind; in the near foreground on the right, a sturdy, thick-coated black yak swishes its tail and wanders slowly. A slow handheld camera moves forward at a walking pace in a follow shot, with a natural breathing-like micro-shake. Authentic plateau overcast diffuse light, cool gray color grading, the air filled with real dust particles and diffuse reflection off the ancient stone slabs. 16:9 landscape, 10 seconds, single continuous take, strictly no gaudy highlights or AI plastic smoothness, hyper-realistic documentary texture.</pre>

@@ -17,10 +17,10 @@ AI video prompts for dance routines, stage performances, and dynamic action chor
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#vietnamese-drum-beat-upper-body-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="Vietnamese Drum Beat Upper-Body Dance" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#vietnamese-drum-beat-upper-body-dance">Vietnamese Drum Beat Upper-Body Dance</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="Vietnamese Drum Beat Upper-Body Dance" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance">Vietnamese Drum Beat Upper-Body Dance</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#vietnamese-drum-beat-upper-body-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>9:16 vertical, 10s, 24FPS, 140 BPM. Static eye-level smartphone camera, maintaining the first-frame half-body framing with one-fifth headroom, continuous single take.
@@ -51,20 +51,20 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#underground-garage-preppy-hiphop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="Underground Garage Preppy Girl Hip-Hop Dance" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#underground-garage-preppy-hiphop-dance">Underground Garage Preppy Girl Hip-Hop Dance</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="Underground Garage Preppy Girl Hip-Hop Dance" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance">Underground Garage Preppy Girl Hip-Hop Dance</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Dance #Handheld #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#underground-garage-preppy-hiphop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>A 24-year-old Chinese woman, short hair with blunt bangs, big eyes, playful look, light makeup, wearing a white shirt and dark blue pleated skirt in a preppy adult college style. Setting: underground parking garage at night, direct overhead lighting, yellow parking lines on the floor. Full-body medium shot, dancing hip-hop, starts moving immediately at 0s, 1x real-time speed throughout. Casual smartphone handheld footage: low quality, soft skin smoothing, matte non-oily skin, slight noise. Negative: influencer face, plastic skin, slow motion, distorted limbs.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#blonde-updo-sequin-dress-kpop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#blonde-updo-sequin-dress-kpop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>9:16 vertical, 10s, 24FPS, 138 BPM. Static eye-level smartphone camera, maintaining the first frame's half-body framing with one-fifth headroom, continuous single take.

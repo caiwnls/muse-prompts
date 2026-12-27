@@ -17,30 +17,30 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 黄昏街角小卖部" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store">1996 黄昏街角小卖部</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 黄昏街角小卖部" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store">1996 黄昏街角小卖部</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1996年中国小镇傍晚六点半，黄昏晚霞泛着暖橘与淡紫色。街角一间老式砖木结构小卖部，亮着温暖的白炽灯泡，敞开的木窗台上摆满玻璃糖果罐、老式玻璃瓶汽水、彩色零食袋。门口水泥地上放着一台老式白色冰柜，旁边是一棵大槐树和几把小马扎，远处巷子里有晚归行人的模糊背影和骑车剪影。浓郁的90年代中国市井烟火气，柯达Portra 400胶片色彩，柔和泛光，柔和颗粒感，电影级构图，9:16竖屏，画面中不要出现清晰的错乱汉字。舒缓的手持电影感微推镜头，从街角缓缓靠近暖黄灯光的小卖部窗口。门帘被傍晚微风轻轻吹动，门口灯泡周围有几只小飞虫绕光飞舞，远处巷子里有模糊的自行车剪影缓缓经过。氛围温暖宁静，怀旧老电影质感。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1994年夏夜的中国老式卧室，房间里没开主灯，只有一台老式大屁股彩色电视机散发着柔和的蓝白色微光，照亮半个房间。木板床上铺着泛红发亮的旧竹席和花布薄被，床头放着一盘正在燃烧的绿色蚊香，升起一缕细细的青烟。床尾地面放着一台老式绿色铁壳落地风扇，木窗敞开，白色纱帘微微鼓起，窗外是深蓝色的夏夜星空与远处的万家灯火。极具氛围感的复古胶片电影画面，低照度微颗粒质感，安静催泪，9:16竖屏。静止微摇镜头。绿色老式电风扇缓缓左右摇头吹风，白色纱帘随夜风轻柔起伏，床头绿色蚊香顶端红点微亮并缓缓升起细长青烟，老电视屏幕的光影在墙面微微闪烁变化。极致安静的夏夜氛围，无画面闪烁崩坏</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s 冬夜煤炉烤橘子与红薯" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines">1990s 冬夜煤炉烤橘子与红薯</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s 冬夜煤炉烤橘子与红薯" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines">1990s 冬夜煤炉烤橘子与红薯</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1990年代中国普通家庭的冬夜客厅，一盏暖黄色老式白炽灯低垂。前景是一个烧得通红的蜂窝煤炉，铁皮炉盘边缘烤着两个微微焦黄的橘子和一块烤红薯，炉上坐着一把旧铝水壶，壶嘴正冒出袅袅白烟。炉旁放着两张小木凳和一只印着红花的搪瓷茶缸。背景是贴着旧年画的石灰墙和挂着白霜的木格窗户，窗外是静谧的蓝调雪夜。温暖与寒冷的强烈光影对比，王家卫与是枝裕和混合电影质感，35mm胶片颗粒，极致写实，9:16竖屏。缓慢平稳的微距平推镜头。煤炉里的炭火微微明暗闪烁，铝水壶嘴里持续升起柔和的白雾热气，烤橘子表面泛起细微热油光泽，窗外隐约有细雪缓缓飘落。整体节奏舒缓治愈，保持胶片暖光氛围。</pre>
@@ -49,20 +49,20 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 老院井水冰镇西瓜" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon">1995 老院井水冰镇西瓜</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 老院井水冰镇西瓜" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon">1995 老院井水冰镇西瓜</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #童年校园</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1995年中国南方农村老家院子，夏日午后四点半的金色斜阳穿过葡萄架洒下斑驳光影。院子角落一口青石老水井旁，放着一个深蓝色搪瓷盆，清水里泡着半个切开的红瓤西瓜和两瓶玻璃瓶汽水，水珠挂在盆沿。旁边是一把泛黄的旧竹椅和一把蒲扇，红砖矮墙上爬满绿藤，墙角停着一辆老式二八大杠自行车。柯达胶片摄影风格，柔和自然光，轻微胶片颗粒，温暖怀旧色调，电影级景深，写实细节，9:16竖屏，无现代元素，无文字水印。固定微推镜头，镜头极其缓慢地向前推进。葡萄架的树叶随微风轻轻晃动，地面斑驳的树影缓缓摇曳，搪瓷盆里的井水泛起细微涟漪，阳光在水面闪烁，空气中漂浮着几粒金色尘埃。画面沉静、温暖、真实胶片质感，无大幅度镜头畸变。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 夏夜停电烛光写作业" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework">1999 夏夜停电烛光写作业</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 夏夜停电烛光写作业" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework">1999 夏夜停电烛光写作业</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国80、90后童年记忆，1999年夏夜，农村老屋突然停电后的房间内，整体画面漆黑，仅靠中心一豆温暖摇曳的烛光照亮，强烈的明暗对比，无对白，无配乐。一镜到底，特写缓慢拉至近景，无剪辑，无转场。
@@ -70,10 +70,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 冬夜拍打黑白电视调天线" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna">1994 冬夜拍打黑白电视调天线</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 冬夜拍打黑白电视调天线" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna">1994 冬夜拍打黑白电视调天线</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国农村家庭记忆，1994年冬夜，昏暗简陋的农村老屋堂屋，只有一盏昏黄的白炽灯泡和电视屏幕的冷光，无对白，无配乐。一镜到底，固定机位中景，无剪辑，无转场。
@@ -83,10 +83,10 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-father-bicycle-backseat-dusk.jpg" alt="1995 父亲二八大杠后座归途" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk">1995 父亲二八大杠后座归途</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-father-bicycle-backseat-dusk.jpg" alt="1995 父亲二八大杠后座归途" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk">1995 父亲二八大杠后座归途</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国童年记忆，1995年深秋初冬的傍晚，北方农村两侧种满枯黄白杨树的乡间土路，色调为苍凉怀旧的灰褐色与暮色蓝，无对白，无配乐。一镜到底，侧面平稳跟拍镜头，无剪辑，无转场。
@@ -94,10 +94,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1997-classroom-coal-stove-recess.jpg" alt="1997 冬日教室围炉烤红薯" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess">1997 冬日教室围炉烤红薯</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1997-classroom-coal-stove-recess.jpg" alt="1997 冬日教室围炉烤红薯" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess">1997 冬日教室围炉烤红薯</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国80、90后农村校园记忆，1997年寒冷的冬日课间，破旧的农村小学教室内部，色调为窗外冷灰光与炉火微弱暖光的冷暖交织，无对白，无配乐。一镜到底，镜头平稳缓慢推进，无剪辑，无转场。
@@ -105,10 +105,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2001-town-cassette-record-shop.jpg" alt="2001 小镇午后老音像店" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop">2001 小镇午后老音像店</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2001-town-cassette-record-shop.jpg" alt="2001 小镇午后老音像店" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop">2001 小镇午后老音像店</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #童年校园</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国小镇记忆，2001年阴冷的午后，乡镇街道旁的一家老旧音像店门口，色调为复古的冷灰与局部暖黄灯光对比，真实胶片颗粒感，无对白，无配乐。一镜到底，镜头缓慢横移，无剪辑，无转场。
@@ -118,10 +118,10 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2004-night-study-shared-mp3-earbuds.jpg" alt="2004 晚自习同桌共听 MP3" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds">2004 晚自习同桌共听 MP3</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2004-night-study-shared-mp3-earbuds.jpg" alt="2004 晚自习同桌共听 MP3" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds">2004 晚自习同桌共听 MP3</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国校园记忆，2004年冬夜，老旧的中学教室内，窗外天色全黑，教室内是偏冷惨白的日光灯管色调，无对白，无配乐。一镜到底，固定特写到中景镜头，无剪辑，无转场。
@@ -129,10 +129,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2002-retro-internet-cafe-night.jpg" alt="2002 乡镇昏暗网吧傍晚" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night">2002 乡镇昏暗网吧傍晚</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2002-retro-internet-cafe-night.jpg" alt="2002 乡镇昏暗网吧傍晚" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night">2002 乡镇昏暗网吧傍晚</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国90后青春记忆，2002年冬日傍晚，乡镇昏暗潮湿的地下黑网吧，整体色调为幽暗的青蓝色与屏幕冷光交织，无对白，无配乐。一镜到底，镜头在狭窄的过道中极其缓慢地向前推进，无剪辑，无转场。
@@ -140,10 +140,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1998-frosty-morning-walk-to-school.jpg" alt="1998 霜冻清晨独行上学路" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school">1998 霜冻清晨独行上学路</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1998-frosty-morning-walk-to-school.jpg" alt="1998 霜冻清晨独行上学路" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school">1998 霜冻清晨独行上学路</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国童年记忆，1998年北方冬日清晨，无边无际的农村田间土路，浓重的晨雾弥漫，整体色调为冷冽的灰蓝色，低饱和度，无对白，无配乐。一镜到底，镜头从背后缓慢跟随，无剪辑，无转场。
@@ -153,10 +153,10 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-boy-umbrella-snowy-schoolyard.jpg" alt="2000 雪晨撑破伞的小男孩" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard">2000 雪晨撑破伞的小男孩</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-boy-umbrella-snowy-schoolyard.jpg" alt="2000 雪晨撑破伞的小男孩" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard">2000 雪晨撑破伞的小男孩</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国童年记忆，2000年冬日清晨，中国农村小学校园内，雨夹雪，薄雾弥漫，整体色调为冷冷的蓝灰色，无对白，无配乐。
@@ -169,10 +169,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-rural-school-snow-sweeping.jpg" alt="2000 农村小学冬晨扫雪" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping">2000 农村小学冬晨扫雪</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-rural-school-snow-sweeping.jpg" alt="2000 农村小学冬晨扫雪" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping">2000 农村小学冬晨扫雪</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国80、90后童年记忆，2000年冬日清晨，中国北方农村小学。天空下着细小的雨夹雪，薄雾弥漫，整体色调为冷冽怀旧的蓝灰色，低饱和度，真实胶片颗粒感，无对白，无配乐。

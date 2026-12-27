@@ -17,20 +17,20 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#东方美学 #创意风格</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>国风短片《一滴墨里的中国》：一滴墨落在宣纸上，晕开千里江山。一轮明月化作青花瓷盘，盘中的锦鲤游过丝绸与刺绣，穿越人间烟火，最终化作金龙腾空。以水墨转场串联画面，尽显东方美学。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #东方美学 #上古神话</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>视频时长：10秒

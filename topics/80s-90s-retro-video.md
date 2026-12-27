@@ -17,30 +17,30 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 Dusk Corner Grocery Store" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store">1996 Dusk Corner Grocery Store</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 Dusk Corner Grocery Store" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store">1996 Dusk Corner Grocery Store</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Sunset</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1996-dusk-corner-grocery-store"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>6:30 PM at dusk in a small Chinese town in 1996, with warm orange and pale violet twilight clouds. On a street corner stands an old brick-and-wood neighborhood grocery store lit by a warm incandescent bulb; the open wooden windowsill is lined with glass candy jars, vintage glass soda bottles, and colorful snack packets. On the concrete outside sits an old white chest freezer beside a large pagoda tree and a few small folding stools, while blurred silhouettes of pedestrians and cyclists pass down the distant alley. Rich 1990s everyday Chinese street atmosphere, Kodak Portra 400 film colors, soft halation, gentle film grain, cinematic composition, 9:16 vertical, no garbled Chinese text. Slow, gentle handheld cinematic push-in moving from the street corner toward the warm glowing shop window. The doorway curtain sways softly in the evening breeze, tiny moths flutter around the porch light, and a blurred bicycle silhouette glides past in the alley. Warm, tranquil, nostalgic vintage film feel.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 Summer Night CRT TV &amp; Electric Fan" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan">1994 Summer Night CRT TV &amp; Electric Fan</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 Summer Night CRT TV &amp; Electric Fan" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan">1994 Summer Night CRT TV &amp; Electric Fan</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-summer-night-crt-tv-electric-fan"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>A 1994 summer night inside an old Chinese bedroom with the overhead light off, half the room softly illuminated by the cool blue-white glow of a bulky CRT color television. On the wooden bed lie a glossy reddish bamboo mat and a thin floral quilt; at the bedside, a burning green mosquito coil sends up a slender wisp of blue-gray smoke. At the foot of the bed stands a vintage green metal-cage floor fan; the wooden window is open with sheer white curtains billowing gently toward a deep-blue starry summer sky and distant city lights. Deeply atmospheric retro film cinematography, low-light fine grain, quiet and nostalgic, 9:16 vertical. Subtle static pan. The vintage green fan oscillates slowly side to side, sheer curtains lift softly in the night breeze, the glowing red tip of the mosquito coil trails thin smoke upward, and soft shifting television light flickers gently across the wall. Profoundly peaceful summer-night stillness with zero visual artifacts.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s Winter Night Coal Stove &amp; Roasted Tangerines" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines">1990s Winter Night Coal Stove &amp; Roasted Tangerines</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s Winter Night Coal Stove &amp; Roasted Tangerines" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines">1990s Winter Night Coal Stove &amp; Roasted Tangerines</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1990s-winter-night-coal-stove-tangerines"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>A 1990s ordinary Chinese family living room on a winter night under a low-hanging warm yellow incandescent bulb. In the foreground glows a red-hot honeycomb coal stove; two slightly charred tangerines and a roasted sweet potato sit along the iron rim while an old aluminum kettle steams softly on top. Beside the stove are two small wooden stools and an enamel mug printed with red flowers. In the background, limewashed walls with old New Year posters and a frost-rimmed wooden lattice window look out onto a quiet blue snowy night. Rich warm-versus-cool lighting contrast, blending Wong Kar-wai and Hirokazu Kore-eda cinematic mood, 35mm film grain, hyper-realistic, 9:16 vertical. Slow, steady macro tracking shot. Embers pulse softly inside the stove, gentle white steam curls from the kettle spout, roasted tangerine peels glisten lightly with warm oil, and fine snow drifts faintly outside the window. Calm, soothing rhythm with warm vintage film glow.</pre>
@@ -49,20 +49,20 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 Courtyard Well Chilled Watermelon" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon">1995 Courtyard Well Chilled Watermelon</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 Courtyard Well Chilled Watermelon" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon">1995 Courtyard Well Chilled Watermelon</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Childhood</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-courtyard-well-chilled-watermelon"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>4:30 PM on a summer afternoon in 1995 in a southern Chinese countryside family courtyard, golden late sunlight filtering through a grape arbor to cast dappled shadows. Beside an old bluestone well in the corner sits a deep-blue enamel basin filled with cool well water chilling half a sliced red watermelon and two glass soda bottles, water droplets clinging to the rim. Nearby are a yellowed bamboo chair and a palm-leaf fan; green vines climb the low red-brick wall where a vintage 28-inch black bicycle leans in the corner. Kodak film photography aesthetic, soft natural light, subtle film grain, warm nostalgic tones, cinematic depth of field, lifelike detail, 9:16 vertical, no modern objects, no text or watermarks. Static slow push-in camera gliding almost imperceptibly forward. Grape leaves sway gently in the breeze, dappled shadows drift across the ground, subtle ripples shimmer across the basin water, and a few golden dust motes float in the air. Quiet, warm, authentic film texture without lens distortion.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 Summer Blackout Candlelight Homework" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework">1999 Summer Blackout Candlelight Homework</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 Summer Blackout Candlelight Homework" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework">1999 Summer Blackout Candlelight Homework</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1999-summer-blackout-candlelight-homework"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s Chinese childhood memory. Summer night in 1999 inside an old rural house after a sudden power outage—pitch-dark surroundings illuminated only by a single warm flickering candle flame at the center, dramatic chiaroscuro contrast, no dialogue, no background music. Single continuous take, slow pull-back from close-up to medium close-up, no cuts, no transitions.
@@ -70,10 +70,10 @@ Scene: On an old wooden desk covered in carved scratches stands a half-melted wh
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 Tuning a Black-and-White TV Antenna" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna">1994 Tuning a Black-and-White TV Antenna</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 Tuning a Black-and-White TV Antenna" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna">1994 Tuning a Black-and-White TV Antenna</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1994-tuning-black-and-white-tv-antenna"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic rural Chinese family memory. Winter night in 1994 inside a dim, humble countryside main room lit only by a single dim incandescent bulb and cool television glow, no dialogue, no background music. Single continuous take, static medium shot, no cuts, no transitions.
@@ -83,10 +83,10 @@ Scene: Peeling earthen walls are decorated with old New Year prints and school c
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-father-bicycle-backseat-dusk.jpg" alt="1995 Father's Bicycle Backseat at Dusk" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk">1995 Father's Bicycle Backseat at Dusk</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-father-bicycle-backseat-dusk.jpg" alt="1995 Father's Bicycle Backseat at Dusk" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk">1995 Father's Bicycle Backseat at Dusk</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Sunset</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1995-father-bicycle-backseat-dusk"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-father-bicycle-backseat-dusk"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Late autumn to early winter dusk in 1995 along a northern rural dirt road lined with bare yellowing poplar trees, in melancholic nostalgic gray-brown and twilight blue tones, no dialogue, no background music. Single continuous take, smooth side tracking shot, no cuts, no transitions.
@@ -94,10 +94,10 @@ Scene: A rural father in a dark-blue canvas work jacket and vintage liberation c
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1997-classroom-coal-stove-recess.jpg" alt="1997 Classroom Coal Stove Winter Recess" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess">1997 Classroom Coal Stove Winter Recess</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1997-classroom-coal-stove-recess.jpg" alt="1997 Classroom Coal Stove Winter Recess" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess">1997 Classroom Coal Stove Winter Recess</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1997-classroom-coal-stove-recess"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1997-classroom-coal-stove-recess"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s rural Chinese school memory. Freezing winter recess in 1997 inside a dilapidated rural elementary classroom, blending cold gray window light with the faint warm glow of stove embers, no dialogue, no background music. Single continuous take, smooth slow push-in, no cuts, no transitions.
@@ -105,10 +105,10 @@ Scene: Pitted concrete floor and thick frost flowers covering the windows. In th
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2001-town-cassette-record-shop.jpg" alt="2001 Small-Town Cassette &amp; VCD Shop" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop">2001 Small-Town Cassette &amp; VCD Shop</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2001-town-cassette-record-shop.jpg" alt="2001 Small-Town Cassette &amp; VCD Shop" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop">2001 Small-Town Cassette &amp; VCD Shop</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Childhood</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2001-town-cassette-record-shop"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2001-town-cassette-record-shop"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic Chinese small-town memory. Chilly overcast afternoon in 2001 outside an old music and video store along a township street, contrasting cool vintage grays with warm interior shop light and authentic film grain, no dialogue, no background music. Single continuous take, slow lateral pan, no cuts, no transitions.
@@ -118,10 +118,10 @@ Scene: The weathered glass door is plastered with yellowed, curling early-2000s 
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2004-night-study-shared-mp3-earbuds.jpg" alt="2004 Night Study Shared MP3 Earbuds" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds">2004 Night Study Shared MP3 Earbuds</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2004-night-study-shared-mp3-earbuds.jpg" alt="2004 Night Study Shared MP3 Earbuds" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds">2004 Night Study Shared MP3 Earbuds</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2004-night-study-shared-mp3-earbuds"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2004-night-study-shared-mp3-earbuds"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic Chinese school memory. Winter night in 2004 inside an aging middle school classroom with pitch-black windows outside and cold, stark fluorescent tube lighting inside, no dialogue, no background music. Single continuous take, static close-up to medium shot, no cuts, no transitions.
@@ -129,10 +129,10 @@ Scene: Tall stacks of worn textbooks, exam papers, and Xinhua dictionaries crowd
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2002-retro-internet-cafe-night.jpg" alt="2002 Retro Town Internet Cafe Evening" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night">2002 Retro Town Internet Cafe Evening</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2002-retro-internet-cafe-night.jpg" alt="2002 Retro Town Internet Cafe Evening" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night">2002 Retro Town Internet Cafe Evening</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Night</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2002-retro-internet-cafe-night"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2002-retro-internet-cafe-night"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic 1990s-generation Chinese youth memory. Winter evening in 2002 inside a dim, damp underground town internet cafe, bathed in moody cyan-blue shadows and cool monitor glow, no dialogue, no background music. Single continuous take, extremely slow push-in down the narrow aisle, no cuts, no transitions.
@@ -140,10 +140,10 @@ Scene: Two rows of bulky beige CRT monitors and yellowed PC towers line the dim 
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1998-frosty-morning-walk-to-school.jpg" alt="1998 Frosty Morning Walk to School" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school">1998 Frosty Morning Walk to School</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1998-frosty-morning-walk-to-school.jpg" alt="1998 Frosty Morning Walk to School" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school">1998 Frosty Morning Walk to School</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#1998-frosty-morning-walk-to-school"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1998-frosty-morning-walk-to-school"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Early winter morning in 1998 on an endless rural dirt road in northern China shrouded in thick morning fog, rendered in a cold, desaturated slate-blue tone, no dialogue, no background music. Single continuous take, slow tracking shot from behind, no cuts, no transitions.
@@ -153,10 +153,10 @@ Scene: The ground is hard, uneven frost-crusted frozen earth with white frost co
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-boy-umbrella-snowy-schoolyard.jpg" alt="2000 Boy with Torn Umbrella in Snowy Schoolyard" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard">2000 Boy with Torn Umbrella in Snowy Schoolyard</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-boy-umbrella-snowy-schoolyard.jpg" alt="2000 Boy with Torn Umbrella in Snowy Schoolyard" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard">2000 Boy with Torn Umbrella in Snowy Schoolyard</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-boy-umbrella-snowy-schoolyard"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-boy-umbrella-snowy-schoolyard"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic Chinese childhood memory. Early winter morning in 2000 inside a rural Chinese elementary schoolyard under light sleet and drifting mist, in a cold blue-gray color tone, no dialogue, no background music.
@@ -169,10 +169,10 @@ Background: As the boy walks through the schoolyard, a row of weathered red-bric
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-rural-school-snow-sweeping.jpg" alt="2000 Rural School Winter Snow Sweeping" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping">2000 Rural School Winter Snow Sweeping</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/2000-rural-school-snow-sweeping.jpg" alt="2000 Rural School Winter Snow Sweeping" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping">2000 Rural School Winter Snow Sweeping</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Childhood #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#2000-rural-school-snow-sweeping"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=2000-rural-school-snow-sweeping"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>10 seconds, 16:9 widescreen, realistic nostalgic 1980s–1990s Chinese childhood memory. Early winter morning in 2000 at a northern Chinese rural elementary school. Light sleet falls through thin morning mist in a cold, desaturated blue-gray palette with authentic film grain, no dialogue, no background music.

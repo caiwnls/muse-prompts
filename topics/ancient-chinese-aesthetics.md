@@ -17,20 +17,20 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="China in a Drop of Ink" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink">China in a Drop of Ink</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="China in a Drop of Ink" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink">China in a Drop of Ink</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Oriental Aesthetics #Creative Style</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#china-in-a-drop-of-ink"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Chinese-style short film &quot;China in a Drop of Ink&quot;: a drop of ink falls onto rice paper and blooms into a thousand miles of rivers and mountains. A full moon turns into a blue-and-white porcelain plate; koi fish in the plate swim across silk and embroidery, pass through scenes of everyday life, and finally transform into a golden dragon soaring into the sky. Ink-wash transitions link every shot, fully expressing Eastern aesthetics.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Oriental Aesthetics #Ancient Mythology</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Duration: 10s | Aspect ratio: 9:16 vertical | Resolution: 1080×1920 | Frame rate: 24fps | Count: 1 | Shots: 1 continuous one-take | Camera: Low-angle, mostly static wide shot behind the woman with only a very slight slow push-in | Style: Ancient Chinese mythology, realistic epic cinema | Motion: Medium-high, emphasizing the deity beast's physical displacement | Character consistency: High | Stability: High | Audio-video sync: On | BGM: On | SFX: On | Smart prompt rewrite: Off | Subtitles: Off | Narration: Off.

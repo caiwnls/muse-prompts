@@ -17,20 +17,20 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#riverside-evening-breeze-pov-lean"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/riverside-evening-breeze-pov-lean.jpg" alt="江边晚风拂发男友 POV 靠肩" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#riverside-evening-breeze-pov-lean">江边晚风拂发男友 POV 靠肩</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/riverside-evening-breeze-pov-lean.jpg" alt="江边晚风拂发男友 POV 靠肩" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean">江边晚风拂发男友 POV 靠肩</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #日落 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#riverside-evening-breeze-pov-lean"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>中文提示词： 【POV男友视角，第94集，10秒，9:16竖屏】真实iPhone生活抓拍。全程严格第一人称：镜头就是男友的眼睛，男友本人绝不入镜，只允许手或前臂偶尔出现在画面边缘。 人物：年轻东方美女，黑色长发，侧脸绝美，是那种风一吹就美到不像话的类型。 场景：傍晚江边，晚风正劲，江面波光粼粼，远处灯火初上。 剧情： 0-2秒：她站在江边栏杆前，晚风把长发吹乱，她抬手把发丝别到耳后，侧脸在暮色里美得惊人。 2-5秒：镜头慢慢靠近，她转头看向镜头，发丝还在飞扬，对着镜头轻轻笑。 5-7秒：一条前臂入镜，男友伸手帮她按住被风吹乱的头发，她顺势靠过来，头轻轻靠在镜头旁边（男友肩头）。 7-10秒：两人一起看江面，江风拂面，远处灯火闪烁，她轻声说&quot;真好&quot;，镜头微微晃动（男友点头）。 对白：&quot;真好。&quot; 声音：江风声、水声。不要字幕、水印、logo。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-amusement-park-campus-date"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="清冷女友游乐园校园约会" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-amusement-park-campus-date">清冷女友游乐园校园约会</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="清冷女友游乐园校园约会" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date">清冷女友游乐园校园约会</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #生活实拍 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-amusement-park-campus-date"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【人物一致性控制】
@@ -79,10 +79,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#christmas-car-toe-tap-fashion-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="圣诞车内袜尖轻点时尚短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#christmas-car-toe-tap-fashion-video">圣诞车内袜尖轻点时尚短片</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="圣诞车内袜尖轻点时尚短片" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video">圣诞车内袜尖轻点时尚短片</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#时尚街拍 #情绪特写 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#christmas-car-toe-tap-fashion-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【规格与人物】
@@ -135,30 +135,30 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cyber-girlfriend-night-walk-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cyber-girlfriend-night-walk-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>以人物参考图03作为唯一人物身份依据，以首帧图01确定原始构图、人物站位、拍摄距离及环境光线。以关键帧04、06、08作为表情变化参考。严格保持同一人物的面部骨骼、眼型、鼻尖形态、唇形、下颌弧度及发际线，尤其保持低头、抬眼、侧脸微笑时的身份一致性。22岁左右的东亚女生，身材纤细，白皙精致的小鹅蛋脸，柔和饱满的额头，自然舒展的细眉，清澈湿润的杏眼，眼尾略微上扬，纤细分明的睫毛，极细的深棕色眼线，淡淡的粉色卧蚕，小巧挺翘的鼻尖，柔软饱满的玫瑰豆沙色嘴唇，干净的半哑光裸妆。黑色中分长直发，一侧头发自然别在耳后，另一侧垂落胸前，穿奶白色蕾丝花边连衣裙。场景：夜晚热闹的中国城市商业步行街，街道两侧密集的红色发光店招、紫色竖向霓虹招牌、暖色路灯、亮着灯的沿街商铺及零散经过的行人。灯光：人物经过不同店铺时，红橙色灯光自然扫过额头、鼻梁、脸颊、耳朵及颈部，肤色从柔和暖肉色逐渐过渡至偏红的环境色，头发边缘带有微弱红色反光，背光侧保留真实暗部。人物与背景共享同一套曝光与白平衡。镜头：竖屏手机情侣同行自拍记录，9秒一镜到底。手机伸至两人斜前方约45厘米，接近女生眼睛高度，略向下倾斜。人物站位：女生位于画面左侧及中央，占据画面约70%，男生位于画面右侧，仅露出肩膀、部分颈部及下颌。动作表演：两人并肩缓慢行走，镜头伴随男生步伐产生自然轻微起伏、左右偏移及不规则构图。核心表演情绪序列（0-9s）：专注倾听、自然交谈、低头抿笑、依恋对视。画质：普通手机夜间视频质感，保留暗部随机颗粒、轻微彩噪、自然运动拖影，皮肤细腻半哑光，保留微弱毛孔。禁止反复眨眼、机械转头、诡异微笑、油亮皮肤、面部独立补光。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-bedtime-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #自拍Vlog</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-bedtime-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变。女生侧躺在床上，脸贴着怀里抱着的白色蓬松枕头，一只手伸直举着手机自拍，前置摄像头视角，镜头始终在她面前固定距离，轻微手持晃动。开头她困倦地看着镜头，眼睛半睁，慢慢眨了几下眼。接着她把脸往枕头里轻轻蹭了蹭，抱着枕头的手指收紧了一下，像在找一个更舒服的姿势。然后她的眼睛慢慢闭上，停顿片刻，又缓缓睁开重新看向镜头，像差点睡着。最后她嘴角浮现一点淡淡的、困困的笑意，眼神温柔慵懒地看着镜头。整个过程动作缓慢、轻柔、自然，像深夜睡前随手拍的日常。深棕色长发散落在枕头和被子上，几缕碎发随呼吸轻轻颤动。穿着米白色毛绒睡衣，领口有白色蕾丝花边。背景是温馨的卧室，床头柜上亮着一盏暖黄色的台灯，放着水杯、纸巾和护肤品，窗外是首尔夜晚的城市灯光，有几盏灯在远处轻轻闪烁，白色纱帘微微晃动。室内暖黄色的台灯光，柔和昏暗，安静温柔的深夜氛围。真实手机拍摄质感，轻微噪点和颗粒感，写实风格。避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、抬头、起身、翻身、遮挡面部、模糊脸、多余的手、手指畸形、手指融进枕头、手臂扭曲、动作过快、动作突变、镜头剧烈晃动、光线忽明忽暗、卡通、塑料感皮肤、过度磨皮。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#candlelit-hotel-bed-lazy-gaze"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="烛光酒店床畔慵懒温柔凝视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#candlelit-hotel-bed-lazy-gaze">烛光酒店床畔慵懒温柔凝视</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="烛光酒店床畔慵懒温柔凝视" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze">烛光酒店床畔慵懒温柔凝视</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#candlelit-hotel-bed-lazy-gaze"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，细银色双层锁骨链和白色缎面抹胸礼服不变。她侧趴在白色蓬松的床上，头枕在手臂上。镜头固定，轻微手持晃动。
@@ -170,20 +170,20 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#warm-smile-by-breezy-white-curtains"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/warm-smile-by-breezy-white-curtains.jpg" alt="微风白纱窗边的温暖微笑" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#warm-smile-by-breezy-white-curtains">微风白纱窗边的温暖微笑</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=warm-smile-by-breezy-white-curtains"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/warm-smile-by-breezy-white-curtains.jpg" alt="微风白纱窗边的温暖微笑" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=warm-smile-by-breezy-white-curtains">微风白纱窗边的温暖微笑</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #男友POV</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#warm-smile-by-breezy-white-curtains"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=warm-smile-by-breezy-white-curtains"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>写实手持手机实拍视频，柔和的自然日光。薄透白纱帘前的年轻女子自然眨眼，微风轻拂起纱帘，并吹动她深棕色长发的几缕细丝。她短暂望向窗光，随后回头看向镜头，露出含蓄而真诚的温暖微笑，轻轻将一缕碎发别到耳后。真实自然的皮肤质感，轻微的手持呼吸感与微幅晃动，柔和的日光高光，无美颜滤镜，无慢动作。安静的室内环境音伴着微弱风声，无配乐，无对白。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#mall-pizza-girlfriend-vertical-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/mall-pizza-girlfriend-vertical-pov.jpg" alt="商场吃披萨女生竖屏实拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#mall-pizza-girlfriend-vertical-pov">商场吃披萨女生竖屏实拍</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mall-pizza-girlfriend-vertical-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/mall-pizza-girlfriend-vertical-pov.jpg" alt="商场吃披萨女生竖屏实拍" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mall-pizza-girlfriend-vertical-pov">商场吃披萨女生竖屏实拍</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #生活实拍 #手势互动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#mall-pizza-girlfriend-vertical-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mall-pizza-girlfriend-vertical-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段时长十二秒又五帧的竖屏手机视频。画幅 9∶16，分辨率 720×1280，每秒三十帧，全片三百六十五帧，正常速度播放，只有一个连续镜头。拍摄者坐在商场餐饮区的一张小桌旁，隔着桌子拍坐在对面的一位年轻成年东亚女生。她穿奶油白色毛绒外套，留着自然黑色的长直发，双手套着透明的一次性手套，手里正捧着一块堆满金黄芝士和橙红酱料的披萨。她嘴里像是还有一小口吃的，一边很轻地嚼，一边看着拍摄者，故意把脸向画面右边歪了两次。对方举着手机追她，她回到中间忍了一会儿笑，抽出一只手朝镜头比了个六。手机先去看她的手，再回到她脸上，又凑近她举起来的那块披萨。等她重新看过来、两颊微微鼓起来，拍摄者突然把画面放得很大，只剩她的鼻尖、闭着的嘴和圆润的下巴。她还来不及做出新的表情，视频就结束。整段有朋友同桌吃东西时临时拿起手机拍下来的亲近感。她知道自己在被拍，也愿意配合，注意力在对面的人、自己沾了酱的手和手里的食物之间短暂切换。最有趣的地方在于她一直很认真地看人，镜头却跟着她的小动作跑来跑去。开头动作已经在进行，结尾在一个过分靠近的构图上突然收住。让人感觉坐在对面的那个人也在逗她，拍摄者全程不露脸，手和手机本身都不挡在镜头前。画面之外有一男一女说普通话，聊每天要想对方几次，下面铺着轻柔的女声歌曲。保留这层声音和画面之间松松的呼应。
@@ -261,10 +261,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#glasses-girl-head-tilt-wink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/glasses-girl-head-tilt-wink.jpg" alt="眼镜女孩歪头甜美眨眼" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#glasses-girl-head-tilt-wink">眼镜女孩歪头甜美眨眼</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=glasses-girl-head-tilt-wink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/glasses-girl-head-tilt-wink.jpg" alt="眼镜女孩歪头甜美眨眼" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=glasses-girl-head-tilt-wink">眼镜女孩歪头甜美眨眼</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #情绪特写 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#glasses-girl-head-tilt-wink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=glasses-girl-head-tilt-wink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏室内生活感近景人像视频，时长10秒，手持自拍/男友视角特写，浅景深自然虚化。
@@ -286,30 +286,30 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#night-snow-street-blonde-hair-toss-follow-cam"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="夜雪街头扬雪甩发跟拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#night-snow-street-blonde-hair-toss-follow-cam">夜雪街头扬雪甩发跟拍</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=night-snow-street-blonde-hair-toss-follow-cam"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="夜雪街头扬雪甩发跟拍" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=night-snow-street-blonde-hair-toss-follow-cam">夜雪街头扬雪甩发跟拍</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #冬日雪景 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#night-snow-street-blonde-hair-toss-follow-cam"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=night-snow-street-blonde-hair-toss-follow-cam"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一条 9∶16 的夜间雪地手机跟拍视频，720×1280，30 fps。画面从 F000 连续到 F281，总时长 9.40 秒。左右方位均以观众看到的画面为准。雪地上的同一位年轻成年女性，留着浅金黄色的超长披发，穿黑色毛边连帽羽绒服、黑色百褶短裙和白色绒手套。首帧是偏右的背影。她小步换重心，朝画右转来，把捧在手中的一团粉雪向头顶抛起。雪粉在脸和镜头之间落了一段时间。她放低双手、俯身、抬眼，镜头随后靠近。近距离对视之后，她向画右转身，金发横扫画面，再转回镜头，最后带着很浅的笑自然停留。动作依秒点衔接，扬雪只有一次，甩发由一次连续转身带动。  地点是深蓝夜空下一片宽阔的压雪街面。近处积雪有稀疏脚印、细小凹凸和人车压过的浅灰纹。中右位置有一道较长、略暗的斜痕，运动中由画面右侧斜向下框，能用来判断镜头倾角。远处有暗灰建筑，带斜屋顶的轮廓切进深蓝天空，楼前零星的枯枝和暗树冠交叠。首帧顶缘附近是一串红橙灯笼，旁边一处较高的冷白街灯透出小光晕。街面远处成串红灯笼向一边延伸，灯位之间有距离。中远处有一辆绿色车、一个发亮的玻璃小车、远处很小的红白身影、冷白横招牌和一块泛黄红光的店招，地平附近偶尔可见小车灯。灯箱亮但面积小，招牌在背景上读成远处店面自身的光块。所有立面、灯杆、车和雪痕各有固定空间位置，随同一手持视点的变化划过画面。  主色分布是头顶深蓝、脚下冷白、远处少量暖红，真人皮肤在近处现场白光下略带暖意。雪面比夜空亮，能看清一层压实的砂粒感。灯笼在深色夜空前面饱和但轮廓有一点扩散，店面灯箱和道路冷光各照亮小范围空间。明亮的雪地向黑衣、白手套和下垂长发反一层偏冷的光，暖路灯在发顶和某些外侧细丝上留少量浅暖亮线。肤色是低饱和暖粉，双颊和鼻尖淡红，鼻梁与眼下有小小的自然亮面。暗处保留层次，夜景略有手机拍摄的细噪点和压缩柔感。雪粉经过脸前时局部雾白、对比降低，散开后恢复原先的光比。  【人物、发色与穿搭】  这位成年女性有较柔和的窄椭圆脸、自然细眉和圆润的下巴。保留同一双眼的形状和间距。眼睛睁开时有小小的现场光点，鼻尖及脸颊在扬雪之后略红，唇部是浅柔红，张口时幅度较小。刘海细碎，薄薄覆在额头中央及两侧，能从几束之间见到眉上肤色。侧脸出现时，鼻尖到下颌的弧线与之后近景的正面属于同一面部结构。她起初在看手与雪，雪雾里短眯眼并微张口，然后垂眼、抬脸，近镜头时对视，末段两侧嘴角轻抬。情绪靠眼皮、下巴和嘴角的细小变化逐拍推进。  头发是自然浅金黄色，主体偏麦穗金，背光层用低饱和蜂蜜金，受冷光的几层发丝偏淡。发根、额前碎刘海、鬓侧、肩前束、背后束与发梢属于同一头金发。轮廓内可见深浅相间的细束，发根顺头皮转向，发梢有稀疏分散的弧度。头发从后脑垂过肩背，转正时两束从肩前落到胸口以下，近景仍能看出是同样的长度。拍甩发时，头皮附近先跟头部转，贴着肩的中段随后掀离，发梢最后扩开为多束细长横线。前方发丝能盖住侧脸、嘴或外套一角，后侧发束经过背景店面时留下细小带方向的拖影。头发上几粒散雪独立挂在发丝上，透光、形状和下落都跟普通碎雪一致。  羽绒服外壳、帽体、整圈长绒毛边和横向绗缝都是黑色。黑衣的迎光布面呈柔和冷炭灰，折缝和袖内层更深，原有蓬松体积由一格格绗缝和压褶表现。帽子落在肩背后方，厚软绒边经过转身会边转边压缩，亮处可以看到细毛。双袖宽松，抬前臂时在肘部堆褶，收手时布沿手腕减小张力。开襟保留小圆扣、中间深色纽扣内搭与浅色扣面。厚灰围巾绕在颈上，一端从领口下垂，靠尾端有一截浅蓝边以及细小浅色织纹；围巾受各自重量影响，在扬雪时向一侧扬起，在俯身时坠向下方，急转时从前胸斜扫过去。  黑色百褶短裙从羽绒服下缘露出。褶根位置规律，相邻前后折面依光线呈有区别的黑灰，裙褶沿各腿的换步轻摆，飞动方向晚于转胯一点。裙下是贴腿灰袜和浅色冬靴，鞋口、鞋底与落在雪面的接触影清楚。两手各戴一只中性白绒手套，从指端到腕口底色连贯，掌心与指缝有细微冷灰明暗，受路灯处泛一点暖白。手套质地比雪密，边缘沿手指和腕部有稳定外形。捧雪时，雪的团簇在两只手掌中间和上方，颗粒边缘松碎。抛开后，雪从掌面脱离，各手仍保持同一套白绒体积。粉雪掠过黑袖、金发或白手套前面时，按远近自然叠住所在区域。  【运镜与颗粒】  保留竖屏手持手机跟拍的上下浮动和滚转。开头从她的偏后方略向下看，大块雪面占据下半画幅，远处街面斜向画右上。随她转正，摄影者跟着换站位和角度，画面滚过接近水平的位置，再变成远处街面向画右下倾，斜楼顶与灯带同向变化。第一次抛雪仍能见较多衣摆和地面，接下来短暂向前靠近，粉雪有一点扑到镜头前。放手后回到较宽的中景，约 4.03 秒再推进到胸口以上近景。最后一段甩发过后，画面回到稍宽的胸腰景别，保留倾角。镜头距离的改变从人脸尺寸、身后车辆的视差与下缘裁切同时可见。雪点、发梢和街灯在不同距离有轻重不同的模糊。  粉雪在 F032 之前主要捧在手中，此后一把抛高，形成密实亮团、半透明粉雾、尺寸不同的碎粒。最初上冲快，粗粒带着出手速度向外扩开，再沿重力带着小弧线落下。细粉上冲后停留更久，一部分悬浮在头顶，随后从脸前和胸前下沉。过近颗粒散成偏大的软亮斑，位于灯光附近的远一点颗粒则有细针似的短亮轨。扬雪后一段的停留保持稍慢的实拍观感，雪粉密度会变，人物也有小幅动作。到约 F083 近粉短暂铺到镜头前，眼睛、围巾和远处招牌同时隔着一层薄白变柔，随后密雾逐步松开。  【动作时间轴】  F000–F010｜0.000–0.333 秒｜背身偏右，脚下迈一小步  以行动中的背影开场。她的头和近侧肩背落在中线偏右一带，黑羽绒服下摆指向画面右下，黑裙和腿在边框被裁掉一部分。金色发束盖在黑毛边帽外，从肩后往下搭，手臂在身前，双手暂时被躯干挡住。近处压雪在画左铺开，上缘一串暖灯笼与冷白街灯很显眼。女孩向前迈一个小步，拍摄者跟上同等量的距离，雪面的纹理和灯带在斜构图里小幅滑过。先看见肩在向前走，随后见发尾摆开一点。  F011–F022｜0.367–0.733 秒｜肩背回到中间，准备第一次回身  镜头沿雪面跟上并摆动，远处街面斜度渐趋平缓。背后黑帽的弧线和长发逐渐进到偏中央，灰袜与浅靴比首帧多露一截。她通过小步短暂换脚承重，膝、裙摆和衣摆顺势变化，肩头先偏转。约 F019 仍主要见背面，F022 附近才有一线鼻尖和下颌朝画右露出来。双肘贴身，手还在腰腹前，头发一部分贴在背面，一部分开始滑向肩前。  F023–F031｜0.767–1.033 秒｜从右侧轮廓转正并托雪  F024–F025 先见画右向的侧脸，再逐渐看到双眼。F028 左右已大体面朝镜头，眼睛略往下，膝盖与上身有小小预屈，两只白手套从腰腹前捧起一小捧雪。雪先贴在掌面上，前臂随之加速往上，裙褶错开，灰围巾稍慢半拍跟上。F030–F031 手接近胸口至面部之间，长发被肩线带起一点，脚下承重已经为抛雪停稳。两只手掌保持短暂并拢，雪团形状松散。  F032–F040｜1.067–1.333 秒｜双手向上抛雪并分开  F032 左右，托起的雪先经过脸前，局部遮到鼻唇。她伸开肘，腕部向上前方送出，把雪抛过额头。F034 一簇明亮的不规则雪团在发顶上方展开，轮廓像松散扇面，中心较密，边缘碎屑逐个散出去。F035–F037 雪团接近上框并有部分越出，两只掌分开，画左手更高，画右手停在头肩旁略低处，掌心朝斜上外方。较大的碎雪先飞越帽绒和刘海，细粉进一步散向夜空和灯笼。她的灰围巾朝画左带起，长发从肩边分散。F040 双臂已张，近处雪粉隔在脸与手机之间。  F041–F064｜1.367–2.133 秒｜手停在两侧，扬起的雪仍在空中  画左高位的手在靠画宽四分之一的位置，画右手在头部另一侧，左右有明确高低差。她变得安静一点，头稍收，手指自然轻弯，两肘只小幅松开。额前和双颊有被雪点挡住又露回的过程。最上面的团块先散成较亮碎粒，随后粉雾与较重粒子分层下降。红灯笼从粉末中一阵清楚、一阵朦胧，夜空和雪地仍各占原来的空间。金发下缘有持续的小摆动，黑色袖臂能从稀一些的雪粉里看到。  F065–F087｜2.167–2.900 秒｜雪粉掠过镜头，女孩抬头微张口  F067–F073 脸略低，刘海和一束前发遮住局部侧脸，画左手套仍在画面较高处。粉末逐渐经过眼睛与胸口。F074–F079 她先抬眼再抬下巴，视线从下方转到镜头，脸随雪雾薄起来而更可辨。F079–F085 嘴短暂微张，像对这把雪做了一个即时反应。摄影者靠近少许，F083 左右浮粉离镜头最近，造成短短的低对比柔白，画面上还能读到黑外套、灰围巾和嘴部动作。两只手尚未完全垂下，近处那只白手套轮廓稍软。近雪穿过之后，背景的蓝色和灯形逐渐恢复。  F088–F104｜2.933–3.467 秒｜手套落下，下巴收回  F088–F091 两只手从肩边与面颊边落向胸下，摆动快的一只在前景出现短拖影。她从微张口收唇，视线渐低，下巴跟着收下。发束沿两肩前侧重新垂直，短暂扬起的发尾晚一点落回。外套开襟之间显出黑内搭与浅色扣面，灰围巾在中间垂下。手机由较近的距离退开些，画面容下更多黑衣和黑裙上缘。F100–F104 她的注意力落在手和地面，雪面压痕和左后方的灯面重新清楚。  F105–F120｜3.500–4.000 秒｜微俯停一拍，先抬眼再抬脸  她轻轻俯身，肩颈放松，双手垂在身前下部，两只白手套之间留很窄的间距。靠画左可见一角黑裙褶边。F109–F110 她的五官位置靠近画面中线，头朝下，长发顺重力分到围巾两侧并略往前垂。到了 F114–F116，眼睛先从低处看向拍摄者，额头、下巴再跟着抬起，嘴唇有一点开合。F120 已建立朝镜头的视线。左后方的亮玻璃小车、上方的冷白路灯和暖灯笼帮画面保持斜构图。  F121–F132｜4.033–4.400 秒｜手持机位更近，裁掉手套和裙面  跟着她抬脸，镜头在一小段时间里靠近。近景从能容下身前的白手套和一角裙子，变成主要容纳头、前胸和发尾。手和裙褶自然逐步从下框退出。脸部尺度连续加大，柔和额前刘海、双眼和淡红双颊更清楚。左后的车体、亮玻璃小车和远处红白小身影随视差走过相应位置，楼顶与街面倾斜方向贯穿。灰围巾在黑外套内缘垂直落下，发束在肩前有不同宽窄和深浅。  F133–F158｜4.433–5.267 秒｜稳定近距离对视  把脸放在上半画幅靠中间，头顶仍留出斜屋顶与深蓝夜空。眼睛看进手机，面部微微带笑，嘴唇从刚才的小反应放松到轻合。浅金刘海在眉上散开，发梢从黑羽绒服两边搭到下框，金发间有少许附着的白色小雪点。脸部收到柔和前光，眼睛有很小的亮点，双颊保持暖红。黑衣肩线、浅色扣面与围巾下垂方向一眼可辨。保持这段对视的时长，机位仅随手持产生轻细浮动。  F159–F175｜5.300–5.833 秒｜近景里的短暂停顿与预转  她继续面向镜头，头的位移很小，笑意主要在嘴角和目光里。几根金发在黑衣上往下滑，围巾边压住靠颈的一些发丝，浅蓝端边在下方露出一点。到 5.7 秒之后，眼神和下巴开始偏向画右一侧，肩线产生很轻的预转。观者先读到视线和近侧衣肩角度的变化，再读到转身。后景店招仍在原来的斜向位置，留下这一小拍停顿后才加速。  F176–F190｜5.867–6.333 秒｜向画右转，背面过中，金发向左甩出  F177–F180 她启动肩部和头部，脸朝画右离开正面，近侧肩头移动明显，胸前一部分金发仍贴在衣上。F182–F184 经过右侧轮廓，肩背和厚黑帽毛边逐渐占据下半画幅，门襟和灰围巾跟着旋转。F186 主要看到背面，金发的中段开始脱开后背。到了 F189–F190，身体通过背对镜头的位置，发束在惯性下横向铺向画左，较远的细梢比靠头皮的粗束伸得更远。黑绒边在靠镜头的位置有体积，远处绿色车、灯笼与黄红店招能从发丝上方及缝隙里见到。  F191–F207｜6.367–6.900 秒｜脸从右侧露回，发束扫过面前  身体从背面接着转回镜头。F192 左右从画右重新露出一侧眼睛和脸颊，金发在下脸和领口前横扫，部分发束延伸到画左附近，另一束从近肩绕回来。F195–F201 肩线逐步重新朝镜头，正脸由局部遮挡到可辨。灰围巾中段抬出一条斜线，尾端浅蓝边随布料离开黑衣一小段，再落回门襟。发丝在空中各有曲度和层次，发根始终贴着头部转。F204–F207 是一小段明显的柔焦和运动模糊，脸、发尾和背景灯边同时偏软一拍，旋转速度渐慢而甩出的发梢还在走它的惯性弧线。  F208–F221｜6.933–7.367 秒｜回正，清晰度恢复，余发落在胸前  手机取景变为略宽的胸腰景别，同一张脸重新面对镜头。先能重新认清双眼、鼻尖和灰围巾，再看清黑外套的扣面、金色细丝和浅蓝端边。已经飞开的主要发束滑到胸前，右侧还剩一些细发向外弯。白手套降到靠下框的位置，主体重心稳定下来。她的眼神由转身中的短暂偏离回到拍摄者，嘴角开始自然上抬。左后方亮招牌、绿色车辆和右侧暖灯所成的斜线随手持幅度轻轻移动。  F222–F281｜7.400–9.367 秒｜侧身浅笑，随原速收在末帧  一侧肩稍靠镜头，身体与头保有轻微的角度差。脸在横向约五成半、纵向约四成一带小幅浮动，两眼柔和看向拍摄者，双唇合起，笑意缓慢留在两侧嘴角。F222–F253 头发两大束已经在胸前落稳，只有肩边和风中的几根细丝还有余摆。围巾灰色中段斜压黑衣开襟，浅蓝末端偶尔透出，黑毛帽搭在肩背后侧。F254–F281 保留落下后的小动作，包括微眨、呼吸带动肩头和发丝缓慢贴回衣面。头顶斜上方靠画右保有深蓝夜空，远处灯线沿原方向排开。最后可见的是同一角度的轻微侧身笑，到 9.40 秒的画面边界直接结束。  【负面提示词】  发色跳变，橙发，荧光黄发，成片深色发根，黑色刘海，假发硬边，头发缩短，整体甩成一片，发丝穿脸，换脸，骨相跳位，磨皮，夸张表情，亮皮羽绒服，服装暗部压死，百褶裙变形，灰围巾染黑，袜靴换色，手套返灰，手指增减，雪与手套黏成一团，多次抛雪，整屏持续降雪，魔法粒子，雪擦屏转场，烟雾替代雪，镜头自动拉平，匀速机械漂移，过度景深虚化，背景瞬移，围巾忽然消失，贴纸字幕，闪白切镜，循环，片尾定格和淡出。  【成片对齐】  核对 F000 的背影与斜框，F028 的回身位置，F034–F040 的雪团高度和两手落点，F083 的近雪柔白，F109 的俯身和 F133 的近景，F186 的黑衣背面、F192 的横扫金发、F204–F207 的暂时变软，以及 F221 到 F281 的对视收尾。逐点比对前后遮挡的变化速度，保持雪散和发落的余量。有声成片从 0.000 秒贴回原声，画面切在 9.40 秒。原音轨约 9.45 秒，交付同长音画时把多出的末端约 0.05 秒裁到画面终点。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#windy-rooftop-sunset-promise-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windy-rooftop-sunset-promise-pov.jpg" alt="天台晚风日落约定男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#windy-rooftop-sunset-promise-pov">天台晚风日落约定男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windy-rooftop-sunset-promise-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windy-rooftop-sunset-promise-pov.jpg" alt="天台晚风日落约定男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windy-rooftop-sunset-promise-pov">天台晚风日落约定男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #日落 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#windy-rooftop-sunset-promise-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windy-rooftop-sunset-promise-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：天台看日落，风很大，城市远景。她的长发被风吹得飞扬，她把头靠向镜头方向（男友肩头），镜头微微下倾。她轻声说：&quot;以后每个日落都一起看，好不好？&quot;风声，温柔安静。高光：落日余晖里她发丝飞舞的剪影。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#rooftop-sunset-back-hug-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-sunset-back-hug-pov.jpg" alt="天台落日环腰抱男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#rooftop-sunset-back-hug-pov">天台落日环腰抱男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-sunset-back-hug-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-sunset-back-hug-pov.jpg" alt="天台落日环腰抱男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-sunset-back-hug-pov">天台落日环腰抱男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #日落 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#rooftop-sunset-back-hug-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-sunset-back-hug-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>真实iPhone生活抓拍。全程严格第一人称：镜头就是男友的眼睛，男友本人绝不入镜，只允许手或前臂偶尔出现在画面边缘。 人物：年轻东方美女，黑色长发被落日染成金红色，穿长裙，裙摆飞扬。 场景：天台，黄昏，落日正缓缓下沉，天空从金红过渡到紫。 剧情： 0-2秒：她背对镜头迎着风张开手臂，长发和裙摆飞扬，落日给她镀上金边，美得像画。 2-4秒：镜头走近，她回头，逆光中的笑脸温暖又明亮。 4-6秒：两条前臂入镜从身后轻轻环住她的腰，她身体微微后靠，靠在镜头前（男友怀里）。 6-10秒：两人一起看太阳落下去，天空色彩变幻，她轻声说&quot;明天还来看&quot;，镜头轻晃（男友答应）。 对白：&quot;明天还来看。&quot; 声音：天台风声、远处城市隐约的人声。不要字幕、水印、logo。</pre>
@@ -318,30 +318,30 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#living-room-doodle-pouty-cheeks-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="客厅涂鸦鼓脸求夸男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#living-room-doodle-pouty-cheeks-pov">客厅涂鸦鼓脸求夸男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=living-room-doodle-pouty-cheeks-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="客厅涂鸦鼓脸求夸男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=living-room-doodle-pouty-cheeks-pov">客厅涂鸦鼓脸求夸男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #生活实拍 #手势互动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#living-room-doodle-pouty-cheeks-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=living-room-doodle-pouty-cheeks-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：客厅，她举着画板认真画画，画完郑重地把画举到镜头前——纸上是个包子脸火柴人。她认真解释：&quot;这是艺术，抓住了你的神韵。&quot;男友笑出声。她鼓起脸颊：&quot;你再笑，我的脸真成这样了。&quot;然后举着画、鼓着包子脸一起入镜求表扬。午后阳光，搞笑。高光：她鼓着包子脸和&quot;大作&quot;同框。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#beach-sunset-white-dress-lookback-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/beach-sunset-white-dress-lookback-pov.jpg" alt="海边落日白裙回头男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#beach-sunset-white-dress-lookback-pov">海边落日白裙回头男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=beach-sunset-white-dress-lookback-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/beach-sunset-white-dress-lookback-pov.jpg" alt="海边落日白裙回头男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=beach-sunset-white-dress-lookback-pov">海边落日白裙回头男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #海边 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#beach-sunset-white-dress-lookback-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=beach-sunset-white-dress-lookback-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：海边日落，沙滩。她穿着白色长裙，提着裙摆在前面跑，突然回头喊：&quot;快点呀！&quot;裙摆被海风扬起，长发飞舞，笑容比落日还耀眼。海浪声，唯美到失语。高光：她回头那一瞬——白裙、海风、落日。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-rock-paper-scissors-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-rock-paper-scissors-pov.jpg" alt="深夜客厅猜拳耍赖男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-rock-paper-scissors-pov">深夜客厅猜拳耍赖男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-rock-paper-scissors-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-rock-paper-scissors-pov.jpg" alt="深夜客厅猜拳耍赖男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-rock-paper-scissors-pov">深夜客厅猜拳耍赖男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #夜景 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#late-night-rock-paper-scissors-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-rock-paper-scissors-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖屏 9:16，第一人称男友视角（POV），接上一集小龙虾之夜。深夜公寓客厅，真实 iPhone 手机生活抓拍。整体氛围：夜宵后的幼稚较劲——&quot;三局两胜，赢的人可以提一个要求&quot;。人物为同一位年轻成年东方女性，宽大深色 T 恤、赤脚，头发随意挽起，斗志满满。 【视角铁律：全程严格第一人称，镜头就是男友的眼睛，男友本人绝不入镜，只能听见他的声音和笑声。】 0-2 秒： 茶几上小龙虾残局收了一半，两罐可乐摆在中间。她盘腿坐在地毯上，眼睛一转有了坏主意，拍拍身边的空位，兴冲冲看向镜头：&quot;来！石头剪刀布，三局两胜——赢的人可以提一个要求，什么要求都行！&quot;镜头（你）笑着坐下，画面轻晃。 2-5 秒： 第一局：镜头里你的手和她的手同时入画——&quot;石头、剪刀、布！&quot;她出布，你出石头，她赢。她兴奋地握拳小声&quot;耶&quot;了一下，得意地晃脑袋。第二局：她出剪刀，你出布，她又赢！她凑近镜头挑眉，拖长音：&quot;哎呀——运气真好呢。&quot;手指得意地在你面前晃了晃。 5-8 秒： 决胜局，两人都认真起来。她一字一顿地数：&quot;三——二——一！&quot;两只手同时出手：她出石头，你出布，你赢！你笑着举起获胜的手在镜头前晃了晃。她不敢相信地瞪大眼睛，立刻耍赖，摆手：&quot;不行不行！刚才那局不算，我手滑了，重来！&quot;说着就要抓你的手再来一局。 8-10 秒： 你（画外音，低沉带笑）按住她的手：&quot;愿赌服输。说吧，什么要求都行。&quot;她安静了一秒，眼珠一转，坏笑着凑近镜头，声音放轻：&quot;那……你给我剥一辈子虾。&quot;说完自己先不好意思地笑出来，伸手捂住镜头像害羞挡脸，镜头在她的笑声和掌心的黑暗里结束。 人物表现：同一位年轻成年东方女性，游戏状态：兴奋、得意、耍赖、害羞四连。亲密方式是手部游戏互动、凑近镜头、最后的情话杀——全是情侣间才有的幼稚甜蜜，不做露骨色情动作。 镜头语言：iPhone 主摄普通视频模式，真实手持感，坐姿视线高度，轻微晃动与对焦呼吸。出拳瞬间允许小幅跟随晃动。10 秒一个连续镜头不切镜。不用稳定器感、大幅推拉、环绕、慢动作。 环境动态：客厅暖光稳定；茶几上的小龙虾空盒、可乐罐（其中一罐&quot;滋&quot;地打开）；地毯褶皱；她凑近时发丝轻晃。 声音：两人齐声喊&quot;石头剪刀布&quot;、她的欢呼&quot;耶&quot;、耍赖时的笑声、可乐罐开启的&quot;滋&quot;声、你的低笑、最后那句放轻的&quot;你给我剥一辈子虾&quot;和她捂住镜头的笑声。 限制：全程第一人称、男友绝不入镜；手部出镜多，绝对不要手指畸形、多指或手部变形；不要夸张扭腰走秀、不要快速甩头发、不要刻意撕扯或暴露衣服、不要低俗走光或露骨色情内容、不要胸部或腿部局部特写、不要身体比例变化、不要衣服变形、不要面部漂移、不要过度磨皮、不要电影级浅景深、不要商业广告写真感。</pre>
@@ -350,30 +350,30 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#new-dress-playful-wink-chase-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/new-dress-playful-wink-chase-pov.jpg" alt="新裙试穿魅惑眨眼追逐 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#new-dress-playful-wink-chase-pov">新裙试穿魅惑眨眼追逐 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=new-dress-playful-wink-chase-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/new-dress-playful-wink-chase-pov.jpg" alt="新裙试穿魅惑眨眼追逐 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=new-dress-playful-wink-chase-pov">新裙试穿魅惑眨眼追逐 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #生活实拍 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#new-dress-playful-wink-chase-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=new-dress-playful-wink-chase-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：家里，她试穿一条新裙子，转身问&quot;怎么样&quot;，然后对着镜头抛了个wink，眼神又媚又坏。镜头明显晃了一下，还后退了半步。她得意地追上来：&quot;哟，落荒而逃啦？别跑呀！&quot;笑闹追逐，镜头晃动。对白俏皮，得体不越线。高光：她那个又美又坏的wink特写，眼神勾魂。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#playful-girlfriend-handheld-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/playful-girlfriend-handheld-pov.jpg" alt="女友撒娇亲昵手机 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#playful-girlfriend-handheld-pov">女友撒娇亲昵手机 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=playful-girlfriend-handheld-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/playful-girlfriend-handheld-pov.jpg" alt="女友撒娇亲昵手机 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=playful-girlfriend-handheld-pov">女友撒娇亲昵手机 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code></sub><br/><sub>#男友POV #生活实拍 #互动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#playful-girlfriend-handheld-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=playful-girlfriend-handheld-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>女朋友向我撒娇，亲昵，手机拍摄视角，有晃动感觉</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov.jpg" alt="男友 POV" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov">男友 POV</a></strong><br/>
+      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov.jpg" alt="男友 POV" width="100%" /></a><br/>
+      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov">男友 POV</a></strong><br/>
       <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code></sub><br/><sub>#男友POV #生活实拍 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖屏 9:16，10 秒，一镜到底，不切镜。严格第一人称男友 POV：镜头就是男友的眼睛，男友绝不完整入镜，只允许手或前臂入画。真实 iPhone 手持拍摄感，画面轻微自然晃动，无字幕、无水印、无 Logo。
