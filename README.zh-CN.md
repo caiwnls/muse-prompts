@@ -2,8 +2,6 @@
 
 **[English](README.md) · 简体中文**
 
-▶ [在线内嵌视频画廊](https://caiwnls.github.io/muse-prompts/)
-
 ![Prompts](https://img.shields.io/badge/Prompts-132-ec4899?style=for-the-badge) ![Videos](https://img.shields.io/badge/Videos-120-7c3aed?style=for-the-badge) ![Images](https://img.shields.io/badge/Images-12-06b6d4?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-9-f59e0b?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 132 条完整提示词，120 条视频 + 12 张图片，9 大专题。每条都带封面、原视频/原图链接、来源和可复制的完整提示词。点封面打开原页面，点“观看”直接看结果。
@@ -11,6 +9,10 @@
 ## 🤖 添加到你的 AI 技能
 
 把本仓库链接发给你的 Muse / Codex / Gemini CLI，说：**“读这个 skill，帮我建提示词画廊。”** 它会按 [`muse-prompts/SKILL.md`](muse-prompts/SKILL.md) 在你的账号里建好画廊；数据在 [`prompts.json`](prompts.json)。生成图片/视频用你自己账号的额度。
+
+## 💖 赞助商
+
+> 赞助位开放中 — 欢迎 AI 图片/视频工具合作，通过 GitHub Issues 联系。
 
 ---
 

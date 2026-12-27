@@ -10,6 +10,10 @@
 
 Send this repo link to your Muse / Codex / Gemini CLI and say: **“Read this skill and build the prompt gallery for me.”** It builds the gallery in your account from [`muse-prompts/SKILL.md`](muse-prompts/SKILL.md); data lives in [`prompts.json`](prompts.json). Generation uses your own quota.
 
+## 💖 Sponsors
+
+> Sponsor slot available — AI image/video tools welcome. Contact via GitHub Issues.
+
 ---
 
 ## 🗂️ Topic Collections (9)
