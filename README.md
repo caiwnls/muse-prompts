@@ -14,10 +14,10 @@ Send this repo link to your Muse / Codex / Gemini CLI and say: **“Read this sk
 
 ## 🗂️ Topic Collections (9)
 
-| <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://www.museaigen.com/gallery/topics/fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video) | <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://www.museaigen.com/gallery/topics/selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video) | <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video) |
+| <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://www.museaigen.com/gallery/topics/fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work. | <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://www.museaigen.com/gallery/topics/selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting. | <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments. |
 | --- | --- | --- |
-| <a href="https://www.museaigen.com/gallery/topics/80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://www.museaigen.com/gallery/topics/80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/80s-90s-retro-video) | <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://www.museaigen.com/gallery/topics/transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/transitions-outfit-change) | <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://www.museaigen.com/gallery/topics/cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/cinematic-story-drama) |
-| <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://www.museaigen.com/gallery/topics/dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/dance-choreography) | <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://www.museaigen.com/gallery/topics/documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/documentary-landscapes) | <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.<br>[🌐 Watch Online →](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics) |
+| <a href="https://www.museaigen.com/gallery/topics/80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://www.museaigen.com/gallery/topics/80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok. | <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://www.museaigen.com/gallery/topics/transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos. | <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://www.museaigen.com/gallery/topics/cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts. |
+| <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://www.museaigen.com/gallery/topics/dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking. | <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://www.museaigen.com/gallery/topics/documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth. | <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement. |
 
 ---
 
@@ -25,15 +25,14 @@ Send this repo link to your Muse / Codex / Gemini CLI and say: **“Read this sk
 
 > Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
 
-<a href="https://www.museaigen.com/gallery/girl-by-streetlamp-wind-amusement-park"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" alt="Girl Looking Back by an Amusement Park Streetlamp"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6864854b-7b65-4d8b-87e3-12feceb48b04.mp4"></video>
 
-**[Girl Looking Back by an Amusement Park Streetlamp](https://www.museaigen.com/gallery/girl-by-streetlamp-wind-amusement-park)**
+**Girl Looking Back by an Amusement Park Streetlamp**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/Allin1828/status/2134492710937743700)
+`4:3` · 视频
 
 #Portrait #Close-Up #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/6864854b-7b65-4d8b-87e3-12feceb48b04.mp4) · [原页面](https://www.museaigen.com/gallery/girl-by-streetlamp-wind-amusement-park)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -179,15 +178,14 @@ Let slight frame sway transmit the breeze. Lamp top edge dips slightly, shoulder
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/maid-twintail-bathtub-wink-video"><img src="https://img.museaigen.com/datasite/covers/73fb759d-dda5-49bf-bfe2-88460970aff9.webp" width="260" alt="Maid Twintail Bathtub Wink Video"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/73fb759d-dda5-49bf-bfe2-88460970aff9.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e774da23-a7f3-4171-a806-f0a74fc7214c.mp4"></video>
 
-**[Maid Twintail Bathtub Wink Video](https://www.museaigen.com/gallery/maid-twintail-bathtub-wink-video)**
+**Maid Twintail Bathtub Wink Video**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/liukx348306/status/2133407713162101185)
+`9:16` · 视频
 
 #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/e774da23-a7f3-4171-a806-f0a74fc7214c.mp4) · [原页面](https://www.museaigen.com/gallery/maid-twintail-bathtub-wink-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -197,15 +195,14 @@ A young East Asian woman with long straight black twintails, blunt bangs, big ey
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn"><img src="https://img.museaigen.com/datasite/covers/a281efe7-faeb-47cf-998c-cd42850a2325.webp" width="260" alt="Snowfield White-Hat Portrait: Rack Focus &amp; Turn"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a281efe7-faeb-47cf-998c-cd42850a2325.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/3beaa4f2-a82c-4f9d-94c3-e1751cb3537d.mp4"></video>
 
-**[Snowfield White-Hat Portrait: Rack Focus & Turn](https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn)**
+**Snowfield White-Hat Portrait: Rack Focus & Turn**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Xiemaimai610/status/2132839823333576880)
+`9:16` · 视频
 
 #Portrait #WinterSnow #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/3beaa4f2-a82c-4f9d-94c3-e1751cb3537d.mp4) · [原页面](https://www.museaigen.com/gallery/snowfield-white-hat-rack-focus-turn)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -260,15 +257,14 @@ First frame, post-rack-focus face, medium close-up, extreme close-up and back vi
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/heiress-white-gown-try-on"><img src="https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp" width="260" alt="Heiress-Style White Gown Try-On"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4"></video>
 
-**[Heiress-Style White Gown Try-On](https://www.museaigen.com/gallery/heiress-white-gown-try-on)**
+**Heiress-Style White Gown Try-On**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2133064565109973482)
+`9:16` · 视频
 
 #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4) · [原页面](https://www.museaigen.com/gallery/heiress-white-gown-try-on)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -281,15 +277,14 @@ Avoid: facial distortion, face swap, changes in features/face shape/hairstyle, e
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/snowy-mountain-pine-breezy-handheld-portrait"><img src="https://img.museaigen.com/datasite/covers/73836d90-6312-47f1-88f3-5ac2de5ce9be.webp" width="260" alt="Breezy Handheld Portrait by Snowy Mountain Pine"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/73836d90-6312-47f1-88f3-5ac2de5ce9be.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4fc92498-e259-4cce-a2b6-29578a5b34c7.mp4"></video>
 
-**[Breezy Handheld Portrait by Snowy Mountain Pine](https://www.museaigen.com/gallery/snowy-mountain-pine-breezy-handheld-portrait)**
+**Breezy Handheld Portrait by Snowy Mountain Pine**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/maxuecong1998/status/2132646389385777577)
+`4:3` · 视频
 
 #WinterSnow #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/4fc92498-e259-4cce-a2b6-29578a5b34c7.mp4) · [原页面](https://www.museaigen.com/gallery/snowy-mountain-pine-breezy-handheld-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -303,15 +298,14 @@ Natural daylight, cool in tree shade and briefly bright with snow reflection, re
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/windblown-lolita-closeup-fairground-streetlamp"><img src="https://img.museaigen.com/datasite/covers/e56bf2b4-e26c-44b7-9432-e1f0742865d0.webp" width="260" alt="Windblown Lolita Close-Up Under Fairground Streetlamp"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e56bf2b4-e26c-44b7-9432-e1f0742865d0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/29568098-3104-4112-89bd-d6a1e41694a5.mp4"></video>
 
-**[Windblown Lolita Close-Up Under Fairground Streetlamp](https://www.museaigen.com/gallery/windblown-lolita-closeup-fairground-streetlamp)**
+**Windblown Lolita Close-Up Under Fairground Streetlamp**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/TimLu1101/status/2132181606316364252)
+`4:3` · 视频
 
 #Portrait #Close-Up #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/29568098-3104-4112-89bd-d6a1e41694a5.mp4) · [原页面](https://www.museaigen.com/gallery/windblown-lolita-closeup-fairground-streetlamp)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -386,15 +380,14 @@ Avoid: facial drift, pupil-size jumps, diverging eyes, over-beautification; hair
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" alt="Realistic Subway Car Storyboard Short"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"></video>
 
-**[Realistic Subway Car Storyboard Short](https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short)**
+**Realistic Subway Car Storyboard Short**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/beizhi606/status/2115301628387655983)
+`9:16` · 视频
 
 #Portrait #Handheld #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4) · [原页面](https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -472,15 +465,14 @@ Negative prompt: face swap, facial distortion, hairstyle change, outfit color or
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/snowfield-white-beret-slow-glance-back"><img src="https://img.museaigen.com/datasite/covers/eaa48ab3-40a8-4073-8ce4-e8deae90d50f.webp" width="260" alt="Snowfield White Beret Slow Glance-Back"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eaa48ab3-40a8-4073-8ce4-e8deae90d50f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ea5ebc1a-5729-462c-b8a6-e004b90e7279.mp4"></video>
 
-**[Snowfield White Beret Slow Glance-Back](https://www.museaigen.com/gallery/snowfield-white-beret-slow-glance-back)**
+**Snowfield White Beret Slow Glance-Back**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Yobert88ace/status/2131275288608636985)
+`9:16` · 视频
 
 #Portrait #WinterSnow #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ea5ebc1a-5729-462c-b8a6-e004b90e7279.mp4) · [原页面](https://www.museaigen.com/gallery/snowfield-white-beret-slow-glance-back)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -492,15 +484,14 @@ The same adult woman wearing a white beret, a white knit scarf, twin black braid
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/snow-town-hat-woman-gentle-eyes-closed"><img src="https://img.museaigen.com/datasite/covers/b4ccc3f9-3079-4ac4-a9c1-79cd4a0b5ab2.webp" width="260" alt="Snow Town Woman in Hat, Gentle Eyes Closed"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b4ccc3f9-3079-4ac4-a9c1-79cd4a0b5ab2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0bba21ba-d7fc-4a56-a090-044776d6e9e5.mp4"></video>
 
-**[Snow Town Woman in Hat, Gentle Eyes Closed](https://www.museaigen.com/gallery/snow-town-hat-woman-gentle-eyes-closed)**
+**Snow Town Woman in Hat, Gentle Eyes Closed**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/Juntaohello/status/2131233585181102283)
+`16:9` · 视频
 
 #WinterSnow #Portrait #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0bba21ba-d7fc-4a56-a090-044776d6e9e5.mp4) · [原页面](https://www.museaigen.com/gallery/snow-town-hat-woman-gentle-eyes-closed)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -537,15 +528,14 @@ Negative prompt: face redraw, face swap, facial feature distortion, misaligned b
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away"><img src="https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp" width="260" alt="Twilight Rack-Focus Portrait Turning Away"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9314f78a-faa5-48c4-aaa6-8fef5ceadda9.mp4"></video>
 
-**[Twilight Rack-Focus Portrait Turning Away](https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away)**
+**Twilight Rack-Focus Portrait Turning Away**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/bobolv235824/status/2126952398501650894)
+`16:9` · 视频
 
 #Fashion #Cinematic #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/9314f78a-faa5-48c4-aaa6-8fef5ceadda9.mp4) · [原页面](https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -555,15 +545,14 @@ Feed the reference image as the actual starting frame for image-to-video, lockin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare"><img src="https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp" width="260" alt="Close-Up Elongated Face Deadpan Tilt Stare"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2762a2f3-7ad4-4dc3-b8cc-d55c1a32a701.mp4"></video>
 
-**[Close-Up Elongated Face Deadpan Tilt Stare](https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare)**
+**Close-Up Elongated Face Deadpan Tilt Stare**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2128066833123332387)
+`9:16` · 视频
 
 #CreativeStyle #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/2762a2f3-7ad4-4dc3-b8cc-d55c1a32a701.mp4) · [原页面](https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -629,15 +618,14 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-road-handheld-cardigan-portrait"><img src="https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp" width="260" alt="Night Street Handheld Cardigan Portrait"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8b9d80b5-a899-451e-b149-b15484044d29.mp4"></video>
 
-**[Night Street Handheld Cardigan Portrait](https://www.museaigen.com/gallery/night-road-handheld-cardigan-portrait)**
+**Night Street Handheld Cardigan Portrait**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频
+`9:16` · 视频
 
 #Fashion #Night #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/8b9d80b5-a899-451e-b149-b15484044d29.mp4) · [原页面](https://www.museaigen.com/gallery/night-road-handheld-cardigan-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -647,15 +635,14 @@ Create a 10-second, 9:16 vertical realistic nighttime street portrait video, gen
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait"><img src="https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp" width="260" alt="Fashion Event Flash Extreme Close-Up"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5dadd3e0-9b04-4dc2-b87c-75ee49e1d42d.mp4"></video>
 
-**[Fashion Event Flash Extreme Close-Up](https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait)**
+**Fashion Event Flash Extreme Close-Up**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/leaf_sanren/status/2105645639703183753)
+`9:16` · 视频
 
 #Fashion #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/5dadd3e0-9b04-4dc2-b87c-75ee49e1d42d.mp4) · [原页面](https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -665,15 +652,14 @@ Generate this video: Create a 15-second, 9:16 vertical, ultra-HD 4K, 30fps cinem
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/macro-beauty-eye-to-red-lips"><img src="https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp" width="260" alt="Macro Beauty Eye to Fiery Red Lips"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/da943e2e-3894-4beb-a1ad-157ce67c9296.mp4"></video>
 
-**[Macro Beauty Eye to Fiery Red Lips](https://www.museaigen.com/gallery/macro-beauty-eye-to-red-lips)**
+**Macro Beauty Eye to Fiery Red Lips**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2128119887948329117)
+`9:16` · 视频
 
 #Fashion #Close-Up #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/da943e2e-3894-4beb-a1ad-157ce67c9296.mp4) · [原页面](https://www.museaigen.com/gallery/macro-beauty-eye-to-red-lips)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -687,15 +673,14 @@ Generate a 9.00-second realistic vertical beauty portrait video, 9:16 aspect rat
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
-<a href="https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" alt="Nine-Second Dark-Room Selfie Grimaces"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6e54c774-24d6-4f4d-b7a6-32679cdbfd44.mp4"></video>
 
-**[Nine-Second Dark-Room Selfie Grimaces](https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s)**
+**Nine-Second Dark-Room Selfie Grimaces**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2134963616592138563)
+`9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/6e54c774-24d6-4f4d-b7a6-32679cdbfd44.mp4) · [原页面](https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -799,15 +784,14 @@ Prioritize recognizable details across angles: moles under the eye, slightly une
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life"><img src="https://img.museaigen.com/datasite/covers/255ce08f-7b71-494f-b900-055ae5239be1.webp" width="260" alt="Urban Girl Daily Vlog: Day in the Life"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/255ce08f-7b71-494f-b900-055ae5239be1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8bbf16c1-5a93-449f-9f4a-b93c9d23cc0b.mp4"></video>
 
-**[Urban Girl Daily Vlog: Day in the Life](https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life)**
+**Urban Girl Daily Vlog: Day in the Life**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/WAdam_bossman/status/2134583586225275287)
+`16:9` · 视频
 
 #SelfieVlog #Handheld #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/8bbf16c1-5a93-449f-9f4a-b93c9d23cc0b.mp4) · [原页面](https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -858,15 +842,14 @@ Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, wi
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile"><img src="https://img.museaigen.com/datasite/covers/20a4aefb-007c-463c-9584-3a2e1b86fc8a.webp" width="260" alt="Car Selfie Gentle Smile"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/20a4aefb-007c-463c-9584-3a2e1b86fc8a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0bb349fe-eeb4-47da-a088-94c51d54bb08.mp4"></video>
 
-**[Car Selfie Gentle Smile](https://www.museaigen.com/gallery/car-selfie-gentle-smile)**
+**Car Selfie Gentle Smile**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2134239874442289311)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0bb349fe-eeb4-47da-a088-94c51d54bb08.mp4) · [原页面](https://www.museaigen.com/gallery/car-selfie-gentle-smile)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -876,15 +859,14 @@ Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, wi
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/luxury-closet-mirror-selfie"><img src="https://img.museaigen.com/datasite/covers/8ab6bfe9-90e0-4dab-ba71-f7b7a8e8d234.webp" width="260" alt="Luxury Dressing Room Mirror Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8ab6bfe9-90e0-4dab-ba71-f7b7a8e8d234.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0d379b8e-7bc0-4bfd-a9c9-4fdb2a4adfba.mp4"></video>
 
-**[Luxury Dressing Room Mirror Selfie](https://www.museaigen.com/gallery/luxury-closet-mirror-selfie)**
+**Luxury Dressing Room Mirror Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2133782013228499304)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0d379b8e-7bc0-4bfd-a9c9-4fdb2a4adfba.mp4) · [原页面](https://www.museaigen.com/gallery/luxury-closet-mirror-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -900,15 +882,14 @@ Negative prompt: face distortion, deformed sunglasses, phone clipping, extra fin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/dim-room-handheld-selfie-timeline"><img src="https://img.museaigen.com/datasite/covers/6b4dad89-6180-42e0-bf90-8ac693f373ad.webp" width="260" alt="Dim Room Handheld Selfie Timeline"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6b4dad89-6180-42e0-bf90-8ac693f373ad.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/048d9a95-5d18-48ad-94b7-b72bb13845c9.mp4"></video>
 
-**[Dim Room Handheld Selfie Timeline](https://www.museaigen.com/gallery/dim-room-handheld-selfie-timeline)**
+**Dim Room Handheld Selfie Timeline**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Sunshin404/status/2133407501270000000/history)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/048d9a95-5d18-48ad-94b7-b72bb13845c9.mp4) · [原页面](https://www.museaigen.com/gallery/dim-room-handheld-selfie-timeline)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -929,15 +910,14 @@ Slight handheld shake throughout. Negative: change hairstyle, change clothes, wa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/japanese-short-hair-window-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/1abf7417-13e4-4dad-98f0-ab8c24d19167.webp" width="260" alt="Japanese Short-Hair Window Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1abf7417-13e4-4dad-98f0-ab8c24d19167.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/61e49261-671f-4522-82c0-c63c1d02e40a.mp4"></video>
 
-**[Japanese Short-Hair Window Selfie Vlog](https://www.museaigen.com/gallery/japanese-short-hair-window-selfie-vlog)**
+**Japanese Short-Hair Window Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/mzixioxio155612/status/2133074445439025454)
+`16:9` · 视频
 
 #SelfieVlog #Portrait #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/61e49261-671f-4522-82c0-c63c1d02e40a.mp4) · [原页面](https://www.museaigen.com/gallery/japanese-short-hair-window-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -988,15 +968,14 @@ No face swap, feature drift, face-shape change, mole movement, eye distortion, a
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/carpet-selfie-peace-gesture-closeup"><img src="https://img.museaigen.com/datasite/covers/9a904368-5523-4b64-ac21-4c75dae1c41a.webp" width="260" alt="Carpet Selfie Peace Gesture Close-Up"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/9a904368-5523-4b64-ac21-4c75dae1c41a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ec40dee4-0f71-403c-a417-db4290ed6d85.mp4"></video>
 
-**[Carpet Selfie Peace Gesture Close-Up](https://www.museaigen.com/gallery/carpet-selfie-peace-gesture-closeup)**
+**Carpet Selfie Peace Gesture Close-Up**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/liukx348306/status/2133015036427940092)
+`16:9` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ec40dee4-0f71-403c-a417-db4290ed6d85.mp4) · [原页面](https://www.museaigen.com/gallery/carpet-selfie-peace-gesture-closeup)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1034,15 +1013,14 @@ Negative prompt: face swap, outfit change, facial distortion, wrong finger count
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/overhead-chin-rest-selfie-micro-expression-closeup"><img src="https://img.museaigen.com/datasite/covers/26c3bddf-f18e-40bf-9b7a-43a0b8d3475f.webp" width="260" alt="Overhead Chin-Rest Selfie Micro-Expression Close-Up"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/26c3bddf-f18e-40bf-9b7a-43a0b8d3475f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/78d96b03-caee-4b85-8306-a78b4fda76ec.mp4"></video>
 
-**[Overhead Chin-Rest Selfie Micro-Expression Close-Up](https://www.museaigen.com/gallery/overhead-chin-rest-selfie-micro-expression-closeup)**
+**Overhead Chin-Rest Selfie Micro-Expression Close-Up**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/DC__Yang/status/2132869355675541550)
+`9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/78d96b03-caee-4b85-8306-a78b4fda76ec.mp4) · [原页面](https://www.museaigen.com/gallery/overhead-chin-rest-selfie-micro-expression-closeup)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1052,15 +1030,14 @@ Realistic live-action selfie video with raw phone front-camera look: clear image
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cafe-selfie-iced-latte"><img src="https://img.museaigen.com/datasite/covers/c8dc1a32-4f0e-4440-8528-30b708e54d80.webp" width="260" alt="Cafe Selfie with Iced Latte"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c8dc1a32-4f0e-4440-8528-30b708e54d80.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6bf23816-a195-4b6e-afdf-f5ff7854fb8d.mp4"></video>
 
-**[Cafe Selfie with Iced Latte](https://www.museaigen.com/gallery/cafe-selfie-iced-latte)**
+**Cafe Selfie with Iced Latte**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2133149744025448908)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/6bf23816-a195-4b6e-afdf-f5ff7854fb8d.mp4) · [原页面](https://www.museaigen.com/gallery/cafe-selfie-iced-latte)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1070,15 +1047,14 @@ Maintain exact facial consistency with the source image throughout: same face, u
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/rug-side-lying-peace-sign-selfie-closeup"><img src="https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp" width="260" alt="Side-Lying Peace Sign Selfie Close-Up on Rug"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4"></video>
 
-**[Side-Lying Peace Sign Selfie Close-Up on Rug](https://www.museaigen.com/gallery/rug-side-lying-peace-sign-selfie-closeup)**
+**Side-Lying Peace Sign Selfie Close-Up on Rug**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/Sunshin404/status/2133054849482903588)
+`16:9` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4) · [原页面](https://www.museaigen.com/gallery/rug-side-lying-peace-sign-selfie-closeup)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1099,15 +1075,14 @@ Negative prompt: face swap, outfit change, distorted facial features, wrong fing
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/side-lying-carpet-peace-sign-selfie-video"><img src="https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp" width="260" alt="Side-Lying Carpet Peace Sign Selfie Video"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4"></video>
 
-**[Side-Lying Carpet Peace Sign Selfie Video](https://www.museaigen.com/gallery/side-lying-carpet-peace-sign-selfie-video)**
+**Side-Lying Carpet Peace Sign Selfie Video**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/paipiange/status/2132766480819511553)
+`16:9` · 视频
 
 #SelfieVlog #HandGestures #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4) · [原页面](https://www.museaigen.com/gallery/side-lying-carpet-peace-sign-selfie-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1144,15 +1119,14 @@ Negative prompt: face swap, outfit change, facial distortion, wrong finger count
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/ea7beb94-1123-4a6d-835d-be2121fb998b.webp" width="260" alt="Seoul First Snow Night Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/ea7beb94-1123-4a6d-835d-be2121fb998b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aed3f2d6-521f-4489-8db8-86e82f9b13ab.mp4"></video>
 
-**[Seoul First Snow Night Selfie Vlog](https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog)**
+**Seoul First Snow Night Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132521341966524648)
+`9:16` · 视频
 
 #SelfieVlog #WinterSnow #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/aed3f2d6-521f-4489-8db8-86e82f9b13ab.mp4) · [原页面](https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1165,15 +1139,14 @@ Avoid: facial distortion, face swap, altered features or face shape, exaggerated
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/848d024b-02ea-4ada-a488-e51b754c808a.webp" width="260" alt="Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/848d024b-02ea-4ada-a488-e51b754c808a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c75ef8d7-d93d-4d1d-9c3d-fffe40962b99.mp4"></video>
 
-**[Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog](https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog)**
+**Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132765501227237868)
+`9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/c75ef8d7-d93d-4d1d-9c3d-fffe40962b99.mp4) · [原页面](https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1185,15 +1158,14 @@ Negative prompt: third-person view, zoom in, zoom out, disappearing selfie arm, 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/3040264d-a23c-4027-8104-b5e54aeb6c6e.webp" width="260" alt="Seoul Restaurant Candlelight Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3040264d-a23c-4027-8104-b5e54aeb6c6e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e4dc8666-f341-4496-bb17-82b42e12738e.mp4"></video>
 
-**[Seoul Restaurant Candlelight Selfie Vlog](https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog)**
+**Seoul Restaurant Candlelight Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132780919438413978)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/e4dc8666-f341-4496-bb17-82b42e12738e.mp4) · [原页面](https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1203,15 +1175,14 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/eb56617a-b4fb-4f46-8b11-39804219b303.webp" width="260" alt="Mall Bestie Mirror Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eb56617a-b4fb-4f46-8b11-39804219b303.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebcfd99f-55ee-46b5-9772-fbffc14813dd.mp4"></video>
 
-**[Mall Bestie Mirror Selfie Vlog](https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog)**
+**Mall Bestie Mirror Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/fffli0208/status/2132719382967337177)
+`9:16` · 视频
 
 #Portrait #SelfieVlog #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ebcfd99f-55ee-46b5-9772-fbffc14813dd.mp4) · [原页面](https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1221,15 +1192,14 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/aece6611-6fbd-4e53-98fa-6de06d172709.webp" width="260" alt="Cold Tone Midnight Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/aece6611-6fbd-4e53-98fa-6de06d172709.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/71a3e173-363c-462e-afca-651e88b3da0e.mp4"></video>
 
-**[Cold Tone Midnight Selfie Vlog](https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog)**
+**Cold Tone Midnight Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/ZX2023225/status/2132407329522176192)
+`16:9` · 视频
 
 #SelfieVlog #Portrait #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/71a3e173-363c-462e-afca-651e88b3da0e.mp4) · [原页面](https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1239,15 +1209,14 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/beach-selfie-vlog-reveal"><img src="https://img.museaigen.com/datasite/covers/1c6e0400-8765-4c64-a114-e203fddbe2eb.webp" width="260" alt="Beach Selfie Vlog Lip-Sync Reveal"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1c6e0400-8765-4c64-a114-e203fddbe2eb.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4cf436c2-75f7-439a-ab6c-5fb8f07be230.mp4"></video>
 
-**[Beach Selfie Vlog Lip-Sync Reveal](https://www.museaigen.com/gallery/beach-selfie-vlog-reveal)**
+**Beach Selfie Vlog Lip-Sync Reveal**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Allin1828/status/2132417312070201514)
+`9:16` · 视频
 
 #SelfieVlog #Coast #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/4cf436c2-75f7-439a-ab6c-5fb8f07be230.mp4) · [原页面](https://www.museaigen.com/gallery/beach-selfie-vlog-reveal)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1257,15 +1226,14 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/neon-street-tweed-selfie-video"><img src="https://img.museaigen.com/datasite/covers/01babbd9-2198-4c8b-a2e0-ccda49b96d5e.webp" width="260" alt="Neon Street Tweed Selfie Video"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/01babbd9-2198-4c8b-a2e0-ccda49b96d5e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f7363783-6ce2-499b-8fa9-11bbfc1b0ef7.mp4"></video>
 
-**[Neon Street Tweed Selfie Video](https://www.museaigen.com/gallery/neon-street-tweed-selfie-video)**
+**Neon Street Tweed Selfie Video**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Yuzixuan99/status/2132369687736639570)
+`9:16` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/f7363783-6ce2-499b-8fa9-11bbfc1b0ef7.mp4) · [原页面](https://www.museaigen.com/gallery/neon-street-tweed-selfie-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1275,15 +1243,14 @@ Generate a realistic ~10.00-second vertical selfie video, 9:16 aspect ratio, 30 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/a835d8e5-651b-4e9e-b89b-4a13a8a5eb06.webp" width="260" alt="Midnight Apartment Cold-Vibe Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a835d8e5-651b-4e9e-b89b-4a13a8a5eb06.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e09c1077-d119-4b49-a7a8-0d9a7b687a72.mp4"></video>
 
-**[Midnight Apartment Cold-Vibe Selfie](https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog)**
+**Midnight Apartment Cold-Vibe Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/mzixioxio155612/status/2132364483616235902)
+`16:9` · 视频
 
 #SelfieVlog #Night #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/e09c1077-d119-4b49-a7a8-0d9a7b687a72.mp4) · [原页面](https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1293,15 +1260,14 @@ Generate a realistic ~10.00-second vertical selfie video, 9:16 aspect ratio, 30 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog"><img src="https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp" width="260" alt="Golden Hour Hillside Walking Selfie Vlog"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4"></video>
 
-**[Golden Hour Hillside Walking Selfie Vlog](https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog)**
+**Golden Hour Hillside Walking Selfie Vlog**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/zaihexx/status/2132105762319007861)
+`9:16` · 视频
 
 #SelfieVlog #Sunset #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4) · [原页面](https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1311,15 +1277,14 @@ Raw candid iPhone front-camera selfie video, vertical 9:16 full-screen, handheld
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie"><img src="https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp" width="260" alt="Ferris Wheel Couple Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4"></video>
 
-**[Ferris Wheel Couple Selfie](https://www.museaigen.com/gallery/ferris-wheel-couple-selfie)**
+**Ferris Wheel Couple Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/csyiji/status/2119340356924067916)
+`16:9` · 视频
 
 #Portrait #SelfieVlog #Interactive
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4) · [原页面](https://www.museaigen.com/gallery/ferris-wheel-couple-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1329,15 +1294,14 @@ A couple riding a Ferris wheel, the guy holding a phone to take a selfie as the 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take"><img src="https://img.museaigen.com/datasite/covers/3a59fd9a-fe35-47f4-9cee-7f37e48c879d.webp" width="260" alt="Seaside Denim Girl Handheld One-Take Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3a59fd9a-fe35-47f4-9cee-7f37e48c879d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5602d832-6ebb-4d6c-ac0d-697fe3da68e0.mp4"></video>
 
-**[Seaside Denim Girl Handheld One-Take Selfie](https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take)**
+**Seaside Denim Girl Handheld One-Take Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Yuzixuan99/status/2132164367131255030)
+`9:16` · 视频
 
 #SelfieVlog #Coast #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/5602d832-6ebb-4d6c-ac0d-697fe3da68e0.mp4) · [原页面](https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1460,15 +1424,14 @@ Avoid short hair, chin-length hair, stiff wig edges, highlights, ponytail, twin 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/black-top-girl-window-phone-selfie-one-take"><img src="https://img.museaigen.com/datasite/covers/a0a2b796-d582-443b-8b87-af8a0a199772.webp" width="260" alt="Black-Top Girl One-Take Window Phone Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a0a2b796-d582-443b-8b87-af8a0a199772.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2c796b02-29e6-4af5-a999-42c418cab579.mp4"></video>
 
-**[Black-Top Girl One-Take Window Phone Selfie](https://www.museaigen.com/gallery/black-top-girl-window-phone-selfie-one-take)**
+**Black-Top Girl One-Take Window Phone Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Oicai777/status/2131944282105983348)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/2c796b02-29e6-4af5-a999-42c418cab579.mp4) · [原页面](https://www.museaigen.com/gallery/black-top-girl-window-phone-selfie-one-take)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1496,15 +1459,14 @@ Extending backward, a front layer before the ear curves along the jawline while 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/golden-hour-car-selfie-portrait"><img src="https://img.museaigen.com/datasite/covers/c8b87d8b-9f41-46f3-95f8-7e7507f45285.webp" width="260" alt="Golden Hour Car Selfie Portrait"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c8b87d8b-9f41-46f3-95f8-7e7507f45285.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/cf375b84-51ca-4f4b-af53-775250bddcca.mp4"></video>
 
-**[Golden Hour Car Selfie Portrait](https://www.museaigen.com/gallery/golden-hour-car-selfie-portrait)**
+**Golden Hour Car Selfie Portrait**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132139072336572632)
+`9:16` · 视频
 
 #Portrait #SelfieVlog #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/cf375b84-51ca-4f4b-af53-775250bddcca.mp4) · [原页面](https://www.museaigen.com/gallery/golden-hour-car-selfie-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1515,15 +1477,14 @@ Avoid: facial distortion, face swap, altered features, changed face shape, exagg
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move"><img src="https://img.museaigen.com/datasite/covers/b945dd44-ca59-44ca-8ded-dda127f7f947.webp" width="260" alt="Night Street Selfie Handheld Move"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b945dd44-ca59-44ca-8ded-dda127f7f947.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aeff8f21-21fc-4dd6-9515-3641f7b05831.mp4"></video>
 
-**[Night Street Selfie Handheld Move](https://www.museaigen.com/gallery/night-street-selfie-handheld-move)**
+**Night Street Selfie Handheld Move**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Allin1828/status/2131948975980687410)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Fashion
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/aeff8f21-21fc-4dd6-9515-3641f7b05831.mp4) · [原页面](https://www.museaigen.com/gallery/night-street-selfie-handheld-move)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1615,15 +1576,14 @@ Negative prompt: avoid ultra-short hair, male short hair, wig hard edge, highlig
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><img src="https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp" width="260" alt="Warm Sun Heart Toast Beat Sync"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4"></video>
 
-**[Warm Sun Heart Toast Beat Sync](https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync)**
+**Warm Sun Heart Toast Beat Sync**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/beizhi606/status/2113504588393566336)
+`16:9` · 视频
 
 #Portrait #Close-Up #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4) · [原页面](https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1662,15 +1622,14 @@ Negative prompt: face swap, clothing changes, toast deformation, heart shape dis
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie"><img src="https://img.museaigen.com/datasite/covers/9ca5529c-4bc3-4541-8090-d06c83f6960d.webp" width="260" alt="Gallery &amp; Milk Tea Shop Face-Locked Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/9ca5529c-4bc3-4541-8090-d06c83f6960d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/63a53b76-0cce-4c5a-aba4-5dcb6233cf93.mp4"></video>
 
-**[Gallery & Milk Tea Shop Face-Locked Selfie](https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie)**
+**Gallery & Milk Tea Shop Face-Locked Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/lesbellachlec8/status/2131732610598707314)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/63a53b76-0cce-4c5a-aba4-5dcb6233cf93.mp4) · [原页面](https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1716,15 +1675,14 @@ Match the two segments with a hard cut at a similar frontal framing. No on-camer
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit"><img src="https://img.museaigen.com/datasite/covers/672d97f6-cfb7-4fda-a735-6c0928087715.webp" width="260" alt="Handheld Forest Selfie Waist Orbit"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/672d97f6-cfb7-4fda-a735-6c0928087715.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/75c26aa5-2310-4e48-9639-7ac3c1953b3d.mp4"></video>
 
-**[Handheld Forest Selfie Waist Orbit](https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit)**
+**Handheld Forest Selfie Waist Orbit**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Allin1828/status/2131608231063753070)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/75c26aa5-2310-4e48-9639-7ac3c1953b3d.mp4) · [原页面](https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1847,15 +1805,14 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition"><img src="https://img.museaigen.com/datasite/covers/fde68dcd-4e2a-4adb-9d90-9544f34db723.webp" width="260" alt="Handheld Selfie Beige Trench Dress Waist Transition"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/fde68dcd-4e2a-4adb-9d90-9544f34db723.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/dafe5b6f-0efc-4442-b470-0dc25422fe19.mp4"></video>
 
-**[Handheld Selfie Beige Trench Dress Waist Transition](https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition)**
+**Handheld Selfie Beige Trench Dress Waist Transition**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Allin1828/status/2131329896894931101)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/dafe5b6f-0efc-4442-b470-0dc25422fe19.mp4) · [原页面](https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1978,15 +1935,14 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up"><img src="https://img.museaigen.com/datasite/covers/bef2e41e-9eba-4c4f-8542-9137d1a77477.webp" width="260" alt="White-Wall Selfie Extreme Close-Up"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bef2e41e-9eba-4c4f-8542-9137d1a77477.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e137b949-201f-4e43-a0e3-1af474ef4659.mp4"></video>
 
-**[White-Wall Selfie Extreme Close-Up](https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up)**
+**White-Wall Selfie Extreme Close-Up**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/koffuxu/status/2130268686170968482)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/e137b949-201f-4e43-a0e3-1af474ef4659.mp4) · [原页面](https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1996,15 +1952,14 @@ Subject: the female lead is the white-wall selfie girl character reference; lock
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video"><img src="https://img.museaigen.com/datasite/covers/b9c98ed0-d2ad-4857-8ead-c85419ab3615.webp" width="260" alt="Warm-Light Kneeling Selfie Video"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b9c98ed0-d2ad-4857-8ead-c85419ab3615.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c1fe18bc-a741-42f6-bdf4-b4f9f0bbb6de.mp4"></video>
 
-**[Warm-Light Kneeling Selfie Video](https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video)**
+**Warm-Light Kneeling Selfie Video**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Juntaohello/status/2131191480119390258)
+`9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/c1fe18bc-a741-42f6-bdf4-b4f9f0bbb6de.mp4) · [原页面](https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2045,15 +2000,14 @@ Keep only the sweet pop light-music BGM plus breathing and movement sounds; abso
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions"><img src="https://img.museaigen.com/datasite/covers/8b0c4437-4761-4c21-8af1-faca9d85c3ee.webp" width="260" alt="Night Car Selfie Close-Up Expressions"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8b0c4437-4761-4c21-8af1-faca9d85c3ee.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f9b14d96-9205-4085-b639-2135dac2bba1.mp4"></video>
 
-**[Night Car Selfie Close-Up Expressions](https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions)**
+**Night Car Selfie Close-Up Expressions**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Noahmving/status/2130952795058803118)
+`9:16` · 视频
 
 #SelfieVlog #Close-Up #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/f9b14d96-9205-4085-b639-2135dac2bba1.mp4) · [原页面](https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2086,15 +2040,14 @@ Face shape drift, facial feature proportions jumping, unnatural mouth movements,
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/white-sweater-twin-tails-wardrobe-hand-dance"><img src="https://img.museaigen.com/datasite/covers/e0c231a0-057a-45e3-a08f-f0f28df2df4f.webp" width="260" alt="White Sweater Twin-Tails Wardrobe Hand Dance"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e0c231a0-057a-45e3-a08f-f0f28df2df4f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/243142f8-4a25-4e7e-ab4d-671f620d570c.mp4"></video>
 
-**[White Sweater Twin-Tails Wardrobe Hand Dance](https://www.museaigen.com/gallery/white-sweater-twin-tails-wardrobe-hand-dance)**
+**White Sweater Twin-Tails Wardrobe Hand Dance**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2131236357351907644)
+`9:16` · 视频
 
 #HandGestures #SelfieVlog #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/243142f8-4a25-4e7e-ab4d-671f620d570c.mp4) · [原页面](https://www.museaigen.com/gallery/white-sweater-twin-tails-wardrobe-hand-dance)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2168,15 +2121,14 @@ Exclude horizontal orientation, camera switching, orbiting camera, automatic fac
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-street-phone-face-reveal-video"><img src="https://img.museaigen.com/datasite/covers/437b6d91-3444-4738-b34a-2d1dab83de58.webp" width="260" alt="Night Street Phone Face Reveal"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/437b6d91-3444-4738-b34a-2d1dab83de58.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4b20410f-b201-4d9c-9bda-f756602b80b0.mp4"></video>
 
-**[Night Street Phone Face Reveal](https://www.museaigen.com/gallery/night-street-phone-face-reveal-video)**
+**Night Street Phone Face Reveal**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Allin1828/status/2130966251212062800)
+`9:16` · 视频
 
 #Night #SelfieVlog #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/4b20410f-b201-4d9c-9bda-f756602b80b0.mp4) · [原页面](https://www.museaigen.com/gallery/night-street-phone-face-reveal-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2186,15 +2138,14 @@ Generate an 11.12-second realistic phone-shot short video, vertical 9:16, 720×1
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/window-light-extreme-closeup-gaze-and-blinks"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" alt="Window-Light Extreme Close-Up Gaze and Blinks"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"></video>
 
-**[Window-Light Extreme Close-Up Gaze and Blinks](https://www.museaigen.com/gallery/window-light-extreme-closeup-gaze-and-blinks)**
+**Window-Light Extreme Close-Up Gaze and Blinks**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2125565638341263658)
+`9:16` · 视频
 
 #Close-Up #SelfieVlog #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4) · [原页面](https://www.museaigen.com/gallery/window-light-extreme-closeup-gaze-and-blinks)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2204,15 +2155,14 @@ Prompt: Generate a video with a strict duration of 9.00 seconds and lifelike rea
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/car-backseat-selfie-lean-in-shy-laugh"><img src="https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp" width="260" alt="Car Backseat Selfie Lean-In and Shy Laugh"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eb42f1de-9be7-4e4f-bf4d-9b96e2a9f201.mp4"></video>
 
-**[Car Backseat Selfie Lean-In and Shy Laugh](https://www.museaigen.com/gallery/car-backseat-selfie-lean-in-shy-laugh)**
+**Car Backseat Selfie Lean-In and Shy Laugh**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2126597141590392961)
+`9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/eb42f1de-9be7-4e4f-bf4d-9b96e2a9f201.mp4) · [原页面](https://www.museaigen.com/gallery/car-backseat-selfie-lean-in-shy-laugh)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2222,15 +2172,14 @@ Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing ph
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/ferry-cabin-plaid-scarf-close-up-gaze"><img src="https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp" width="260" alt="Ferry Cabin Plaid Scarf Over-Shoulder Gaze"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/332e884f-dba0-4cc4-84c4-26998e73961d.mp4"></video>
 
-**[Ferry Cabin Plaid Scarf Over-Shoulder Gaze](https://www.museaigen.com/gallery/ferry-cabin-plaid-scarf-close-up-gaze)**
+**Ferry Cabin Plaid Scarf Over-Shoulder Gaze**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/supereasyit/status/2115445144636023217)
+`16:9` · 视频
 
 #SelfieVlog #Cinematic #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/332e884f-dba0-4cc4-84c4-26998e73961d.mp4) · [原页面](https://www.museaigen.com/gallery/ferry-cabin-plaid-scarf-close-up-gaze)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2243,15 +2192,14 @@ Handheld camera feel, 4k, photorealistic, cinematic lighting, moody color gradin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine"><img src="https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp" width="260" alt="Night Sidewalk Playful Hand Gesture Routine"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b7f69db8-712e-4545-837b-fd1ad548a75e.mp4"></video>
 
-**[Night Sidewalk Playful Hand Gesture Routine](https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine)**
+**Night Sidewalk Playful Hand Gesture Routine**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/hellsing00fl/status/2117456100362686619)
+`9:16` · 视频
 
 #SelfieVlog #Night #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/b7f69db8-712e-4545-837b-fd1ad548a75e.mp4) · [原页面](https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2261,15 +2209,14 @@ Create a 10-second, 9:16 vertical realistic nighttime street hand-gesture video,
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck"><img src="https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp" width="260" alt="Sunset Sea Cliff White Hat Hair Tuck"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/01830caf-ec62-4742-a2ca-590d88b02da3.mp4"></video>
 
-**[Sunset Sea Cliff White Hat Hair Tuck](https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck)**
+**Sunset Sea Cliff White Hat Hair Tuck**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/bobolv235824/status/2128503108875768108)
+`16:9` · 视频
 
 #Coast #Sunset #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/01830caf-ec62-4742-a2ca-590d88b02da3.mp4) · [原页面](https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2307,15 +2254,14 @@ Accompanied by short background music starting immediately at a steady volume an
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-terrace-knit-sweater-playful-selfie"><img src="https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp" width="260" alt="Night Terrace Playful Gesture Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5cc9dd39-8744-4819-a55f-2b7586b95a6d.mp4"></video>
 
-**[Night Terrace Playful Gesture Selfie](https://www.museaigen.com/gallery/night-terrace-knit-sweater-playful-selfie)**
+**Night Terrace Playful Gesture Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2128840758128169195)
+`9:16` · 视频
 
 #SelfieVlog #Night #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/5cc9dd39-8744-4819-a55f-2b7586b95a6d.mp4) · [原页面](https://www.museaigen.com/gallery/night-terrace-knit-sweater-playful-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2375,15 +2321,14 @@ Every movement draws natural momentum from the previous pose: chin-rest to forwa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie"><img src="https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp" width="260" alt="Hotel Room Hand Gesture Dance Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/fc41fd2b-161b-45dd-9572-1ff3dca521ab.mp4"></video>
 
-**[Hotel Room Hand Gesture Dance Selfie](https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie)**
+**Hotel Room Hand Gesture Dance Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2129075793821057150)
+`9:16` · 视频
 
 #SelfieVlog #HandGestures #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/fc41fd2b-161b-45dd-9572-1ff3dca521ab.mp4) · [原页面](https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2473,15 +2418,14 @@ Verify alignment checkpoints at F036 medium shot, F061 single-eye wink, F124 cro
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie"><img src="https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp" width="260" alt="Sunny City Park Stroll Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/69eb2045-31fe-4092-9539-634a1f5c2e61.mp4"></video>
 
-**[Sunny City Park Stroll Selfie](https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie)**
+**Sunny City Park Stroll Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/lesbellachlec8/status/2128459248028012758)
+`9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/69eb2045-31fe-4092-9539-634a1f5c2e61.mp4) · [原页面](https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2537,15 +2481,14 @@ Keep the exact same face across extreme close-up, left profile, right profile, a
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/phone-on-table-pov"><img src="https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp" width="260" alt="Phone-on-Table POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebab51d1-305a-4d7c-b3db-d160dc33582d.mp4"></video>
 
-**[Phone-on-Table POV](https://www.museaigen.com/gallery/phone-on-table-pov)**
+**Phone-on-Table POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `3:4` · 视频
+`3:4` · 视频
 
 #SelfieVlog #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ebab51d1-305a-4d7c-b3db-d160dc33582d.mp4) · [原页面](https://www.museaigen.com/gallery/phone-on-table-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2555,15 +2498,14 @@ The perspective is the camera itself on the smartphone placed on the table. Init
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/shy-rhythm"><img src="https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp" width="260" alt="Shy Rhythm"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/3132dde2-441f-4e9a-aa8e-fed7067855f0.mp4"></video>
 
-**[Shy Rhythm](https://www.museaigen.com/gallery/shy-rhythm)**
+**Shy Rhythm**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频
+`9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/3132dde2-441f-4e9a-aa8e-fed7067855f0.mp4) · [原页面](https://www.museaigen.com/gallery/shy-rhythm)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2587,15 +2529,14 @@ Image quality constraints: This is a real front-facing video from a mobile phone
 
 > First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
-<a href="https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" alt="Christmas Car Toe-Tap Fashion Video"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/008bfc72-0672-4a15-925b-c1f758a15687.mp4"></video>
 
-**[Christmas Car Toe-Tap Fashion Video](https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video)**
+**Christmas Car Toe-Tap Fashion Video**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/dannywayli/status/2133731424809468034)
+`9:16` · 视频
 
 #Fashion #Close-Up #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/008bfc72-0672-4a15-925b-c1f758a15687.mp4) · [原页面](https://www.museaigen.com/gallery/christmas-car-toe-tap-fashion-video)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2643,15 +2584,14 @@ Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov"><img src="https://img.museaigen.com/datasite/covers/179be29b-cf6a-4998-83cd-f944425ff1ea.webp" width="260" alt="Cyber Girlfriend: Night Stroll POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/179be29b-cf6a-4998-83cd-f944425ff1ea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eac83859-c245-49a5-82c7-b22700744301.mp4"></video>
 
-**[Cyber Girlfriend: Night Stroll POV](https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov)**
+**Cyber Girlfriend: Night Stroll POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/lesbellachlec8/status/2132504889544568865)
+`9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/eac83859-c245-49a5-82c7-b22700744301.mp4) · [原页面](https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2661,15 +2601,14 @@ Referencing Image 03 for identity and Image 01 for composition/lighting. Maintai
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie"><img src="https://img.museaigen.com/datasite/covers/fe3d0678-6f4d-4ec1-8992-65052e26611d.webp" width="260" alt="Late Night Bedtime Selfie"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/fe3d0678-6f4d-4ec1-8992-65052e26611d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/52fc85f9-c58c-4305-8968-d14f005fc54a.mp4"></video>
 
-**[Late Night Bedtime Selfie](https://www.museaigen.com/gallery/late-night-bedtime-selfie)**
+**Late Night Bedtime Selfie**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132514969149464652)
+`9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/52fc85f9-c58c-4305-8968-d14f005fc54a.mp4) · [原页面](https://www.museaigen.com/gallery/late-night-bedtime-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2679,15 +2618,14 @@ Consistent character face and features throughout. POV selfie, girl lying sidewa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><img src="https://img.museaigen.com/datasite/covers/bcdae9ab-49c9-40d0-82ea-285a0850e332.webp" width="260" alt="Lazy Candlelit Gaze on Hotel Bed"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bcdae9ab-49c9-40d0-82ea-285a0850e332.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1b2183d8-0e1a-4a18-b25a-029985e2975b.mp4"></video>
 
-**[Lazy Candlelit Gaze on Hotel Bed](https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze)**
+**Lazy Candlelit Gaze on Hotel Bed**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/kkkm2238/status/2132403983180525605)
+`9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/1b2183d8-0e1a-4a18-b25a-029985e2975b.mp4) · [原页面](https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2700,15 +2638,14 @@ Avoid: facial distortion, face swap, altered features or face shape, exaggerated
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/warm-smile-by-breezy-white-curtains"><img src="https://img.museaigen.com/datasite/covers/6ccdd6ad-4cea-4baf-9129-3a22cdffe710.webp" width="260" alt="Warm Smile by Breezy White Curtains"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6ccdd6ad-4cea-4baf-9129-3a22cdffe710.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/783cb971-a47e-492d-9961-55b6b9de26ca.mp4"></video>
 
-**[Warm Smile by Breezy White Curtains](https://www.museaigen.com/gallery/warm-smile-by-breezy-white-curtains)**
+**Warm Smile by Breezy White Curtains**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Sunshin404/status/2132083462568042506)
+`9:16` · 视频
 
 #Portrait #Handheld #BoyfriendPOV
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/783cb971-a47e-492d-9961-55b6b9de26ca.mp4) · [原页面](https://www.museaigen.com/gallery/warm-smile-by-breezy-white-curtains)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2718,15 +2655,14 @@ Photorealistic handheld smartphone video in soft natural daylight. The young wom
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date"><img src="https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp" width="260" alt="Cool Girlfriend Amusement Park &amp; Campus Date"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4"></video>
 
-**[Cool Girlfriend Amusement Park & Campus Date](https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date)**
+**Cool Girlfriend Amusement Park & Campus Date**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/lesbellachlec8/status/2131755703026991164)
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4) · [原页面](https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2778,15 +2714,14 @@ Both segments are continuous one-take shots internally, with a direct hard cut a
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/mall-pizza-girlfriend-vertical-pov"><img src="https://img.museaigen.com/datasite/covers/4437ef9d-115e-410f-85ce-00d70b95ecf6.webp" width="260" alt="Mall Pizza Girlfriend Vertical POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/4437ef9d-115e-410f-85ce-00d70b95ecf6.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebb60506-5956-4155-a04c-1142fc426186.mp4"></video>
 
-**[Mall Pizza Girlfriend Vertical POV](https://www.museaigen.com/gallery/mall-pizza-girlfriend-vertical-pov)**
+**Mall Pizza Girlfriend Vertical POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2132044846928109744)
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ebb60506-5956-4155-a04c-1142fc426186.mp4) · [原页面](https://www.museaigen.com/gallery/mall-pizza-girlfriend-vertical-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2867,15 +2802,14 @@ No subtitles, stickers, speech bubbles, timecode, watermark, camera UI or end ca
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink"><img src="https://img.museaigen.com/datasite/covers/0debaabf-972b-482d-b669-0c9dab59b97e.webp" width="260" alt="Glasses Girl&#x27;s Sweet Head-Tilt Wink"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/0debaabf-972b-482d-b669-0c9dab59b97e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b3c4f63b-8aff-4580-a3e6-972b7dc79918.mp4"></video>
 
-**[Glasses Girl's Sweet Head-Tilt Wink](https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink)**
+**Glasses Girl's Sweet Head-Tilt Wink**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/0xbawan/status/2131235953859760636)
+`9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/b3c4f63b-8aff-4580-a3e6-972b7dc79918.mp4) · [原页面](https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2898,15 +2832,14 @@ Preserve realistic skin texture, pores, fine peach fuzz and natural light and sh
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam"><img src="https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp" width="260" alt="Night Snow Toss and Hair Flip"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/443a5d6c-920c-44b8-8fc7-66430941b660.mp4"></video>
 
-**[Night Snow Toss and Hair Flip](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)**
+**Night Snow Toss and Hair Flip**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2129066120250531929)
+`9:16` · 视频
 
 #BoyfriendPOV #WinterSnow #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/443a5d6c-920c-44b8-8fc7-66430941b660.mp4) · [原页面](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2991,15 +2924,14 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov"><img src="https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp" width="260" alt="Windy Rooftop Sunset Promise POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0f5f424a-21b5-4996-8613-ace6801c455a.mp4"></video>
 
-**[Windy Rooftop Sunset Promise POV](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)**
+**Windy Rooftop Sunset Promise POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2107296871043744175)
+`9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0f5f424a-21b5-4996-8613-ace6801c455a.mp4) · [原页面](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3009,15 +2941,14 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov"><img src="https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp" width="260" alt="Rooftop Sunset Back Hug Boyfriend POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0252003d-3548-4132-ba5e-560ec29476d5.mp4"></video>
 
-**[Rooftop Sunset Back Hug Boyfriend POV](https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov)**
+**Rooftop Sunset Back Hug Boyfriend POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2106978313550102814)
+`9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0252003d-3548-4132-ba5e-560ec29476d5.mp4) · [原页面](https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3027,15 +2958,14 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><img src="https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp" width="260" alt="Living Room Doodle Pouty Cheeks POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6df7d5e8-7d3f-4ad8-a21a-c667bf5ddc83.mp4"></video>
 
-**[Living Room Doodle Pouty Cheeks POV](https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov)**
+**Living Room Doodle Pouty Cheeks POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2107353193579462871)
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/6df7d5e8-7d3f-4ad8-a21a-c667bf5ddc83.mp4) · [原页面](https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3045,15 +2975,14 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov"><img src="https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp" width="260" alt="Beach Sunset White Dress Lookback POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/73818e57-cd33-47b8-9ed1-98e2b95b31e6.mp4"></video>
 
-**[Beach Sunset White Dress Lookback POV](https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov)**
+**Beach Sunset White Dress Lookback POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/7998l201/status/2107341007495037314)
+`16:9` · 视频
 
 #BoyfriendPOV #Coast #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/73818e57-cd33-47b8-9ed1-98e2b95b31e6.mp4) · [原页面](https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3063,15 +2992,14 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov"><img src="https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp" width="260" alt="Late Night Rock Paper Scissors POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1f893c2c-3da1-4df3-b6dd-4a51911f5bac.mp4"></video>
 
-**[Late Night Rock Paper Scissors POV](https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov)**
+**Late Night Rock Paper Scissors POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2105684399866159339)
+`9:16` · 视频
 
 #BoyfriendPOV #Night #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/1f893c2c-3da1-4df3-b6dd-4a51911f5bac.mp4) · [原页面](https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3081,15 +3009,14 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov"><img src="https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp" width="260" alt="New Dress Playful Wink Chase POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/282783ab-6bd4-4d84-98fb-9450f3037e11.mp4"></video>
 
-**[New Dress Playful Wink Chase POV](https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov)**
+**New Dress Playful Wink Chase POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2107325807287058803)
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/282783ab-6bd4-4d84-98fb-9450f3037e11.mp4) · [原页面](https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3099,15 +3026,14 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" alt="Riverside Breeze Boyfriend POV Shoulder Lean"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"></video>
 
-**[Riverside Breeze Boyfriend POV Shoulder Lean](https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean)**
+**Riverside Breeze Boyfriend POV Shoulder Lean**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2106801702729089505)
+`9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4) · [原页面](https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3117,15 +3043,14 @@ Chinese prompt: [POV Boyfriend Perspective, Episode 94, 10s, 9:16 vertical] Auth
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov"><img src="https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp" width="260" alt="Playful Girlfriend Handheld Phone POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/13a16845-06c8-4ad1-bf31-5e5094ac8164.mp4"></video>
 
-**[Playful Girlfriend Handheld Phone POV](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)**
+**Playful Girlfriend Handheld Phone POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #Interactive
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/13a16845-06c8-4ad1-bf31-5e5094ac8164.mp4) · [原页面](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3135,15 +3060,14 @@ My girlfriend acting playfully affectionate and clingy toward me, intimate mood,
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/boyfriend-pov"><img src="https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp" width="260" alt="Boyfriend POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/152c86d5-ac9c-40e1-af01-fbf7a2aeecd1.mp4"></video>
 
-**[Boyfriend POV](https://www.museaigen.com/gallery/boyfriend-pov)**
+**Boyfriend POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频
+`9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/152c86d5-ac9c-40e1-af01-fbf7a2aeecd1.mp4) · [原页面](https://www.museaigen.com/gallery/boyfriend-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3167,15 +3091,14 @@ Negative Constraints: No cuts, no scene changes, no teleportation; the boyfriend
 
 > A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.
 
-<a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" alt="1994 Summer Night CRT TV &amp; Electric Fan"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0b25d24f-8f6d-4b61-b5a0-fd6fe1f28f1f.mp4"></video>
 
-**[1994 Summer Night CRT TV & Electric Fan](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)**
+**1994 Summer Night CRT TV & Electric Fan**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Film #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0b25d24f-8f6d-4b61-b5a0-fd6fe1f28f1f.mp4) · [原页面](https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3185,15 +3108,14 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" alt="1996 Dusk Corner Grocery Store"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"></video>
 
-**[1996 Dusk Corner Grocery Store](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)**
+**1996 Dusk Corner Grocery Store**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Film #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4) · [原页面](https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3203,15 +3125,14 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines"><img src="https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp" width="260" alt="1990s Winter Night Coal Stove &amp; Roasted Tangerines"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/42f6f3f7-d430-405f-8811-642f7e0b0307.mp4"></video>
 
-**[1990s Winter Night Coal Stove & Roasted Tangerines](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)**
+**1990s Winter Night Coal Stove & Roasted Tangerines**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Film #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/42f6f3f7-d430-405f-8811-642f7e0b0307.mp4) · [原页面](https://www.museaigen.com/gallery/1990s-winter-night-coal-stove-tangerines)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3221,15 +3142,14 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon"><img src="https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp" width="260" alt="1995 Courtyard Well Chilled Watermelon"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b30b0a7c-5465-4ac7-9750-e072f6cfc12c.mp4"></video>
 
-**[1995 Courtyard Well Chilled Watermelon](https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon)**
+**1995 Courtyard Well Chilled Watermelon**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Film #Childhood
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/b30b0a7c-5465-4ac7-9750-e072f6cfc12c.mp4) · [原页面](https://www.museaigen.com/gallery/1995-courtyard-well-chilled-watermelon)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3239,15 +3159,14 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework"><img src="https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp" width="260" alt="1999 Summer Blackout Candlelight Homework"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eff7a999-b422-4077-997e-bc3629496b3b.mp4"></video>
 
-**[1999 Summer Blackout Candlelight Homework](https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework)**
+**1999 Summer Blackout Candlelight Homework**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/eff7a999-b422-4077-997e-bc3629496b3b.mp4) · [原页面](https://www.museaigen.com/gallery/1999-summer-blackout-candlelight-homework)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3258,15 +3177,14 @@ Scene: On an old wooden desk covered in carved scratches stands a half-melted wh
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna"><img src="https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp" width="260" alt="1994 Tuning a Black-and-White TV Antenna"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/7ae0d73e-6a50-41ba-a97c-9b98dba8a7b3.mp4"></video>
 
-**[1994 Tuning a Black-and-White TV Antenna](https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna)**
+**1994 Tuning a Black-and-White TV Antenna**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/7ae0d73e-6a50-41ba-a97c-9b98dba8a7b3.mp4) · [原页面](https://www.museaigen.com/gallery/1994-tuning-black-and-white-tv-antenna)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3277,15 +3195,14 @@ Scene: Peeling earthen walls are decorated with old New Year prints and school c
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk"><img src="https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp" width="260" alt="1995 Father&#x27;s Bicycle Backseat at Dusk"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6b3ce7ae-d581-46ae-92d9-242aaecd03ba.mp4"></video>
 
-**[1995 Father's Bicycle Backseat at Dusk](https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk)**
+**1995 Father's Bicycle Backseat at Dusk**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/6b3ce7ae-d581-46ae-92d9-242aaecd03ba.mp4) · [原页面](https://www.museaigen.com/gallery/1995-father-bicycle-backseat-dusk)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3296,15 +3213,14 @@ Scene: A rural father in a dark-blue canvas work jacket and vintage liberation c
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess"><img src="https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp" width="260" alt="1997 Classroom Coal Stove Winter Recess"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a3a820b9-2666-4318-a1a3-fbd648ea909a.mp4"></video>
 
-**[1997 Classroom Coal Stove Winter Recess](https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess)**
+**1997 Classroom Coal Stove Winter Recess**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/a3a820b9-2666-4318-a1a3-fbd648ea909a.mp4) · [原页面](https://www.museaigen.com/gallery/1997-classroom-coal-stove-recess)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3315,15 +3231,14 @@ Scene: Pitted concrete floor and thick frost flowers covering the windows. In th
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/2001-town-cassette-record-shop"><img src="https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp" width="260" alt="2001 Small-Town Cassette &amp; VCD Shop"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/820589a5-c5b8-4e47-9261-e2bcc0d19118.mp4"></video>
 
-**[2001 Small-Town Cassette & VCD Shop](https://www.museaigen.com/gallery/2001-town-cassette-record-shop)**
+**2001 Small-Town Cassette & VCD Shop**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Film #Childhood
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/820589a5-c5b8-4e47-9261-e2bcc0d19118.mp4) · [原页面](https://www.museaigen.com/gallery/2001-town-cassette-record-shop)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3334,15 +3249,14 @@ Scene: The weathered glass door is plastered with yellowed, curling early-2000s 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds"><img src="https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp" width="260" alt="2004 Night Study Shared MP3 Earbuds"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8cd2a591-ffbc-403b-ac11-b1660eff8ab4.mp4"></video>
 
-**[2004 Night Study Shared MP3 Earbuds](https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds)**
+**2004 Night Study Shared MP3 Earbuds**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/8cd2a591-ffbc-403b-ac11-b1660eff8ab4.mp4) · [原页面](https://www.museaigen.com/gallery/2004-night-study-shared-mp3-earbuds)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3353,15 +3267,14 @@ Scene: Tall stacks of worn textbooks, exam papers, and Xinhua dictionaries crowd
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/2002-retro-internet-cafe-night"><img src="https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp" width="260" alt="2002 Retro Town Internet Cafe Evening"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1a7a3f58-5ccc-4667-9933-b5d3209d6b1d.mp4"></video>
 
-**[2002 Retro Town Internet Cafe Evening](https://www.museaigen.com/gallery/2002-retro-internet-cafe-night)**
+**2002 Retro Town Internet Cafe Evening**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/1a7a3f58-5ccc-4667-9933-b5d3209d6b1d.mp4) · [原页面](https://www.museaigen.com/gallery/2002-retro-internet-cafe-night)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3372,15 +3285,14 @@ Scene: Two rows of bulky beige CRT monitors and yellowed PC towers line the dim 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school"><img src="https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp" width="260" alt="1998 Frosty Morning Walk to School"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e2c3bd45-0b30-4e08-b415-80748e2f9809.mp4"></video>
 
-**[1998 Frosty Morning Walk to School](https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school)**
+**1998 Frosty Morning Walk to School**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/e2c3bd45-0b30-4e08-b415-80748e2f9809.mp4) · [原页面](https://www.museaigen.com/gallery/1998-frosty-morning-walk-to-school)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3391,15 +3303,14 @@ Scene: The ground is hard, uneven frost-crusted frozen earth with white frost co
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard"><img src="https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp" width="260" alt="2000 Boy with Torn Umbrella in Snowy Schoolyard"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/75c570d9-1dca-4652-80ca-bbd058e1e510.mp4"></video>
 
-**[2000 Boy with Torn Umbrella in Snowy Schoolyard](https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard)**
+**2000 Boy with Torn Umbrella in Snowy Schoolyard**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/75c570d9-1dca-4652-80ca-bbd058e1e510.mp4) · [原页面](https://www.museaigen.com/gallery/2000-boy-umbrella-snowy-schoolyard)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3415,15 +3326,14 @@ Background: As the boy walks through the schoolyard, a row of weathered red-bric
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping"><img src="https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp" width="260" alt="2000 Rural School Winter Snow Sweeping"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/021b7229-0606-4975-aa76-156dacb016c4.mp4"></video>
 
-**[2000 Rural School Winter Snow Sweeping](https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping)**
+**2000 Rural School Winter Snow Sweeping**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/021b7229-0606-4975-aa76-156dacb016c4.mp4) · [原页面](https://www.museaigen.com/gallery/2000-rural-school-snow-sweeping)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3441,15 +3351,14 @@ Scene & subjects: In the background stands a row of weathered red-brick single-s
 
 > Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
-<a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" alt="Pajamas to Black Dress Hard-Cut Outfit Change"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/78fae850-1a2b-4e34-9d74-48650f5a209b.mp4"></video>
 
-**[Pajamas to Black Dress Hard-Cut Outfit Change](https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change)**
+**Pajamas to Black Dress Hard-Cut Outfit Change**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/WAdam_bossman/status/2133769219993157744)
+`9:16` · 视频
 
 #Portrait #Fashion #CreativeStyle
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/78fae850-1a2b-4e34-9d74-48650f5a209b.mp4) · [原页面](https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3472,15 +3381,14 @@ Audio: no Chinese lyrics or narration, only strong electronic drum beat, with a 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise"><img src="https://img.museaigen.com/datasite/covers/350d6059-54e6-40ef-92f5-24a527fd5cb8.webp" width="260" alt="Rooftop A Cappella: Snap to Sunrise"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/350d6059-54e6-40ef-92f5-24a527fd5cb8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b0686baa-0d44-4d1c-b456-3537fe0ac581.mp4"></video>
 
-**[Rooftop A Cappella: Snap to Sunrise](https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise)**
+**Rooftop A Cappella: Snap to Sunrise**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/ProofOfVibe_HQ/status/2133717630758371764)
+`16:9` · 视频
 
 #Portrait #CreativeStyle #HandGestures
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/b0686baa-0d44-4d1c-b456-3537fe0ac581.mp4) · [原页面](https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3511,15 +3419,14 @@ One continuous shot throughout. Keep facial features, hairstyle, outfit, and bui
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="https://img.museaigen.com/datasite/covers/a02df2f4-8d6d-40d0-aff1-bbef830143e3.webp" width="260" alt="Hair-Flip Outfit Change: Seaside Red Dress"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a02df2f4-8d6d-40d0-aff1-bbef830143e3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c74d3fa9-d8d7-48a2-b1e6-8aab803f749d.mp4"></video>
 
-**[Hair-Flip Outfit Change: Seaside Red Dress](https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress)**
+**Hair-Flip Outfit Change: Seaside Red Dress**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/7998l201/status/2105961956196917350)
+`9:16` · 视频
 
 #Cinematic #Film #Coast
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/c74d3fa9-d8d7-48a2-b1e6-8aab803f749d.mp4) · [原页面](https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3543,15 +3450,14 @@ Overall: filtered look, slow-motion ending; same person before and after outfit 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition"><img src="https://img.museaigen.com/datasite/covers/98cd4281-0d21-43cd-a8bb-c2aa6de589ba.webp" width="260" alt="Red-Lit Kitchen Makeover Transition"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/98cd4281-0d21-43cd-a8bb-c2aa6de589ba.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/743e369a-992d-4b2d-b301-4cb308a27baf.mp4"></video>
 
-**[Red-Lit Kitchen Makeover Transition](https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition)**
+**Red-Lit Kitchen Makeover Transition**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/hellsing00fl/status/2117459617051713837)
+`9:16` · 视频
 
 #Portrait #Handheld #Fashion
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/743e369a-992d-4b2d-b301-4cb308a27baf.mp4) · [原页面](https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3588,15 +3494,14 @@ NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/overpass-whip-pan-transition-street-style"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" alt="Whip-Pan Transition Street Style Under the Overpass"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"></video>
 
-**[Whip-Pan Transition Street Style Under the Overpass](https://www.museaigen.com/gallery/overpass-whip-pan-transition-street-style)**
+**Whip-Pan Transition Street Style Under the Overpass**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/beizhi606/status/2113823150815453207)
+`9:16` · 视频
 
 #SelfieVlog #Fashion #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4) · [原页面](https://www.museaigen.com/gallery/overpass-whip-pan-transition-street-style)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3641,15 +3546,14 @@ Negative prompt: face swap, outfit change, character changes after the transitio
 
 > Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-<a href="https://www.museaigen.com/gallery/windblown-hair-pine-three-gazes"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" alt="Windblown Hair by the Pine: Three Gazes"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4"></video>
 
-**[Windblown Hair by the Pine: Three Gazes](https://www.museaigen.com/gallery/windblown-hair-pine-three-gazes)**
+**Windblown Hair by the Pine: Three Gazes**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/nanajiang8888/status/2134660621287514525)
+`4:3` · 视频
 
 #Cinematic #Portrait #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4) · [原页面](https://www.museaigen.com/gallery/windblown-hair-pine-three-gazes)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3707,15 +3611,14 @@ Avoid face drift, sudden pupil-size changes, mismatched eye direction, over-beau
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back"><img src="https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp" width="260" alt="Kamakura Seaside Tram Station Girl Glances Back"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4"></video>
 
-**[Kamakura Seaside Tram Station Girl Glances Back](https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back)**
+**Kamakura Seaside Tram Station Girl Glances Back**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/mzixioxio155612/status/2133007196929904952)
+`16:9` · 视频
 
 #Cinematic #Handheld #Coast
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4) · [原页面](https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3763,15 +3666,14 @@ No face swap, identity drift, changing features, sudden eye-size change, abnorma
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp" width="260" alt="Cinematic Single Tear Extreme Close-Up in Snow"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4"></video>
 
-**[Cinematic Single Tear Extreme Close-Up in Snow](https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup)**
+**Cinematic Single Tear Extreme Close-Up in Snow**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/Yobert88ace/status/2132077102908457431)
+`16:9` · 视频
 
 #Close-Up #Cinematic #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4) · [原页面](https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3781,15 +3683,14 @@ Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 s
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp" width="260" alt="Blue Hour Snow Mountain Cinematic Portrait"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4"></video>
 
-**[Blue Hour Snow Mountain Cinematic Portrait](https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait)**
+**Blue Hour Snow Mountain Cinematic Portrait**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/DrizzleNotes/status/2132303114103652691)
+`16:9` · 视频
 
 #Cinematic #WinterSnow #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4) · [原页面](https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3820,15 +3721,14 @@ beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fin
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="https://img.museaigen.com/datasite/covers/e6ec5164-e6f1-4d4b-a39a-93d8d5332fea.webp" width="260" alt="Sanya Beach White Dress Youth Short Film"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e6ec5164-e6f1-4d4b-a39a-93d8d5332fea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c3ede457-5a60-49fc-8bf1-e8046e334dd6.mp4"></video>
 
-**[Sanya Beach White Dress Youth Short Film](https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film)**
+**Sanya Beach White Dress Youth Short Film**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/mzixioxio155612/status/2132295006194975215)
+`16:9` · 视频
 
 #Coast #Cinematic #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/c3ede457-5a60-49fc-8bf1-e8046e334dd6.mp4) · [原页面](https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3848,15 +3748,14 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp" width="260" alt="Summer Stroll at an Old Southern Fishing Harbor"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4"></video>
 
-**[Summer Stroll at an Old Southern Fishing Harbor](https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll)**
+**Summer Stroll at an Old Southern Fishing Harbor**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/RockTheWind/status/2115990283431395718)
+`4:3` · 视频
 
 #Cinematic #Coast #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4) · [原页面](https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3870,15 +3769,14 @@ The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-g
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" alt="Girl Herding Buffalo in the Rain"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"></video>
 
-**[Girl Herding Buffalo in the Rain](https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain)**
+**Girl Herding Buffalo in the Rain**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/yangleiocx3/status/2106341712100532723)
+`16:9` · 视频
 
 #Cinematic #Retro #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4) · [原页面](https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3904,15 +3802,14 @@ Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character cli
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/forest-breeze-two-glances"><img src="https://img.museaigen.com/datasite/covers/80f6606a-ff3f-432e-a1d0-d0a9bc14e8f3.webp" width="260" alt="Two Glances in the Forest Breeze"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/80f6606a-ff3f-432e-a1d0-d0a9bc14e8f3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9ec2c2e8-7d6b-4960-8cde-28132d2fda79.mp4"></video>
 
-**[Two Glances in the Forest Breeze](https://www.museaigen.com/gallery/forest-breeze-two-glances)**
+**Two Glances in the Forest Breeze**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/Allin1828/status/2132009122144948408)
+`4:3` · 视频
 
 #Portrait #Close-Up #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/9ec2c2e8-7d6b-4960-8cde-28132d2fda79.mp4) · [原页面](https://www.museaigen.com/gallery/forest-breeze-two-glances)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4071,15 +3968,14 @@ Exclude a static background, looping tree shadows, bending trunks, the pine swap
 
 > AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
 
-<a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" alt="Underground Garage Preppy Girl Hip-Hop Dance"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/506d5aa3-6704-4d22-ba10-37ac3e222091.mp4"></video>
 
-**[Underground Garage Preppy Girl Hip-Hop Dance](https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance)**
+**Underground Garage Preppy Girl Hip-Hop Dance**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/ke_yi85889/status/2132320366249087090)
+`9:16` · 视频
 
 #Dance #Handheld #Night
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/506d5aa3-6704-4d22-ba10-37ac3e222091.mp4) · [原页面](https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4089,15 +3985,14 @@ A 24-year-old Chinese woman, short hair with blunt bangs, big eyes, playful look
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp" width="260" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4"></video>
 
-**[Blonde Updo Sequin Dress K-Pop High-Energy Dance](https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance)**
+**Blonde Updo Sequin Dress K-Pop High-Energy Dance**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/fffli0208/status/2132001320924303666)
+`9:16` · 视频
 
 #Portrait #Dance #Action
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4) · [原页面](https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4129,15 +4024,14 @@ No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" alt="Vietnamese Drum Beat Upper-Body Dance"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"></video>
 
-**[Vietnamese Drum Beat Upper-Body Dance](https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance)**
+**Vietnamese Drum Beat Upper-Body Dance**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/fffli0208/status/2132031520202465382)
+`9:16` · 视频
 
 #Portrait #Dance #Action
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4) · [原页面](https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4175,15 +4069,14 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
 
 > AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.
 
-<a href="https://www.museaigen.com/gallery/chaka-salt-lake-fpv-red-train-chase"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" alt="Chaka Salt Lake FPV Red Train Chase"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/19b1df0e-3b5c-41dd-be73-e73205ac38b7.mp4"></video>
 
-**[Chaka Salt Lake FPV Red Train Chase](https://www.museaigen.com/gallery/chaka-salt-lake-fpv-red-train-chase)**
+**Chaka Salt Lake FPV Red Train Chase**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/DenboLeahy39518/status/2133460939139891622)
+`16:9` · 视频
 
 #Cinematic #Action
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/19b1df0e-3b5c-41dd-be73-e73205ac38b7.mp4) · [原页面](https://www.museaigen.com/gallery/chaka-salt-lake-fpv-red-train-chase)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4207,15 +4100,14 @@ Full 30s, silky stable transition from high-speed water skimming to high-altitud
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/swiss-snowy-night-drive-pov"><img src="https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp" width="260" alt="Swiss Snowy Night Drive POV"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4"></video>
 
-**[Swiss Snowy Night Drive POV](https://www.museaigen.com/gallery/swiss-snowy-night-drive-pov)**
+**Swiss Snowy Night Drive POV**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/sandmrk/status/2132688464944795998)
+`9:16` · 视频
 
 #Cinematic #Night #WinterSnow
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4) · [原页面](https://www.museaigen.com/gallery/swiss-snowy-night-drive-pov)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4229,15 +4121,14 @@ Segment 4: back to windshield POV, car leaves the village, streetlights bloom in
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/african-elder-documentary-portrait"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" alt="African Elder Documentary Portrait Close-Up"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"></video>
 
-**[African Elder Documentary Portrait Close-Up](https://www.museaigen.com/gallery/african-elder-documentary-portrait)**
+**African Elder Documentary Portrait Close-Up**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/leaf_sanren/status/2116033102573347229/photo/2)
+`16:9` · 视频
 
 #Portrait #Cinematic #Film
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4) · [原页面](https://www.museaigen.com/gallery/african-elder-documentary-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4247,15 +4138,14 @@ African humanities documentary photography: BBC/National Geographic-grade Africa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling"><img src="https://img.museaigen.com/datasite/covers/652aac72-3317-4960-9761-74864a18e3c7.webp" width="260" alt="Late-Autumn Ginkgo Avenue Ride"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/652aac72-3317-4960-9761-74864a18e3c7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aaedfac9-85ae-42df-9b87-3c2f180f37eb.mp4"></video>
 
-**[Late-Autumn Ginkgo Avenue Ride](https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling)**
+**Late-Autumn Ginkgo Avenue Ride**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `4:3` · 视频 · [source](https://x.com/RockTheWind/status/2116498014072398283)
+`4:3` · 视频
 
 #Cinematic #Handheld #Sunset
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/aaedfac9-85ae-42df-9b87-3c2f180f37eb.mp4) · [原页面](https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4272,15 +4162,14 @@ Avoid over-smoothed skin, exaggerated blur, oversaturation, stiff posing, slow m
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak"><img src="https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp" width="260" alt="Tibetan Old Town Stone Path and Black Yak"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4"></video>
 
-**[Tibetan Old Town Stone Path and Black Yak](https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak)**
+**Tibetan Old Town Stone Path and Black Yak**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/leaf_sanren/status/2115780679669858611)
+`16:9` · 视频
 
 #Cinematic #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4) · [原页面](https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4294,15 +4183,14 @@ Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibet
 
 > Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
-<a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="China in a Drop of Ink"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/82d7573c-c587-4771-a5f3-aa544298c213.mp4"></video>
 
-**[China in a Drop of Ink](https://www.museaigen.com/gallery/china-in-a-drop-of-ink)**
+**China in a Drop of Ink**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频 · [source](https://x.com/andyfeng2016/status/2133435605774389670)
+`16:9` · 视频
 
 #OrientalAesthetics #CreativeStyle
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/82d7573c-c587-4771-a5f3-aa544298c213.mp4) · [原页面](https://www.museaigen.com/gallery/china-in-a-drop-of-ink)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4312,15 +4200,14 @@ Chinese-style short film "China in a Drop of Ink": a drop of ink falls onto rice
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp" width="260" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4"></video>
 
-**[Nine-Tailed White Fox Bows to Red-Clad Swordswoman](https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman)**
+**Nine-Tailed White Fox Bows to Red-Clad Swordswoman**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/Soutine_sayno/status/2132235849907519899)
+`9:16` · 视频
 
 #Cinematic #OrientalAesthetics #AncientMythology
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4) · [原页面](https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4370,15 +4257,14 @@ Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw br
 
 ## ✨ Standalone Examples (19)
 
-<a href="https://www.museaigen.com/gallery/overhead-leather-sofa-tattooed-woman-portrait"><img src="https://img.museaigen.com/datasite/covers/e575cf9e-ca7c-4b1d-bbf9-2a814b538563.webp" width="260" alt="Overhead Portrait of Tattooed Woman on Leather Sofa"></a>
+<img src="https://img.museaigen.com/datasite/covers/e575cf9e-ca7c-4b1d-bbf9-2a814b538563.webp" width="260" alt="Overhead Portrait of Tattooed Woman on Leather Sofa">
 
-**[Overhead Portrait of Tattooed Woman on Leather Sofa](https://www.museaigen.com/gallery/overhead-leather-sofa-tattooed-woman-portrait)**
+**Overhead Portrait of Tattooed Woman on Leather Sofa**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `9:16` · Image · [source](https://x.com/zuohao144/status/2133964758496018476)
+`9:16` · Image
 
 #Portrait #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/0a0a06f0-11c9-4074-8829-9056824a15cd.jpg) · [原页面](https://www.museaigen.com/gallery/overhead-leather-sofa-tattooed-woman-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4388,15 +4274,14 @@ Adult East Asian woman, long black hair, black letter-strap bra, black lace pant
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cozy-sofa-lazy-selfie-closeup"><img src="https://img.museaigen.com/datasite/covers/6ed83129-5184-4390-870a-5e6954e40852.webp" width="260" alt="Cozy Sofa Lazy Selfie Close-Up"></a>
+<img src="https://img.museaigen.com/datasite/covers/6ed83129-5184-4390-870a-5e6954e40852.webp" width="260" alt="Cozy Sofa Lazy Selfie Close-Up">
 
-**[Cozy Sofa Lazy Selfie Close-Up](https://www.museaigen.com/gallery/cozy-sofa-lazy-selfie-closeup)**
+**Cozy Sofa Lazy Selfie Close-Up**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `9:16` · Image · [source](https://x.com/kkkm2238/status/2133785716211757517)
+`9:16` · Image
 
 #Portrait #SelfieVlog #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/4f2bb038-c896-480a-ada0-30e4b6b27023.jpg) · [原页面](https://www.museaigen.com/gallery/cozy-sofa-lazy-selfie-closeup)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4406,15 +4291,14 @@ Vertical close-up selfie, clearly adult Asian woman in her twenties, same consis
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/winter-fitting-room-mirror-selfie"><img src="https://img.museaigen.com/datasite/covers/b9c5e9b3-2ee5-4b83-80c3-94d729be3f74.webp" width="260" alt="Winter Fitting-Room Mirror Selfie"></a>
+<img src="https://img.museaigen.com/datasite/covers/b9c5e9b3-2ee5-4b83-80c3-94d729be3f74.webp" width="260" alt="Winter Fitting-Room Mirror Selfie">
 
-**[Winter Fitting-Room Mirror Selfie](https://www.museaigen.com/gallery/winter-fitting-room-mirror-selfie)**
+**Winter Fitting-Room Mirror Selfie**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `3:4` · Image · [source](https://x.com/kkkm2238/status/2133394076703785404)
+`3:4` · Image
 
 #Portrait #Fashion #Handheld
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/21968fb5-e1fb-4d33-82d2-5168aa8d2f32.jpg) · [原页面](https://www.museaigen.com/gallery/winter-fitting-room-mirror-selfie)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4448,15 +4332,14 @@ Negative: facial deformation, face swap, asymmetrical features, changed hairstyl
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/evening-bedroom-japanese-ccd-retro-portrait"><img src="https://img.museaigen.com/datasite/covers/06d9ce5c-13dc-4220-925c-293327a729a0.webp" width="260" alt="Evening Bedroom Japanese CCD Retro Portrait"></a>
+<img src="https://img.museaigen.com/datasite/covers/06d9ce5c-13dc-4220-925c-293327a729a0.webp" width="260" alt="Evening Bedroom Japanese CCD Retro Portrait">
 
-**[Evening Bedroom Japanese CCD Retro Portrait](https://www.museaigen.com/gallery/evening-bedroom-japanese-ccd-retro-portrait)**
+**Evening Bedroom Japanese CCD Retro Portrait**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `3:4` · Image · [source](https://x.com/zuohao144/status/2132565940298764450/history)
+`3:4` · Image
 
 #Portrait #Retro #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/77339b39-8d0b-43f2-8948-2c1b65089f0b.jpg) · [原页面](https://www.museaigen.com/gallery/evening-bedroom-japanese-ccd-retro-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4466,15 +4349,14 @@ Dim evening bedroom, adult Asian woman with Korean features, cool-toned ultra-fa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/cool-toned-dreamcore-girl-portrait"><img src="https://img.museaigen.com/datasite/covers/47dea2b3-f58a-48e7-bc5b-323341114033.webp" width="260" alt="Cool-Toned Dreamcore Girl Portrait"></a>
+<img src="https://img.museaigen.com/datasite/covers/47dea2b3-f58a-48e7-bc5b-323341114033.webp" width="260" alt="Cool-Toned Dreamcore Girl Portrait">
 
-**[Cool-Toned Dreamcore Girl Portrait](https://www.museaigen.com/gallery/cool-toned-dreamcore-girl-portrait)**
+**Cool-Toned Dreamcore Girl Portrait**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `1:1` · Image · [source](https://x.com/noahvisualsx/status/2132319920339959935)
+`1:1` · Image
 
 #Portrait #Handheld #Close-Up
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/1f7319a6-f251-43bc-bab1-97550dac36e5.jpg) · [原页面](https://www.museaigen.com/gallery/cool-toned-dreamcore-girl-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4484,15 +4366,14 @@ Slightly blurry realistic photo, cool-toned, porcelain-pale skin, natural pose, 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/mori-retro-ccd-girl-portrait"><img src="https://img.museaigen.com/datasite/covers/aa32aa0c-adfa-4801-a534-3f0fd3a085c3.webp" width="260" alt="Mori Retro CCD Girl Portrait"></a>
+<img src="https://img.museaigen.com/datasite/covers/aa32aa0c-adfa-4801-a534-3f0fd3a085c3.webp" width="260" alt="Mori Retro CCD Girl Portrait">
 
-**[Mori Retro CCD Girl Portrait](https://www.museaigen.com/gallery/mori-retro-ccd-girl-portrait)**
+**Mori Retro CCD Girl Portrait**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `9:16` · Image · [source](https://x.com/kkkm2238/status/2131973319524311104)
+`9:16` · Image
 
 #Portrait #Retro #Film
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/61cebbc4-45e8-4c32-8ea4-d847e2d84c69.jpg) · [原页面](https://www.museaigen.com/gallery/mori-retro-ccd-girl-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4510,15 +4391,14 @@ Signature vintage CCD exposure with an old DV camcorder texture. Soft lighting, 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/windswept-beach-white-scarf-hair-tuck"><img src="https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp" width="260" alt="Windswept Beach White Scarf and Hair Tuck"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ace0df6e-4d17-4141-9838-ca796785f1c5.mp4"></video>
 
-**[Windswept Beach White Scarf and Hair Tuck](https://www.museaigen.com/gallery/windswept-beach-white-scarf-hair-tuck)**
+**Windswept Beach White Scarf and Hair Tuck**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2127265472378986561)
+`9:16` · 视频
 
 #Coast #Cinematic #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/ace0df6e-4d17-4141-9838-ca796785f1c5.mp4) · [原页面](https://www.museaigen.com/gallery/windswept-beach-white-scarf-hair-tuck)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4585,15 +4465,14 @@ Avoid the scarf turning camel, plaid, striped, or patterned with text; avoid spa
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/hong-kong-night-market-step-printed-escape"><img src="https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp" width="260" alt="Hong Kong Night Market Step-Printed Run"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5e3927b1-8152-41fc-81cb-617d2cf509eb.mp4"></video>
 
-**[Hong Kong Night Market Step-Printed Run](https://www.museaigen.com/gallery/hong-kong-night-market-step-printed-escape)**
+**Hong Kong Night Market Step-Printed Run**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Night #Cinematic #HongKong
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/5e3927b1-8152-41fc-81cb-617d2cf509eb.mp4) · [原页面](https://www.museaigen.com/gallery/hong-kong-night-market-step-printed-escape)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4623,15 +4502,14 @@ Negative Prompts: optical flow frame interpolation, smooth high frame rate, unif
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/blue-hour-white-suit-snowboarder-carve-jump"><img src="https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp" width="260" alt="Blue Hour Snowboarder Carve and Jump"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1cc31e0d-3c69-4a97-be64-cdd68bee021e.mp4"></video>
 
-**[Blue Hour Snowboarder Carve and Jump](https://www.museaigen.com/gallery/blue-hour-white-suit-snowboarder-carve-jump)**
+**Blue Hour Snowboarder Carve and Jump**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频 · [source](https://x.com/bobolv235824/status/2128867528885826001)
+`9:16` · 视频
 
 #WinterSnow #Action #Cinematic
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/1cc31e0d-3c69-4a97-be64-cdd68bee021e.mp4) · [原页面](https://www.museaigen.com/gallery/blue-hour-white-suit-snowboarder-carve-jump)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4687,15 +4565,14 @@ The groomed slope shows longitudinal and cross-cut snow tracks, with red-orange 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic"><img src="https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp" width="260" alt="Retro Ferry Porthole Pink Hair Breeze"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/da71fb85-4872-4609-9096-ed106cd4542c.mp4"></video>
 
-**[Retro Ferry Porthole Pink Hair Breeze](https://www.museaigen.com/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic)**
+**Retro Ferry Porthole Pink Hair Breeze**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `1:1` · 视频 · [source](https://x.com/bobolv235824/status/2128877695782281657)
+`1:1` · 视频
 
 #Cinematic #Film #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/da71fb85-4872-4609-9096-ed106cd4542c.mp4) · [原页面](https://www.museaigen.com/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4791,15 +4668,14 @@ Fabric and hair occlusion advances realistically: when pink hair covers a should
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/veiled-on-the-clouds"><img src="https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp" width="260" alt="Veiled on the Clouds"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0d15943c-61cc-48ae-9921-9b1deddc5a5a.mp4"></video>
 
-**[Veiled on the Clouds](https://www.museaigen.com/gallery/veiled-on-the-clouds)**
+**Veiled on the Clouds**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Cinematic #CreativeStyle #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/0d15943c-61cc-48ae-9921-9b1deddc5a5a.mp4) · [原页面](https://www.museaigen.com/gallery/veiled-on-the-clouds)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4850,15 +4726,14 @@ Negative warning words: face swapping, veil removal, eyes revealed, hairstyle ch
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/vertical-poster-concept"><img src="https://img.museaigen.com/datasite/covers/6cfea24b-6a6e-4836-915c-bef8a1e8d534.webp" width="260" alt="Vertical Poster Concept"></a>
+<img src="https://img.museaigen.com/datasite/covers/6cfea24b-6a6e-4836-915c-bef8a1e8d534.webp" width="260" alt="Vertical Poster Concept">
 
-**[Vertical Poster Concept](https://www.museaigen.com/gallery/vertical-poster-concept)**
+**Vertical Poster Concept**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `9:16` · Image
+`9:16` · Image
 
 #Ecommerce&Poster #CreativeStyle
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/fd29081a-17fe-4f11-ac12-5537c65e9b28.jpg) · [原页面](https://www.museaigen.com/gallery/vertical-poster-concept)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4868,15 +4743,14 @@ Design a vertical poster for an independent science-fiction film set in Türkiye
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/old-master-portrait-look"><img src="https://img.museaigen.com/datasite/covers/0fd2a995-0505-4edd-b403-292f7ad248ac.webp" width="260" alt="Old-Master Portrait Look"></a>
+<img src="https://img.museaigen.com/datasite/covers/0fd2a995-0505-4edd-b403-292f7ad248ac.webp" width="260" alt="Old-Master Portrait Look">
 
-**[Old-Master Portrait Look](https://www.museaigen.com/gallery/old-master-portrait-look)**
+**Old-Master Portrait Look**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `1:1` · Image
+`1:1` · Image
 
 #ClassicalArt #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/44b832f9-ecf4-42ee-9d8a-e86731a17502.jpg) · [原页面](https://www.museaigen.com/gallery/old-master-portrait-look)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4888,15 +4762,14 @@ Behind her, mottled teal and deep-blue plaster suggests age and quiet grandeur. 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/renaissance-portrait"><img src="https://img.museaigen.com/datasite/covers/8afb3b8b-b384-4d10-925c-e60571f4c46e.webp" width="260" alt="Renaissance Portrait"></a>
+<img src="https://img.museaigen.com/datasite/covers/8afb3b8b-b384-4d10-925c-e60571f4c46e.webp" width="260" alt="Renaissance Portrait">
 
-**[Renaissance Portrait](https://www.museaigen.com/gallery/renaissance-portrait)**
+**Renaissance Portrait**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `1:1` · Image
+`1:1` · Image
 
 #ClassicalArt #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/ecd5445d-a3c0-48e8-bb0e-7360bad6977b.webp) · [原页面](https://www.museaigen.com/gallery/renaissance-portrait)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4906,15 +4779,14 @@ While preserving the subject's likeness and features, illustrate a classical Ren
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/claymation-character"><img src="https://img.museaigen.com/datasite/covers/59a01b7e-a2e4-4c81-9c94-e880896c5eca.webp" width="260" alt="Claymation Character"></a>
+<img src="https://img.museaigen.com/datasite/covers/59a01b7e-a2e4-4c81-9c94-e880896c5eca.webp" width="260" alt="Claymation Character">
 
-**[Claymation Character](https://www.museaigen.com/gallery/claymation-character)**
+**Claymation Character**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `1:1` · Image
+`1:1` · Image
 
 #CreativeStyle #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/c7fbf883-6200-44c6-a520-b0b35eabddfe.webp) · [原页面](https://www.museaigen.com/gallery/claymation-character)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4924,15 +4796,14 @@ Transform the subject from the input image into appealing claymation character, 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/photo-with-my-future-self"><img src="https://img.museaigen.com/datasite/covers/20f089aa-d64b-43de-ab12-8aa60bf879fe.webp" width="260" alt="Photo With My Future Self"></a>
+<img src="https://img.museaigen.com/datasite/covers/20f089aa-d64b-43de-ab12-8aa60bf879fe.webp" width="260" alt="Photo With My Future Self">
 
-**[Photo With My Future Self](https://www.museaigen.com/gallery/photo-with-my-future-self)**
+**Photo With My Future Self**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `1:1` · Image
+`1:1` · Image
 
 #CreativeStyle #Portrait #Retro
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/b91125b2-b8d9-4b83-b172-659804bbb5c9.webp) · [原页面](https://www.museaigen.com/gallery/photo-with-my-future-self)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4942,15 +4813,14 @@ Generate an image of me and my future self in 30 years, looking at camera, heads
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/ferry-window-light"><img src="https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp" width="260" alt="Ferry Window Light"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/94a43f23-22cd-4e78-b6f8-ed2ad9b8ff81.mp4"></video>
 
-**[Ferry Window Light](https://www.museaigen.com/gallery/ferry-window-light)**
+**Ferry Window Light**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `16:9` · 视频
+`16:9` · 视频
 
 #Cinematic #Close-Up #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/94a43f23-22cd-4e78-b6f8-ed2ad9b8ff81.mp4) · [原页面](https://www.museaigen.com/gallery/ferry-window-light)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4960,15 +4830,14 @@ A cinematic 10-second video of a beautiful young Asian woman on a moving ferry,p
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/close-up-chat"><img src="https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp" width="260" alt="Close-Up Chat"></a>
+<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a3621edf-3a6a-4a76-9130-f2a8230c3262.mp4"></video>
 
-**[Close-Up Chat](https://www.museaigen.com/gallery/close-up-chat)**
+**Close-Up Chat**
 
-[Muse Video](https://www.museaigen.com/models/muse-video) · `9:16` · 视频
+`9:16` · 视频
 
 #Close-Up #Handheld #Portrait
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/videos/a3621edf-3a6a-4a76-9130-f2a8230c3262.mp4) · [原页面](https://www.museaigen.com/gallery/close-up-chat)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -5002,15 +4871,14 @@ Maintain continuity and stability in the character's identity, facial features, 
 
 </details>
 
-<a href="https://www.museaigen.com/gallery/lipstick-e-commerce"><img src="https://img.museaigen.com/datasite/covers/ffb74b5c-9d7d-4e87-b95e-3a006c1a8a91.webp" width="260" alt="Lipstick e-commerce"></a>
+<img src="https://img.museaigen.com/datasite/covers/ffb74b5c-9d7d-4e87-b95e-3a006c1a8a91.webp" width="260" alt="Lipstick e-commerce">
 
-**[Lipstick e-commerce](https://www.museaigen.com/gallery/lipstick-e-commerce)**
+**Lipstick e-commerce**
 
-[Muse Image](https://www.museaigen.com/models/muse-image) · `9:16` · Image
+`9:16` · Image
 
 #Ecommerce&Poster #Product
 
-[**▶ Watch HD & Try →**](https://img.museaigen.com/datasite/results/images/8a6abeae-cdfb-4908-af50-884d20a3afea.webp) · [原页面](https://www.museaigen.com/gallery/lipstick-e-commerce)
 
 <details><summary>📋 View Prompt</summary>
 
