@@ -25,7 +25,7 @@
 
 > 电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6864854b-7b65-4d8b-87e3-12feceb48b04.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/6864854b-7b65-4d8b-87e3-12feceb48b04.mp4"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260"></a>
 
 **游乐园路灯边风中回望的少女**
 
@@ -181,7 +181,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/73fb759d-dda5-49bf-bfe2-88460970aff9.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e774da23-a7f3-4171-a806-f0a74fc7214c.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/e774da23-a7f3-4171-a806-f0a74fc7214c.mp4"><img src="https://img.museaigen.com/datasite/covers/73fb759d-dda5-49bf-bfe2-88460970aff9.webp" width="260"></a>
 
 **女仆双马尾浴缸眨眼视频**
 
@@ -198,7 +198,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a281efe7-faeb-47cf-998c-cd42850a2325.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/3beaa4f2-a82c-4f9d-94c3-e1751cb3537d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/3beaa4f2-a82c-4f9d-94c3-e1751cb3537d.mp4"><img src="https://img.museaigen.com/datasite/covers/a281efe7-faeb-47cf-998c-cd42850a2325.webp" width="260"></a>
 
 **雪地白帽人像拉焦转身**
 
@@ -261,7 +261,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4"><img src="https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp" width="260"></a>
 
 **千金感白礼服试穿**
 
@@ -281,7 +281,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/73836d90-6312-47f1-88f3-5ac2de5ce9be.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4fc92498-e259-4cce-a2b6-29578a5b34c7.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/4fc92498-e259-4cce-a2b6-29578a5b34c7.mp4"><img src="https://img.museaigen.com/datasite/covers/73836d90-6312-47f1-88f3-5ac2de5ce9be.webp" width="260"></a>
 
 **雪山松树旁女孩微风手持实拍**
 
@@ -302,7 +302,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e56bf2b4-e26c-44b7-9432-e1f0742865d0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/29568098-3104-4112-89bd-d6a1e41694a5.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/29568098-3104-4112-89bd-d6a1e41694a5.mp4"><img src="https://img.museaigen.com/datasite/covers/e56bf2b4-e26c-44b7-9432-e1f0742865d0.webp" width="260"></a>
 
 **游乐场路灯下洛丽塔少女风中特写**
 
@@ -465,7 +465,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260"></a>
 
 **地铁车厢写实分镜短片**
 
@@ -550,7 +550,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eaa48ab3-40a8-4073-8ce4-e8deae90d50f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ea5ebc1a-5729-462c-b8a6-e004b90e7279.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ea5ebc1a-5729-462c-b8a6-e004b90e7279.mp4"><img src="https://img.museaigen.com/datasite/covers/eaa48ab3-40a8-4073-8ce4-e8deae90d50f.webp" width="260"></a>
 
 **雪地白帽女子慢速回眸**
 
@@ -569,7 +569,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b4ccc3f9-3079-4ac4-a9c1-79cd4a0b5ab2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0bba21ba-d7fc-4a56-a090-044776d6e9e5.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0bba21ba-d7fc-4a56-a090-044776d6e9e5.mp4"><img src="https://img.museaigen.com/datasite/covers/b4ccc3f9-3079-4ac4-a9c1-79cd4a0b5ab2.webp" width="260"></a>
 
 **雪镇礼帽女子温柔闭眼**
 
@@ -613,7 +613,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9314f78a-faa5-48c4-aaa6-8fef5ceadda9.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/9314f78a-faa5-48c4-aaa6-8fef5ceadda9.mp4"><img src="https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp" width="260"></a>
 
 **暮色拉焦近景凝视后转身离去**
 
@@ -630,7 +630,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2762a2f3-7ad4-4dc3-b8cc-d55c1a32a701.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/2762a2f3-7ad4-4dc3-b8cc-d55c1a32a701.mp4"><img src="https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp" width="260"></a>
 
 **手机贴脸怪相长脸歪头凝视**
 
@@ -703,7 +703,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8b9d80b5-a899-451e-b149-b15484044d29.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/8b9d80b5-a899-451e-b149-b15484044d29.mp4"><img src="https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp" width="260"></a>
 
 **夜路手机补光开衫少女街拍**
 
@@ -720,7 +720,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5dadd3e0-9b04-4dc2-b87c-75ee49e1d42d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/5dadd3e0-9b04-4dc2-b87c-75ee49e1d42d.mp4"><img src="https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp" width="260"></a>
 
 **秀场闪光灯高冷质感怼脸抓拍**
 
@@ -737,7 +737,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/da943e2e-3894-4beb-a1ad-157ce67c9296.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/da943e2e-3894-4beb-a1ad-157ce67c9296.mp4"><img src="https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp" width="260"></a>
 
 **灰蓝眼眸至烈焰红唇微距特写**
 
@@ -758,7 +758,7 @@
 
 > 真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6e54c774-24d6-4f4d-b7a6-32679cdbfd44.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/6e54c774-24d6-4f4d-b7a6-32679cdbfd44.mp4"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260"></a>
 
 **暗室自拍连做鬼脸九秒**
 
@@ -869,7 +869,7 @@
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/255ce08f-7b71-494f-b900-055ae5239be1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8bbf16c1-5a93-449f-9f4a-b93c9d23cc0b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/8bbf16c1-5a93-449f-9f4a-b93c9d23cc0b.mp4"><img src="https://img.museaigen.com/datasite/covers/255ce08f-7b71-494f-b900-055ae5239be1.webp" width="260"></a>
 
 **都市女生日常Vlog一日跟拍**
 
@@ -928,7 +928,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/20a4aefb-007c-463c-9584-3a2e1b86fc8a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0bb349fe-eeb4-47da-a088-94c51d54bb08.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0bb349fe-eeb4-47da-a088-94c51d54bb08.mp4"><img src="https://img.museaigen.com/datasite/covers/20a4aefb-007c-463c-9584-3a2e1b86fc8a.webp" width="260"></a>
 
 **车内自拍温柔微笑**
 
@@ -945,7 +945,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8ab6bfe9-90e0-4dab-ba71-f7b7a8e8d234.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0d379b8e-7bc0-4bfd-a9c9-4fdb2a4adfba.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0d379b8e-7bc0-4bfd-a9c9-4fdb2a4adfba.mp4"><img src="https://img.museaigen.com/datasite/covers/8ab6bfe9-90e0-4dab-ba71-f7b7a8e8d234.webp" width="260"></a>
 
 **奢华衣帽间对镜自拍**
 
@@ -968,7 +968,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6b4dad89-6180-42e0-bf90-8ac693f373ad.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/048d9a95-5d18-48ad-94b7-b72bb13845c9.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/048d9a95-5d18-48ad-94b7-b72bb13845c9.mp4"><img src="https://img.museaigen.com/datasite/covers/6b4dad89-6180-42e0-bf90-8ac693f373ad.webp" width="260"></a>
 
 **昏暗房间手持自拍时间轴**
 
@@ -996,7 +996,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1abf7417-13e4-4dad-98f0-ab8c24d19167.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/61e49261-671f-4522-82c0-c63c1d02e40a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/61e49261-671f-4522-82c0-c63c1d02e40a.mp4"><img src="https://img.museaigen.com/datasite/covers/1abf7417-13e4-4dad-98f0-ab8c24d19167.webp" width="260"></a>
 
 **日系短发女友窗边比耶自拍**
 
@@ -1279,7 +1279,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/9a904368-5523-4b64-ac21-4c75dae1c41a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ec40dee4-0f71-403c-a417-db4290ed6d85.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ec40dee4-0f71-403c-a417-db4290ed6d85.mp4"><img src="https://img.museaigen.com/datasite/covers/9a904368-5523-4b64-ac21-4c75dae1c41a.webp" width="260"></a>
 
 **地毯自拍比耶手势特写**
 
@@ -1324,7 +1324,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/26c3bddf-f18e-40bf-9b7a-43a0b8d3475f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/78d96b03-caee-4b85-8306-a78b4fda76ec.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/78d96b03-caee-4b85-8306-a78b4fda76ec.mp4"><img src="https://img.museaigen.com/datasite/covers/26c3bddf-f18e-40bf-9b7a-43a0b8d3475f.webp" width="260"></a>
 
 **俯拍托腮自拍微表情特写**
 
@@ -1341,7 +1341,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c8dc1a32-4f0e-4440-8528-30b708e54d80.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6bf23816-a195-4b6e-afdf-f5ff7854fb8d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/6bf23816-a195-4b6e-afdf-f5ff7854fb8d.mp4"><img src="https://img.museaigen.com/datasite/covers/c8dc1a32-4f0e-4440-8528-30b708e54d80.webp" width="260"></a>
 
 **咖啡店自拍喝冰拿铁**
 
@@ -1358,7 +1358,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4"><img src="https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp" width="260"></a>
 
 **地毯上侧躺比耶自拍特写**
 
@@ -1386,7 +1386,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4"><img src="https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp" width="260"></a>
 
 **侧躺地毯比耶自拍视频**
 
@@ -1430,7 +1430,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/ea7beb94-1123-4a6d-835d-be2121fb998b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aed3f2d6-521f-4489-8db8-86e82f9b13ab.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/aed3f2d6-521f-4489-8db8-86e82f9b13ab.mp4"><img src="https://img.museaigen.com/datasite/covers/ea7beb94-1123-4a6d-835d-be2121fb998b.webp" width="260"></a>
 
 **首尔初雪夜女生自拍Vlog**
 
@@ -1450,7 +1450,7 @@ Negative（全片禁止）
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/848d024b-02ea-4ada-a488-e51b754c808a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c75ef8d7-d93d-4d1d-9c3d-fffe40962b99.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/c75ef8d7-d93d-4d1d-9c3d-fffe40962b99.mp4"><img src="https://img.museaigen.com/datasite/covers/848d024b-02ea-4ada-a488-e51b754c808a.webp" width="260"></a>
 
 **深夜便利店：赛博女友自拍Vlog**
 
@@ -1469,7 +1469,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3040264d-a23c-4027-8104-b5e54aeb6c6e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e4dc8666-f341-4496-bb17-82b42e12738e.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/e4dc8666-f341-4496-bb17-82b42e12738e.mp4"><img src="https://img.museaigen.com/datasite/covers/3040264d-a23c-4027-8104-b5e54aeb6c6e.webp" width="260"></a>
 
 **首尔高级餐厅烛光自拍Vlog**
 
@@ -1486,7 +1486,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eb56617a-b4fb-4f46-8b11-39804219b303.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebcfd99f-55ee-46b5-9772-fbffc14813dd.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ebcfd99f-55ee-46b5-9772-fbffc14813dd.mp4"><img src="https://img.museaigen.com/datasite/covers/eb56617a-b4fb-4f46-8b11-39804219b303.webp" width="260"></a>
 
 **商场闺蜜真实镜面自拍互动**
 
@@ -1503,7 +1503,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/aece6611-6fbd-4e53-98fa-6de06d172709.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/71a3e173-363c-462e-afca-651e88b3da0e.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/71a3e173-363c-462e-afca-651e88b3da0e.mp4"><img src="https://img.museaigen.com/datasite/covers/aece6611-6fbd-4e53-98fa-6de06d172709.webp" width="260"></a>
 
 **深夜窗边冷白光清冷女生自拍**
 
@@ -1520,7 +1520,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1c6e0400-8765-4c64-a114-e203fddbe2eb.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4cf436c2-75f7-439a-ab6c-5fb8f07be230.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/4cf436c2-75f7-439a-ab6c-5fb8f07be230.mp4"><img src="https://img.museaigen.com/datasite/covers/1c6e0400-8765-4c64-a114-e203fddbe2eb.webp" width="260"></a>
 
 **海边女孩手机遮脸对口型转场短片**
 
@@ -1537,7 +1537,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/01babbd9-2198-4c8b-a2e0-ccda49b96d5e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f7363783-6ce2-499b-8fa9-11bbfc1b0ef7.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/f7363783-6ce2-499b-8fa9-11bbfc1b0ef7.mp4"><img src="https://img.museaigen.com/datasite/covers/01babbd9-2198-4c8b-a2e0-ccda49b96d5e.webp" width="260"></a>
 
 **城市霓虹街头小香风自拍视频**
 
@@ -1554,7 +1554,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a835d8e5-651b-4e9e-b89b-4a13a8a5eb06.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e09c1077-d119-4b49-a7a8-0d9a7b687a72.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/e09c1077-d119-4b49-a7a8-0d9a7b687a72.mp4"><img src="https://img.museaigen.com/datasite/covers/a835d8e5-651b-4e9e-b89b-4a13a8a5eb06.webp" width="260"></a>
 
 **深夜公寓落地窗清冷感手机自拍**
 
@@ -1571,7 +1571,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4"><img src="https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp" width="260"></a>
 
 **日落草坡漫步自拍Vlog**
 
@@ -1588,7 +1588,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4"><img src="https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp" width="260"></a>
 
 **摩天轮情侣自拍**
 
@@ -1605,7 +1605,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3a59fd9a-fe35-47f4-9cee-7f37e48c879d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5602d832-6ebb-4d6c-ac0d-697fe3da68e0.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/5602d832-6ebb-4d6c-ac0d-697fe3da68e0.mp4"><img src="https://img.museaigen.com/datasite/covers/3a59fd9a-fe35-47f4-9cee-7f37e48c879d.webp" width="260"></a>
 
 **海边牛仔装女孩手机自拍一镜到底**
 
@@ -1735,7 +1735,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a0a2b796-d582-443b-8b87-af8a0a199772.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2c796b02-29e6-4af5-a999-42c418cab579.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/2c796b02-29e6-4af5-a999-42c418cab579.mp4"><img src="https://img.museaigen.com/datasite/covers/a0a2b796-d582-443b-8b87-af8a0a199772.webp" width="260"></a>
 
 **窗边黑衣女孩手机自拍一镜到底**
 
@@ -1770,7 +1770,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c8b87d8b-9f41-46f3-95f8-7e7507f45285.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/cf375b84-51ca-4f4b-af53-775250bddcca.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/cf375b84-51ca-4f4b-af53-775250bddcca.mp4"><img src="https://img.museaigen.com/datasite/covers/c8b87d8b-9f41-46f3-95f8-7e7507f45285.webp" width="260"></a>
 
 **落日余晖下的车内自拍人像**
 
@@ -1788,7 +1788,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b945dd44-ca59-44ca-8ded-dda127f7f947.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aeff8f21-21fc-4dd6-9515-3641f7b05831.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/aeff8f21-21fc-4dd6-9515-3641f7b05831.mp4"><img src="https://img.museaigen.com/datasite/covers/b945dd44-ca59-44ca-8ded-dda127f7f947.webp" width="260"></a>
 
 **夜晚街边自拍运镜**
 
@@ -1918,7 +1918,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4"><img src="https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp" width="260"></a>
 
 **暖阳爱心吐司卡点**
 
@@ -1964,7 +1964,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/9ca5529c-4bc3-4541-8090-d06c83f6960d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/63a53b76-0cce-4c5a-aba4-5dcb6233cf93.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/63a53b76-0cce-4c5a-aba4-5dcb6233cf93.mp4"><img src="https://img.museaigen.com/datasite/covers/9ca5529c-4bc3-4541-8090-d06c83f6960d.webp" width="260"></a>
 
 **美术馆与奶茶店锁脸自拍**
 
@@ -2017,7 +2017,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/672d97f6-cfb7-4fda-a735-6c0928087715.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/75c26aa5-2310-4e48-9639-7ac3c1953b3d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/75c26aa5-2310-4e48-9639-7ac3c1953b3d.mp4"><img src="https://img.museaigen.com/datasite/covers/672d97f6-cfb7-4fda-a735-6c0928087715.webp" width="260"></a>
 
 **林间手持自拍绕腰运镜**
 
@@ -2147,7 +2147,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/fde68dcd-4e2a-4adb-9d90-9544f34db723.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/dafe5b6f-0efc-4442-b470-0dc25422fe19.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/dafe5b6f-0efc-4442-b470-0dc25422fe19.mp4"><img src="https://img.museaigen.com/datasite/covers/fde68dcd-4e2a-4adb-9d90-9544f34db723.webp" width="260"></a>
 
 **手持自拍米黄风衣裙腰转场**
 
@@ -2277,7 +2277,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bef2e41e-9eba-4c4f-8542-9137d1a77477.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e137b949-201f-4e43-a0e3-1af474ef4659.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/e137b949-201f-4e43-a0e3-1af474ef4659.mp4"><img src="https://img.museaigen.com/datasite/covers/bef2e41e-9eba-4c4f-8542-9137d1a77477.webp" width="260"></a>
 
 **白墙自拍怼脸近景**
 
@@ -2294,7 +2294,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b9c98ed0-d2ad-4857-8ead-c85419ab3615.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c1fe18bc-a741-42f6-bdf4-b4f9f0bbb6de.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/c1fe18bc-a741-42f6-bdf4-b4f9f0bbb6de.mp4"><img src="https://img.museaigen.com/datasite/covers/b9c98ed0-d2ad-4857-8ead-c85419ab3615.webp" width="260"></a>
 
 **暖光室内跪坐自拍视频**
 
@@ -2342,7 +2342,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8b0c4437-4761-4c21-8af1-faca9d85c3ee.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f9b14d96-9205-4085-b639-2135dac2bba1.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/f9b14d96-9205-4085-b639-2135dac2bba1.mp4"><img src="https://img.museaigen.com/datasite/covers/8b0c4437-4761-4c21-8af1-faca9d85c3ee.webp" width="260"></a>
 
 **夜车内自拍近景表情变化**
 
@@ -2382,7 +2382,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e0c231a0-057a-45e3-a08f-f0f28df2df4f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/243142f8-4a25-4e7e-ab4d-671f620d570c.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/243142f8-4a25-4e7e-ab4d-671f620d570c.mp4"><img src="https://img.museaigen.com/datasite/covers/e0c231a0-057a-45e3-a08f-f0f28df2df4f.webp" width="260"></a>
 
 **白毛衣双马尾女孩衣柜前手势舞**
 
@@ -2463,7 +2463,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/437b6d91-3444-4738-b34a-2d1dab83de58.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4b20410f-b201-4d9c-9bda-f756602b80b0.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/4b20410f-b201-4d9c-9bda-f756602b80b0.mp4"><img src="https://img.museaigen.com/datasite/covers/437b6d91-3444-4738-b34a-2d1dab83de58.webp" width="260"></a>
 
 **夜间街头手机遮挡露脸短片**
 
@@ -2480,7 +2480,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260"></a>
 
 **阴天窗光极近脸部移目与慢眨眼**
 
@@ -2497,7 +2497,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eb42f1de-9be7-4e4f-bf4d-9b96e2a9f201.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/eb42f1de-9be7-4e4f-bf4d-9b96e2a9f201.mp4"><img src="https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp" width="260"></a>
 
 **车后座贴脸自拍憋不住捂嘴笑**
 
@@ -2514,7 +2514,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/332e884f-dba0-4cc4-84c4-26998e73961d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/332e884f-dba0-4cc4-84c4-26998e73961d.mp4"><img src="https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp" width="260"></a>
 
 **渡轮窗光格纹围巾回眸特写**
 
@@ -2531,7 +2531,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b7f69db8-712e-4545-837b-fd1ad548a75e.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/b7f69db8-712e-4545-837b-fd1ad548a75e.mp4"><img src="https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp" width="260"></a>
 
 **夜间街头毛衣少女比心手势舞**
 
@@ -2548,7 +2548,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/01830caf-ec62-4742-a2ca-590d88b02da3.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/01830caf-ec62-4742-a2ca-590d88b02da3.mp4"><img src="https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp" width="260"></a>
 
 **海崖落日白帽拨发微距人像**
 
@@ -2593,7 +2593,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5cc9dd39-8744-4819-a55f-2b7586b95a6d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/5cc9dd39-8744-4819-a55f-2b7586b95a6d.mp4"><img src="https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp" width="260"></a>
 
 **夜色露台针织衫俏皮自拍**
 
@@ -2610,7 +2610,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/fc41fd2b-161b-45dd-9572-1ff3dca521ab.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/fc41fd2b-161b-45dd-9572-1ff3dca521ab.mp4"><img src="https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp" width="260"></a>
 
 **酒店客房浅绿露肩手势自拍**
 
@@ -2627,7 +2627,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/69eb2045-31fe-4092-9539-634a1f5c2e61.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/69eb2045-31fe-4092-9539-634a1f5c2e61.mp4"><img src="https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp" width="260"></a>
 
 **公园漫步日光前置自拍**
 
@@ -2690,7 +2690,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebab51d1-305a-4d7c-b3db-d160dc33582d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ebab51d1-305a-4d7c-b3db-d160dc33582d.mp4"><img src="https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp" width="260"></a>
 
 **桌面手机视角**
 
@@ -2707,7 +2707,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/3132dde2-441f-4e9a-aa8e-fed7067855f0.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/3132dde2-441f-4e9a-aa8e-fed7067855f0.mp4"><img src="https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp" width="260"></a>
 
 **前置怼脸 · 娇羞律动**
 
@@ -2734,7 +2734,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 > 第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/008bfc72-0672-4a15-925b-c1f758a15687.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/008bfc72-0672-4a15-925b-c1f758a15687.mp4"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260"></a>
 
 **圣诞车内袜尖轻点时尚短片**
 
@@ -2795,7 +2795,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/179be29b-cf6a-4998-83cd-f944425ff1ea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eac83859-c245-49a5-82c7-b22700744301.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/eac83859-c245-49a5-82c7-b22700744301.mp4"><img src="https://img.museaigen.com/datasite/covers/179be29b-cf6a-4998-83cd-f944425ff1ea.webp" width="260"></a>
 
 **赛博女友：步行街深情对视**
 
@@ -2812,7 +2812,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/fe3d0678-6f4d-4ec1-8992-65052e26611d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/52fc85f9-c58c-4305-8968-d14f005fc54a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/52fc85f9-c58c-4305-8968-d14f005fc54a.mp4"><img src="https://img.museaigen.com/datasite/covers/fe3d0678-6f4d-4ec1-8992-65052e26611d.webp" width="260"></a>
 
 **深夜睡前自拍女友**
 
@@ -2829,7 +2829,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bcdae9ab-49c9-40d0-82ea-285a0850e332.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1b2183d8-0e1a-4a18-b25a-029985e2975b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/1b2183d8-0e1a-4a18-b25a-029985e2975b.mp4"><img src="https://img.museaigen.com/datasite/covers/bcdae9ab-49c9-40d0-82ea-285a0850e332.webp" width="260"></a>
 
 **烛光酒店床畔慵懒温柔凝视**
 
@@ -2849,7 +2849,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6ccdd6ad-4cea-4baf-9129-3a22cdffe710.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/783cb971-a47e-492d-9961-55b6b9de26ca.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/783cb971-a47e-492d-9961-55b6b9de26ca.mp4"><img src="https://img.museaigen.com/datasite/covers/6ccdd6ad-4cea-4baf-9129-3a22cdffe710.webp" width="260"></a>
 
 **微风白纱窗边的温暖微笑**
 
@@ -2866,7 +2866,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4"><img src="https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp" width="260"></a>
 
 **清冷女友游乐园校园约会**
 
@@ -2925,7 +2925,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/4437ef9d-115e-410f-85ce-00d70b95ecf6.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ebb60506-5956-4155-a04c-1142fc426186.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ebb60506-5956-4155-a04c-1142fc426186.mp4"><img src="https://img.museaigen.com/datasite/covers/4437ef9d-115e-410f-85ce-00d70b95ecf6.webp" width="260"></a>
 
 **商场吃披萨女生竖屏实拍**
 
@@ -3013,7 +3013,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/0debaabf-972b-482d-b669-0c9dab59b97e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b3c4f63b-8aff-4580-a3e6-972b7dc79918.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/b3c4f63b-8aff-4580-a3e6-972b7dc79918.mp4"><img src="https://img.museaigen.com/datasite/covers/0debaabf-972b-482d-b669-0c9dab59b97e.webp" width="260"></a>
 
 **眼镜女孩歪头甜美眨眼**
 
@@ -3043,7 +3043,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/443a5d6c-920c-44b8-8fc7-66430941b660.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/443a5d6c-920c-44b8-8fc7-66430941b660.mp4"><img src="https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp" width="260"></a>
 
 **夜雪街头扬雪甩发跟拍**
 
@@ -3060,7 +3060,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0f5f424a-21b5-4996-8613-ace6801c455a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0f5f424a-21b5-4996-8613-ace6801c455a.mp4"><img src="https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp" width="260"></a>
 
 **天台晚风日落约定男友 POV**
 
@@ -3077,7 +3077,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0252003d-3548-4132-ba5e-560ec29476d5.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0252003d-3548-4132-ba5e-560ec29476d5.mp4"><img src="https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp" width="260"></a>
 
 **天台落日环腰抱男友 POV**
 
@@ -3094,7 +3094,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6df7d5e8-7d3f-4ad8-a21a-c667bf5ddc83.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/6df7d5e8-7d3f-4ad8-a21a-c667bf5ddc83.mp4"><img src="https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp" width="260"></a>
 
 **客厅涂鸦鼓脸求夸男友 POV**
 
@@ -3111,7 +3111,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/73818e57-cd33-47b8-9ed1-98e2b95b31e6.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/73818e57-cd33-47b8-9ed1-98e2b95b31e6.mp4"><img src="https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp" width="260"></a>
 
 **海边落日白裙回头男友 POV**
 
@@ -3128,7 +3128,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1f893c2c-3da1-4df3-b6dd-4a51911f5bac.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/1f893c2c-3da1-4df3-b6dd-4a51911f5bac.mp4"><img src="https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp" width="260"></a>
 
 **深夜客厅猜拳耍赖男友 POV**
 
@@ -3145,7 +3145,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/282783ab-6bd4-4d84-98fb-9450f3037e11.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/282783ab-6bd4-4d84-98fb-9450f3037e11.mp4"><img src="https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp" width="260"></a>
 
 **新裙试穿魅惑眨眼追逐 POV**
 
@@ -3162,7 +3162,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260"></a>
 
 **江边晚风拂发男友 POV 靠肩**
 
@@ -3179,7 +3179,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/13a16845-06c8-4ad1-bf31-5e5094ac8164.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/13a16845-06c8-4ad1-bf31-5e5094ac8164.mp4"><img src="https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp" width="260"></a>
 
 **女友撒娇亲昵手机 POV**
 
@@ -3196,7 +3196,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/152c86d5-ac9c-40e1-af01-fbf7a2aeecd1.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/152c86d5-ac9c-40e1-af01-fbf7a2aeecd1.mp4"><img src="https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp" width="260"></a>
 
 **男友 POV**
 
@@ -3222,7 +3222,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 > 抖音热门的 80/90年代怀旧视频生成提示词合集
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0b25d24f-8f6d-4b61-b5a0-fd6fe1f28f1f.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0b25d24f-8f6d-4b61-b5a0-fd6fe1f28f1f.mp4"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260"></a>
 
 **1994 夏夜老电视与铁壳风扇**
 
@@ -3239,7 +3239,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260"></a>
 
 **1996 黄昏街角小卖部**
 
@@ -3256,7 +3256,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/42f6f3f7-d430-405f-8811-642f7e0b0307.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/42f6f3f7-d430-405f-8811-642f7e0b0307.mp4"><img src="https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp" width="260"></a>
 
 **1990s 冬夜煤炉烤橘子与红薯**
 
@@ -3273,7 +3273,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b30b0a7c-5465-4ac7-9750-e072f6cfc12c.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/b30b0a7c-5465-4ac7-9750-e072f6cfc12c.mp4"><img src="https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp" width="260"></a>
 
 **1995 老院井水冰镇西瓜**
 
@@ -3290,7 +3290,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/eff7a999-b422-4077-997e-bc3629496b3b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/eff7a999-b422-4077-997e-bc3629496b3b.mp4"><img src="https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp" width="260"></a>
 
 **1999 夏夜停电烛光写作业**
 
@@ -3308,7 +3308,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/7ae0d73e-6a50-41ba-a97c-9b98dba8a7b3.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/7ae0d73e-6a50-41ba-a97c-9b98dba8a7b3.mp4"><img src="https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp" width="260"></a>
 
 **1994 冬夜拍打黑白电视调天线**
 
@@ -3326,7 +3326,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/6b3ce7ae-d581-46ae-92d9-242aaecd03ba.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/6b3ce7ae-d581-46ae-92d9-242aaecd03ba.mp4"><img src="https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp" width="260"></a>
 
 **1995 父亲二八大杠后座归途**
 
@@ -3344,7 +3344,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a3a820b9-2666-4318-a1a3-fbd648ea909a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/a3a820b9-2666-4318-a1a3-fbd648ea909a.mp4"><img src="https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp" width="260"></a>
 
 **1997 冬日教室围炉烤红薯**
 
@@ -3362,7 +3362,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/820589a5-c5b8-4e47-9261-e2bcc0d19118.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/820589a5-c5b8-4e47-9261-e2bcc0d19118.mp4"><img src="https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp" width="260"></a>
 
 **2001 小镇午后老音像店**
 
@@ -3380,7 +3380,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/8cd2a591-ffbc-403b-ac11-b1660eff8ab4.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/8cd2a591-ffbc-403b-ac11-b1660eff8ab4.mp4"><img src="https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp" width="260"></a>
 
 **2004 晚自习同桌共听 MP3**
 
@@ -3398,7 +3398,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1a7a3f58-5ccc-4667-9933-b5d3209d6b1d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/1a7a3f58-5ccc-4667-9933-b5d3209d6b1d.mp4"><img src="https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp" width="260"></a>
 
 **2002 乡镇昏暗网吧傍晚**
 
@@ -3416,7 +3416,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/e2c3bd45-0b30-4e08-b415-80748e2f9809.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/e2c3bd45-0b30-4e08-b415-80748e2f9809.mp4"><img src="https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp" width="260"></a>
 
 **1998 霜冻清晨独行上学路**
 
@@ -3434,7 +3434,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/75c570d9-1dca-4652-80ca-bbd058e1e510.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/75c570d9-1dca-4652-80ca-bbd058e1e510.mp4"><img src="https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp" width="260"></a>
 
 **2000 雪晨撑破伞的小男孩**
 
@@ -3457,7 +3457,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/021b7229-0606-4975-aa76-156dacb016c4.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/021b7229-0606-4975-aa76-156dacb016c4.mp4"><img src="https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp" width="260"></a>
 
 **2000 农村小学冬晨扫雪**
 
@@ -3482,7 +3482,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 > 精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/78fae850-1a2b-4e34-9d74-48650f5a209b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/78fae850-1a2b-4e34-9d74-48650f5a209b.mp4"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260"></a>
 
 **睡衣到黑裙的硬切变装**
 
@@ -3512,7 +3512,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/350d6059-54e6-40ef-92f5-24a527fd5cb8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b0686baa-0d44-4d1c-b456-3537fe0ac581.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/b0686baa-0d44-4d1c-b456-3537fe0ac581.mp4"><img src="https://img.museaigen.com/datasite/covers/350d6059-54e6-40ef-92f5-24a527fd5cb8.webp" width="260"></a>
 
 **响指天亮天台清唱**
 
@@ -3559,7 +3559,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/a02df2f4-8d6d-40d0-aff1-bbef830143e3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c74d3fa9-d8d7-48a2-b1e6-8aab803f749d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/c74d3fa9-d8d7-48a2-b1e6-8aab803f749d.mp4"><img src="https://img.museaigen.com/datasite/covers/a02df2f4-8d6d-40d0-aff1-bbef830143e3.webp" width="260"></a>
 
 **甩头变装·海边红裙**
 
@@ -3590,7 +3590,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/98cd4281-0d21-43cd-a8bb-c2aa6de589ba.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/743e369a-992d-4b2d-b301-4cb308a27baf.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/743e369a-992d-4b2d-b301-4cb308a27baf.mp4"><img src="https://img.museaigen.com/datasite/covers/98cd4281-0d21-43cd-a8bb-c2aa6de589ba.webp" width="260"></a>
 
 **厨房红光变装转场**
 
@@ -3647,7 +3647,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260"></a>
 
 **高架桥下甩镜转场街拍**
 
@@ -3699,7 +3699,7 @@ I make the sun rise
 
 > 聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260"></a>
 
 **松树旁风吹发丝与三次对视**
 
@@ -3777,7 +3777,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4"><img src="https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp" width="260"></a>
 
 **镰仓海边电车站少女回眸短片**
 
@@ -4090,7 +4090,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4"><img src="https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp" width="260"></a>
 
 **雪中一滴泪：电影感极近情绪特写**
 
@@ -4107,7 +4107,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4"><img src="https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp" width="260"></a>
 
 **雪山蓝调时刻电影感人像**
 
@@ -4145,7 +4145,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/e6ec5164-e6f1-4d4b-a39a-93d8d5332fea.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c3ede457-5a60-49fc-8bf1-e8046e334dd6.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/c3ede457-5a60-49fc-8bf1-e8046e334dd6.mp4"><img src="https://img.museaigen.com/datasite/covers/e6ec5164-e6f1-4d4b-a39a-93d8d5332fea.webp" width="260"></a>
 
 **三亚海边白裙少女青春电影短片**
 
@@ -4172,7 +4172,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4"><img src="https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp" width="260"></a>
 
 **南方老渔港夏日漫步**
 
@@ -4193,7 +4193,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260"></a>
 
 **雨中牧牛少女**
 
@@ -4226,7 +4226,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/80f6606a-ff3f-432e-a1d0-d0a9bc14e8f3.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/9ec2c2e8-7d6b-4960-8cde-28132d2fda79.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/9ec2c2e8-7d6b-4960-8cde-28132d2fda79.mp4"><img src="https://img.museaigen.com/datasite/covers/80f6606a-ff3f-432e-a1d0-d0a9bc14e8f3.webp" width="260"></a>
 
 **林间微风中的两次对视**
 
@@ -4392,7 +4392,7 @@ I make the sun rise
 
 > 整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/506d5aa3-6704-4d22-ba10-37ac3e222091.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/506d5aa3-6704-4d22-ba10-37ac3e222091.mp4"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260"></a>
 
 **地下停车场学院风女生随手拍街舞**
 
@@ -4409,7 +4409,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4"><img src="https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp" width="260"></a>
 
 **浅金盘发亮片礼服韩系高能热舞**
 
@@ -4448,7 +4448,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260"></a>
 
 **越南鼓点半身热舞**
 
@@ -4493,7 +4493,7 @@ I make the sun rise
 
 > 汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/19b1df0e-3b5c-41dd-be73-e73205ac38b7.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/19b1df0e-3b5c-41dd-be73-e73205ac38b7.mp4"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260"></a>
 
 **茶卡盐湖FPV追拍红火车**
 
@@ -4524,7 +4524,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4"><img src="https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp" width="260"></a>
 
 **瑞士雪夜驾车第一人称**
 
@@ -4545,7 +4545,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260"></a>
 
 **非洲老人纪实人像特写**
 
@@ -4562,7 +4562,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/652aac72-3317-4960-9761-74864a18e3c7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/aaedfac9-85ae-42df-9b87-3c2f180f37eb.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/aaedfac9-85ae-42df-9b87-3c2f180f37eb.mp4"><img src="https://img.museaigen.com/datasite/covers/652aac72-3317-4960-9761-74864a18e3c7.webp" width="260"></a>
 
 **深秋银杏大道骑行**
 
@@ -4586,7 +4586,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4"><img src="https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp" width="260"></a>
 
 **藏区古镇石板路与黑牦牛**
 
@@ -4607,7 +4607,7 @@ I make the sun rise
 
 > 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/82d7573c-c587-4771-a5f3-aa544298c213.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/82d7573c-c587-4771-a5f3-aa544298c213.mp4"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260"></a>
 
 **一滴墨里的中国**
 
@@ -4624,7 +4624,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4"><img src="https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp" width="260"></a>
 
 **青丘九尾白狐俯首红衣女侠**
 
@@ -4860,7 +4860,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/ace0df6e-4d17-4141-9838-ca796785f1c5.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/ace0df6e-4d17-4141-9838-ca796785f1c5.mp4"><img src="https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp" width="260"></a>
 
 **海边微风白围巾轻扬拢发背影**
 
@@ -4934,7 +4934,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/5e3927b1-8152-41fc-81cb-617d2cf509eb.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/5e3927b1-8152-41fc-81cb-617d2cf509eb.mp4"><img src="https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp" width="260"></a>
 
 **港风夜市抽帧急奔频频回头**
 
@@ -4971,7 +4971,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/1cc31e0d-3c69-4a97-be64-cdd68bee021e.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/1cc31e0d-3c69-4a97-be64-cdd68bee021e.mp4"><img src="https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp" width="260"></a>
 
 **蓝调雪场白衣单板腾空横滑**
 
@@ -4988,7 +4988,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/da71fb85-4872-4609-9096-ed106cd4542c.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/da71fb85-4872-4609-9096-ed106cd4542c.mp4"><img src="https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp" width="260"></a>
 
 **复古渡轮舷窗粉发海风随拍**
 
@@ -5005,7 +5005,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/0d15943c-61cc-48ae-9921-9b1deddc5a5a.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/0d15943c-61cc-48ae-9921-9b1deddc5a5a.mp4"><img src="https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp" width="260"></a>
 
 **云端蒙纱**
 
@@ -5137,7 +5137,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/94a43f23-22cd-4e78-b6f8-ed2ad9b8ff81.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/94a43f23-22cd-4e78-b6f8-ed2ad9b8ff81.mp4"><img src="https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp" width="260"></a>
 
 **渡轮窗光 · 忧郁回眸**
 
@@ -5154,7 +5154,7 @@ I make the sun rise
 
 </details>
 
-<video controls preload="none" poster="https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp" width="260" src="https://img.museaigen.com/datasite/results/videos/a3621edf-3a6a-4a76-9130-f2a8230c3262.mp4"></video>
+<a href="https://img.museaigen.com/datasite/results/videos/a3621edf-3a6a-4a76-9130-f2a8230c3262.mp4"><img src="https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp" width="260"></a>
 
 **贴脸近聊 · 想你了没**
 
