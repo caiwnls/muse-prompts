@@ -20,10 +20,10 @@ More sponsor slots available — contact via GitHub Issues.
 
 ## 🗂️ Topic Collections (9)
 
-| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work. | <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting. | <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments. |
+| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work. | <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting. | <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments. |
 | --- | --- | --- |
-| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok. | <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos. | <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts. |
-| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking. | <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth. | <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement. |
+| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok. | <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos. | <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts. |
+| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking. | <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth. | <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement. |
 
 ---
 
@@ -386,7 +386,7 @@ Avoid: facial drift, pupil-size jumps, diverging eyes, over-beautification; hair
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260"></a>
 
 **Realistic Subway Car Storyboard Short**
 
@@ -2144,7 +2144,7 @@ Generate an 11.12-second realistic phone-shot short video, vertical 9:16, 720×1
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260"></a>
 
 **Window-Light Extreme Close-Up Gaze and Blinks**
 
@@ -3032,7 +3032,7 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260"></a>
 
 **Riverside Breeze Boyfriend POV Shoulder Lean**
 
@@ -3114,7 +3114,7 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260"></a>
 
 **1996 Dusk Corner Grocery Store**
 
@@ -3500,7 +3500,7 @@ NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260"></a>
 
 **Whip-Pan Transition Street Style Under the Overpass**
 
@@ -3775,7 +3775,7 @@ The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-g
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260"></a>
 
 **Girl Herding Buffalo in the Rain**
 
@@ -4030,7 +4030,7 @@ No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260"></a>
 
 **Vietnamese Drum Beat Upper-Body Dance**
 
@@ -4127,7 +4127,7 @@ Segment 4: back to windshield POV, car leaves the village, streetlights bloom in
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260"></a>
 
 **African Elder Documentary Portrait Close-Up**
 

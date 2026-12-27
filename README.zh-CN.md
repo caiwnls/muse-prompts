@@ -20,10 +20,10 @@
 
 ## 🗂️ 专题合集 (9)
 
-| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260" alt="时尚特写"></a><br><br>**[时尚特写](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。 | <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260" alt="自拍Vlog"></a><br><br>**[自拍Vlog](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。 | <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260" alt="男友POV视角互动"></a><br><br>**[男友POV视角互动](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。 |
+| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" alt="时尚特写"></a><br><br>**[时尚特写](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。 | <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" alt="自拍Vlog"></a><br><br>**[自拍Vlog](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。 | <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" alt="男友POV视角互动"></a><br><br>**[男友POV视角互动](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。 |
 | --- | --- | --- |
-| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260" alt="80/90年代怀旧视频"></a><br><br>**[80/90年代怀旧视频](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>抖音热门的 80/90年代怀旧视频生成提示词合集 | <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260" alt="转场与变装特效"></a><br><br>**[转场与变装特效](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。 | <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260" alt="电影感剧情短片"></a><br><br>**[电影感剧情短片](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。 |
-| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260" alt="舞蹈与动作表演"></a><br><br>**[舞蹈与动作表演](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。 | <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260" alt="纪实与自然风光"></a><br><br>**[纪实与自然风光](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。 | <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="古风与东方美学"></a><br><br>**[古风与东方美学](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。 |
+| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" alt="80/90年代怀旧视频"></a><br><br>**[80/90年代怀旧视频](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>抖音热门的 80/90年代怀旧视频生成提示词合集 | <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" alt="转场与变装特效"></a><br><br>**[转场与变装特效](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。 | <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" alt="电影感剧情短片"></a><br><br>**[电影感剧情短片](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。 |
+| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" alt="舞蹈与动作表演"></a><br><br>**[舞蹈与动作表演](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。 | <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" alt="纪实与自然风光"></a><br><br>**[纪实与自然风光](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。 | <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="古风与东方美学"></a><br><br>**[古风与东方美学](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。 |
 
 ---
 
@@ -471,7 +471,7 @@
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260"></a>
 
 **地铁车厢写实分镜短片**
 
@@ -2486,7 +2486,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260"></a>
 
 **阴天窗光极近脸部移目与慢眨眼**
 
@@ -3168,7 +3168,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260"></a>
 
 **江边晚风拂发男友 POV 靠肩**
 
@@ -3245,7 +3245,7 @@ Negative prompt: 第三人称视角、镜头推近、镜头拉远、举手机的
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/b7f08e60-8acc-44bd-8f65-0c48cd293601.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260"></a>
 
 **1996 黄昏街角小卖部**
 
@@ -3653,7 +3653,7 @@ I make the sun rise
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/388085c1-c555-499e-9d94-c414c43286bf.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260"></a>
 
 **高架桥下甩镜转场街拍**
 
@@ -4199,7 +4199,7 @@ I make the sun rise
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260"></a>
 
 **雨中牧牛少女**
 
@@ -4454,7 +4454,7 @@ I make the sun rise
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260"></a>
 
 **越南鼓点半身热舞**
 
@@ -4551,7 +4551,7 @@ I make the sun rise
 
 </details>
 
-<a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp" width="260"></a>
+<a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260"></a>
 
 **非洲老人纪实人像特写**
 
