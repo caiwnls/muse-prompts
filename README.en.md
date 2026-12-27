@@ -6,13 +6,16 @@
 
 132 complete prompts — 120 videos + 12 images across 9 topics. Every entry includes a cover, original result link, source, and the full copy-ready prompt. Click a cover for its page, or Watch to open the result.
 
+[🌐 Online Prompt Library →](https://caiwnls.github.io/muse-prompts/) · [⚡ View Models →](https://caiwnls.github.io/muse-prompts/) · [🚀 Generate Online →](https://caiwnls.github.io/muse-prompts/)
+
 ## 🤖 Add it as an AI skill
 
 Send this repo link to your Muse / Codex / Gemini CLI and say: **“Read this skill and build the prompt gallery for me.”** It builds the gallery in your account from [`muse-prompts/SKILL.md`](muse-prompts/SKILL.md); data lives in [`prompts.json`](prompts.json). Generation uses your own quota.
 
 ## 💖 Sponsors
 
-> [Higgsfield](https://higgsfield.ai?fpr=jack-4655ea) — AI video generation. *Affiliate link.*
+| **Sponsor** | [Higgsfield](https://higgsfield.ai?fpr=jack-4655ea) Official Sponsor — AI video generation, pay per use, no subscription. *Affiliate link.*<br><br>[Visit Higgsfield →](https://higgsfield.ai?fpr=jack-4655ea)<br>https://higgsfield.ai?fpr=jack-4655ea |
+| --- | --- |
 
 More sponsor slots available — contact via GitHub Issues.
 
@@ -20,10 +23,10 @@ More sponsor slots available — contact via GitHub Issues.
 
 ## 🗂️ Topic Collections (9)
 
-| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work. | <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting. | <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments. |
+| <a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260" alt="Fashion Close-Up Videos"></a><br><br>**[Fashion Close-Up Videos](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)** `14 prompts`<br>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.<br>[📄 仓库全部列表](#fashion-closeup-video) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video) || <a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260" alt="Selfie Vlog Videos"></a><br><br>**[Selfie Vlog Videos](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)** `44 prompts`<br>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.<br>[📄 仓库全部列表](#selfie-vlog-video) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video) || <a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260" alt="Boyfriend POV Videos"></a><br><br>**[Boyfriend POV Videos](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)** `18 prompts`<br>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.<br>[📄 仓库全部列表](#boyfriend-pov-video) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video) ||
 | --- | --- | --- |
-| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok. | <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos. | <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts. |
-| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking. | <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth. | <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement. |
+| <a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260" alt="80s &amp; 90s Retro Video"></a><br><br>**[80s & 90s Retro Video](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)** `14 prompts`<br>A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.<br>[📄 仓库全部列表](#80s-90s-retro-video) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video) || <a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260" alt="Transitions &amp; Outfit Changes"></a><br><br>**[Transitions & Outfit Changes](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)** `5 prompts`<br>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.<br>[📄 仓库全部列表](#transitions-outfit-change) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change) || <a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260" alt="Cinematic Story &amp; Drama"></a><br><br>**[Cinematic Story & Drama](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)** `8 prompts`<br>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.<br>[📄 仓库全部列表](#cinematic-story-drama) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama) ||
+| <a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260" alt="Dance &amp; Choreography"></a><br><br>**[Dance & Choreography](https://caiwnls.github.io/muse-prompts/#dance-choreography)** `3 prompts`<br>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.<br>[📄 仓库全部列表](#dance-choreography) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#dance-choreography) || <a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260" alt="Documentary &amp; Landscapes"></a><br><br>**[Documentary & Landscapes](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)** `5 prompts`<br>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.<br>[📄 仓库全部列表](#documentary-landscapes) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#documentary-landscapes) || <a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260" alt="Ancient Chinese &amp; Oriental Aesthetics"></a><br><br>**[Ancient Chinese & Oriental Aesthetics](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)** `2 prompts`<br>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.<br>[📄 仓库全部列表](#ancient-chinese-aesthetics) · [🌐 View on Website →](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics) ||
 
 ---
 
@@ -33,12 +36,13 @@ More sponsor slots available — contact via GitHub Issues.
 
 <a href="https://img.museaigen.com/datasite/results/videos/6864854b-7b65-4d8b-87e3-12feceb48b04.mp4"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260"></a>
 
-**Girl Looking Back by an Amusement Park Streetlamp**
+**[Girl Looking Back by an Amusement Park Streetlamp](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Portrait #Close-Up #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -186,12 +190,13 @@ Let slight frame sway transmit the breeze. Lamp top edge dips slightly, shoulder
 
 <a href="https://img.museaigen.com/datasite/results/videos/e774da23-a7f3-4171-a806-f0a74fc7214c.mp4"><img src="https://img.museaigen.com/datasite/covers/73fb759d-dda5-49bf-bfe2-88460970aff9.webp" width="260"></a>
 
-**Maid Twintail Bathtub Wink Video**
+**[Maid Twintail Bathtub Wink Video](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -203,12 +208,13 @@ A young East Asian woman with long straight black twintails, blunt bangs, big ey
 
 <a href="https://img.museaigen.com/datasite/results/videos/3beaa4f2-a82c-4f9d-94c3-e1751cb3537d.mp4"><img src="https://img.museaigen.com/datasite/covers/a281efe7-faeb-47cf-998c-cd42850a2325.webp" width="260"></a>
 
-**Snowfield White-Hat Portrait: Rack Focus & Turn**
+**[Snowfield White-Hat Portrait: Rack Focus & Turn](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #WinterSnow #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -265,12 +271,13 @@ First frame, post-rack-focus face, medium close-up, extreme close-up and back vi
 
 <a href="https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4"><img src="https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp" width="260"></a>
 
-**Heiress-Style White Gown Try-On**
+**[Heiress-Style White Gown Try-On](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -285,12 +292,13 @@ Avoid: facial distortion, face swap, changes in features/face shape/hairstyle, e
 
 <a href="https://img.museaigen.com/datasite/results/videos/4fc92498-e259-4cce-a2b6-29578a5b34c7.mp4"><img src="https://img.museaigen.com/datasite/covers/73836d90-6312-47f1-88f3-5ac2de5ce9be.webp" width="260"></a>
 
-**Breezy Handheld Portrait by Snowy Mountain Pine**
+**[Breezy Handheld Portrait by Snowy Mountain Pine](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #WinterSnow #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -306,12 +314,13 @@ Natural daylight, cool in tree shade and briefly bright with snow reflection, re
 
 <a href="https://img.museaigen.com/datasite/results/videos/29568098-3104-4112-89bd-d6a1e41694a5.mp4"><img src="https://img.museaigen.com/datasite/covers/e56bf2b4-e26c-44b7-9432-e1f0742865d0.webp" width="260"></a>
 
-**Windblown Lolita Close-Up Under Fairground Streetlamp**
+**[Windblown Lolita Close-Up Under Fairground Streetlamp](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Portrait #Close-Up #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -388,12 +397,13 @@ Avoid: facial drift, pupil-size jumps, diverging eyes, over-beautification; hair
 
 <a href="https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4"><a href="https://caiwnls.github.io/muse-prompts/#fashion-closeup-video"><img src="https://img.museaigen.com/datasite/covers/f7a6ecad-271f-4160-aefd-f7dd9c80e559.webp" width="260"></a>
 
-**Realistic Subway Car Storyboard Short**
+**[Realistic Subway Car Storyboard Short](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -473,12 +483,13 @@ Negative prompt: face swap, facial distortion, hairstyle change, outfit color or
 
 <a href="https://img.museaigen.com/datasite/results/videos/ea5ebc1a-5729-462c-b8a6-e004b90e7279.mp4"><img src="https://img.museaigen.com/datasite/covers/eaa48ab3-40a8-4073-8ce4-e8deae90d50f.webp" width="260"></a>
 
-**Snowfield White Beret Slow Glance-Back**
+**[Snowfield White Beret Slow Glance-Back](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #WinterSnow #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -492,12 +503,13 @@ The same adult woman wearing a white beret, a white knit scarf, twin black braid
 
 <a href="https://img.museaigen.com/datasite/results/videos/0bba21ba-d7fc-4a56-a090-044776d6e9e5.mp4"><img src="https://img.museaigen.com/datasite/covers/b4ccc3f9-3079-4ac4-a9c1-79cd4a0b5ab2.webp" width="260"></a>
 
-**Snow Town Woman in Hat, Gentle Eyes Closed**
+**[Snow Town Woman in Hat, Gentle Eyes Closed](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #WinterSnow #Portrait #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -536,12 +548,13 @@ Negative prompt: face redraw, face swap, facial feature distortion, misaligned b
 
 <a href="https://img.museaigen.com/datasite/results/videos/9314f78a-faa5-48c4-aaa6-8fef5ceadda9.mp4"><img src="https://img.museaigen.com/datasite/covers/b1b76b2f-a09d-4f95-8856-c7ec1f81b342.webp" width="260"></a>
 
-**Twilight Rack-Focus Portrait Turning Away**
+**[Twilight Rack-Focus Portrait Turning Away](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Fashion #Cinematic #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -553,12 +566,13 @@ Feed the reference image as the actual starting frame for image-to-video, lockin
 
 <a href="https://img.museaigen.com/datasite/results/videos/2762a2f3-7ad4-4dc3-b8cc-d55c1a32a701.mp4"><img src="https://img.museaigen.com/datasite/covers/978d1a0e-8a16-4faa-a5c9-3a2a5e366194.webp" width="260"></a>
 
-**Close-Up Elongated Face Deadpan Tilt Stare**
+**[Close-Up Elongated Face Deadpan Tilt Stare](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #CreativeStyle #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -626,12 +640,13 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 <a href="https://img.museaigen.com/datasite/results/videos/8b9d80b5-a899-451e-b149-b15484044d29.mp4"><img src="https://img.museaigen.com/datasite/covers/c816a2d2-759c-4a96-b7cb-8437af03c82b.webp" width="260"></a>
 
-**Night Street Handheld Cardigan Portrait**
+**[Night Street Handheld Cardigan Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Fashion #Night #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -643,12 +658,13 @@ Create a 10-second, 9:16 vertical realistic nighttime street portrait video, gen
 
 <a href="https://img.museaigen.com/datasite/results/videos/5dadd3e0-9b04-4dc2-b87c-75ee49e1d42d.mp4"><img src="https://img.museaigen.com/datasite/covers/d69c1e33-807e-4a61-a11d-20b02613f537.webp" width="260"></a>
 
-**Fashion Event Flash Extreme Close-Up**
+**[Fashion Event Flash Extreme Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Fashion #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -660,12 +676,13 @@ Generate this video: Create a 15-second, 9:16 vertical, ultra-HD 4K, 30fps cinem
 
 <a href="https://img.museaigen.com/datasite/results/videos/da943e2e-3894-4beb-a1ad-157ce67c9296.mp4"><img src="https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp" width="260"></a>
 
-**Macro Beauty Eye to Fiery Red Lips**
+**[Macro Beauty Eye to Fiery Red Lips](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Fashion #Close-Up #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -675,18 +692,21 @@ Generate a 9.00-second realistic vertical beauty portrait video, 9:16 aspect rat
 
 </details>
 
+👉 [Repo Topic →](#fashion-closeup-video) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#fashion-closeup-video)
+
 ## 🎬 Selfie Vlog Videos (44)
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
 <a href="https://img.museaigen.com/datasite/results/videos/6e54c774-24d6-4f4d-b7a6-32679cdbfd44.mp4"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260"></a>
 
-**Nine-Second Dark-Room Selfie Grimaces**
+**[Nine-Second Dark-Room Selfie Grimaces](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -792,12 +812,13 @@ Prioritize recognizable details across angles: moles under the eye, slightly une
 
 <a href="https://img.museaigen.com/datasite/results/videos/8bbf16c1-5a93-449f-9f4a-b93c9d23cc0b.mp4"><img src="https://img.museaigen.com/datasite/covers/255ce08f-7b71-494f-b900-055ae5239be1.webp" width="260"></a>
 
-**Urban Girl Daily Vlog: Day in the Life**
+**[Urban Girl Daily Vlog: Day in the Life](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #Handheld #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -850,12 +871,13 @@ Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, wi
 
 <a href="https://img.museaigen.com/datasite/results/videos/0bb349fe-eeb4-47da-a088-94c51d54bb08.mp4"><img src="https://img.museaigen.com/datasite/covers/20a4aefb-007c-463c-9584-3a2e1b86fc8a.webp" width="260"></a>
 
-**Car Selfie Gentle Smile**
+**[Car Selfie Gentle Smile](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -867,12 +889,13 @@ Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, wi
 
 <a href="https://img.museaigen.com/datasite/results/videos/0d379b8e-7bc0-4bfd-a9c9-4fdb2a4adfba.mp4"><img src="https://img.museaigen.com/datasite/covers/8ab6bfe9-90e0-4dab-ba71-f7b7a8e8d234.webp" width="260"></a>
 
-**Luxury Dressing Room Mirror Selfie**
+**[Luxury Dressing Room Mirror Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -890,12 +913,13 @@ Negative prompt: face distortion, deformed sunglasses, phone clipping, extra fin
 
 <a href="https://img.museaigen.com/datasite/results/videos/048d9a95-5d18-48ad-94b7-b72bb13845c9.mp4"><img src="https://img.museaigen.com/datasite/covers/6b4dad89-6180-42e0-bf90-8ac693f373ad.webp" width="260"></a>
 
-**Dim Room Handheld Selfie Timeline**
+**[Dim Room Handheld Selfie Timeline](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -918,12 +942,13 @@ Slight handheld shake throughout. Negative: change hairstyle, change clothes, wa
 
 <a href="https://img.museaigen.com/datasite/results/videos/61e49261-671f-4522-82c0-c63c1d02e40a.mp4"><img src="https://img.museaigen.com/datasite/covers/1abf7417-13e4-4dad-98f0-ab8c24d19167.webp" width="260"></a>
 
-**Japanese Short-Hair Window Selfie Vlog**
+**[Japanese Short-Hair Window Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #Portrait #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -976,12 +1001,13 @@ No face swap, feature drift, face-shape change, mole movement, eye distortion, a
 
 <a href="https://img.museaigen.com/datasite/results/videos/ec40dee4-0f71-403c-a417-db4290ed6d85.mp4"><img src="https://img.museaigen.com/datasite/covers/9a904368-5523-4b64-ac21-4c75dae1c41a.webp" width="260"></a>
 
-**Carpet Selfie Peace Gesture Close-Up**
+**[Carpet Selfie Peace Gesture Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1021,12 +1047,13 @@ Negative prompt: face swap, outfit change, facial distortion, wrong finger count
 
 <a href="https://img.museaigen.com/datasite/results/videos/78d96b03-caee-4b85-8306-a78b4fda76ec.mp4"><img src="https://img.museaigen.com/datasite/covers/26c3bddf-f18e-40bf-9b7a-43a0b8d3475f.webp" width="260"></a>
 
-**Overhead Chin-Rest Selfie Micro-Expression Close-Up**
+**[Overhead Chin-Rest Selfie Micro-Expression Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1038,12 +1065,13 @@ Realistic live-action selfie video with raw phone front-camera look: clear image
 
 <a href="https://img.museaigen.com/datasite/results/videos/6bf23816-a195-4b6e-afdf-f5ff7854fb8d.mp4"><img src="https://img.museaigen.com/datasite/covers/c8dc1a32-4f0e-4440-8528-30b708e54d80.webp" width="260"></a>
 
-**Cafe Selfie with Iced Latte**
+**[Cafe Selfie with Iced Latte](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1055,12 +1083,13 @@ Maintain exact facial consistency with the source image throughout: same face, u
 
 <a href="https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4"><img src="https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp" width="260"></a>
 
-**Side-Lying Peace Sign Selfie Close-Up on Rug**
+**[Side-Lying Peace Sign Selfie Close-Up on Rug](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1083,12 +1112,13 @@ Negative prompt: face swap, outfit change, distorted facial features, wrong fing
 
 <a href="https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4"><img src="https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp" width="260"></a>
 
-**Side-Lying Carpet Peace Sign Selfie Video**
+**[Side-Lying Carpet Peace Sign Selfie Video](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #HandGestures #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1127,12 +1157,13 @@ Negative prompt: face swap, outfit change, facial distortion, wrong finger count
 
 <a href="https://img.museaigen.com/datasite/results/videos/aed3f2d6-521f-4489-8db8-86e82f9b13ab.mp4"><img src="https://img.museaigen.com/datasite/covers/ea7beb94-1123-4a6d-835d-be2121fb998b.webp" width="260"></a>
 
-**Seoul First Snow Night Selfie Vlog**
+**[Seoul First Snow Night Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #WinterSnow #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1147,12 +1178,13 @@ Avoid: facial distortion, face swap, altered features or face shape, exaggerated
 
 <a href="https://img.museaigen.com/datasite/results/videos/c75ef8d7-d93d-4d1d-9c3d-fffe40962b99.mp4"><img src="https://img.museaigen.com/datasite/covers/848d024b-02ea-4ada-a488-e51b754c808a.webp" width="260"></a>
 
-**Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog**
+**[Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1166,12 +1198,13 @@ Negative prompt: third-person view, zoom in, zoom out, disappearing selfie arm, 
 
 <a href="https://img.museaigen.com/datasite/results/videos/e4dc8666-f341-4496-bb17-82b42e12738e.mp4"><img src="https://img.museaigen.com/datasite/covers/3040264d-a23c-4027-8104-b5e54aeb6c6e.webp" width="260"></a>
 
-**Seoul Restaurant Candlelight Selfie Vlog**
+**[Seoul Restaurant Candlelight Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1183,12 +1216,13 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 <a href="https://img.museaigen.com/datasite/results/videos/ebcfd99f-55ee-46b5-9772-fbffc14813dd.mp4"><img src="https://img.museaigen.com/datasite/covers/eb56617a-b4fb-4f46-8b11-39804219b303.webp" width="260"></a>
 
-**Mall Bestie Mirror Selfie Vlog**
+**[Mall Bestie Mirror Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #SelfieVlog #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1200,12 +1234,13 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 <a href="https://img.museaigen.com/datasite/results/videos/71a3e173-363c-462e-afca-651e88b3da0e.mp4"><img src="https://img.museaigen.com/datasite/covers/aece6611-6fbd-4e53-98fa-6de06d172709.webp" width="260"></a>
 
-**Cold Tone Midnight Selfie Vlog**
+**[Cold Tone Midnight Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #Portrait #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1217,12 +1252,13 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 <a href="https://img.museaigen.com/datasite/results/videos/4cf436c2-75f7-439a-ab6c-5fb8f07be230.mp4"><img src="https://img.museaigen.com/datasite/covers/1c6e0400-8765-4c64-a114-e203fddbe2eb.webp" width="260"></a>
 
-**Beach Selfie Vlog Lip-Sync Reveal**
+**[Beach Selfie Vlog Lip-Sync Reveal](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Coast #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1234,12 +1270,13 @@ Reference female character, consistent face, features, and makeup. Loose low-bun
 
 <a href="https://img.museaigen.com/datasite/results/videos/f7363783-6ce2-499b-8fa9-11bbfc1b0ef7.mp4"><img src="https://img.museaigen.com/datasite/covers/01babbd9-2198-4c8b-a2e0-ccda49b96d5e.webp" width="260"></a>
 
-**Neon Street Tweed Selfie Video**
+**[Neon Street Tweed Selfie Video](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #SelfieVlog #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1251,12 +1288,13 @@ Generate a realistic ~10.00-second vertical selfie video, 9:16 aspect ratio, 30 
 
 <a href="https://img.museaigen.com/datasite/results/videos/e09c1077-d119-4b49-a7a8-0d9a7b687a72.mp4"><img src="https://img.museaigen.com/datasite/covers/a835d8e5-651b-4e9e-b89b-4a13a8a5eb06.webp" width="260"></a>
 
-**Midnight Apartment Cold-Vibe Selfie**
+**[Midnight Apartment Cold-Vibe Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #Night #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1268,12 +1306,13 @@ Generate a realistic ~10.00-second vertical selfie video, 9:16 aspect ratio, 30 
 
 <a href="https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4"><img src="https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp" width="260"></a>
 
-**Golden Hour Hillside Walking Selfie Vlog**
+**[Golden Hour Hillside Walking Selfie Vlog](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Sunset #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1285,12 +1324,13 @@ Raw candid iPhone front-camera selfie video, vertical 9:16 full-screen, handheld
 
 <a href="https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4"><img src="https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp" width="260"></a>
 
-**Ferris Wheel Couple Selfie**
+**[Ferris Wheel Couple Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #SelfieVlog #Interactive
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1302,12 +1342,13 @@ A couple riding a Ferris wheel, the guy holding a phone to take a selfie as the 
 
 <a href="https://img.museaigen.com/datasite/results/videos/5602d832-6ebb-4d6c-ac0d-697fe3da68e0.mp4"><img src="https://img.museaigen.com/datasite/covers/3a59fd9a-fe35-47f4-9cee-7f37e48c879d.webp" width="260"></a>
 
-**Seaside Denim Girl Handheld One-Take Selfie**
+**[Seaside Denim Girl Handheld One-Take Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Coast #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1432,12 +1473,13 @@ Avoid short hair, chin-length hair, stiff wig edges, highlights, ponytail, twin 
 
 <a href="https://img.museaigen.com/datasite/results/videos/2c796b02-29e6-4af5-a999-42c418cab579.mp4"><img src="https://img.museaigen.com/datasite/covers/a0a2b796-d582-443b-8b87-af8a0a199772.webp" width="260"></a>
 
-**Black-Top Girl One-Take Window Phone Selfie**
+**[Black-Top Girl One-Take Window Phone Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1467,12 +1509,13 @@ Extending backward, a front layer before the ear curves along the jawline while 
 
 <a href="https://img.museaigen.com/datasite/results/videos/cf375b84-51ca-4f4b-af53-775250bddcca.mp4"><img src="https://img.museaigen.com/datasite/covers/c8b87d8b-9f41-46f3-95f8-7e7507f45285.webp" width="260"></a>
 
-**Golden Hour Car Selfie Portrait**
+**[Golden Hour Car Selfie Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #SelfieVlog #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1485,12 +1528,13 @@ Avoid: facial distortion, face swap, altered features, changed face shape, exagg
 
 <a href="https://img.museaigen.com/datasite/results/videos/aeff8f21-21fc-4dd6-9515-3641f7b05831.mp4"><img src="https://img.museaigen.com/datasite/covers/b945dd44-ca59-44ca-8ded-dda127f7f947.webp" width="260"></a>
 
-**Night Street Selfie Handheld Move**
+**[Night Street Selfie Handheld Move](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Fashion
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1584,12 +1628,13 @@ Negative prompt: avoid ultra-short hair, male short hair, wig hard edge, highlig
 
 <a href="https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4"><img src="https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp" width="260"></a>
 
-**Warm Sun Heart Toast Beat Sync**
+**[Warm Sun Heart Toast Beat Sync](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #Close-Up #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1630,12 +1675,13 @@ Negative prompt: face swap, clothing changes, toast deformation, heart shape dis
 
 <a href="https://img.museaigen.com/datasite/results/videos/63a53b76-0cce-4c5a-aba4-5dcb6233cf93.mp4"><img src="https://img.museaigen.com/datasite/covers/9ca5529c-4bc3-4541-8090-d06c83f6960d.webp" width="260"></a>
 
-**Gallery & Milk Tea Shop Face-Locked Selfie**
+**[Gallery & Milk Tea Shop Face-Locked Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1683,12 +1729,13 @@ Match the two segments with a hard cut at a similar frontal framing. No on-camer
 
 <a href="https://img.museaigen.com/datasite/results/videos/75c26aa5-2310-4e48-9639-7ac3c1953b3d.mp4"><img src="https://img.museaigen.com/datasite/covers/672d97f6-cfb7-4fda-a735-6c0928087715.webp" width="260"></a>
 
-**Handheld Forest Selfie Waist Orbit**
+**[Handheld Forest Selfie Waist Orbit](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1813,12 +1860,13 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
 
 <a href="https://img.museaigen.com/datasite/results/videos/dafe5b6f-0efc-4442-b470-0dc25422fe19.mp4"><img src="https://img.museaigen.com/datasite/covers/fde68dcd-4e2a-4adb-9d90-9544f34db723.webp" width="260"></a>
 
-**Handheld Selfie Beige Trench Dress Waist Transition**
+**[Handheld Selfie Beige Trench Dress Waist Transition](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1943,12 +1991,13 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
 
 <a href="https://img.museaigen.com/datasite/results/videos/e137b949-201f-4e43-a0e3-1af474ef4659.mp4"><img src="https://img.museaigen.com/datasite/covers/bef2e41e-9eba-4c4f-8542-9137d1a77477.webp" width="260"></a>
 
-**White-Wall Selfie Extreme Close-Up**
+**[White-Wall Selfie Extreme Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -1960,12 +2009,13 @@ Subject: the female lead is the white-wall selfie girl character reference; lock
 
 <a href="https://img.museaigen.com/datasite/results/videos/c1fe18bc-a741-42f6-bdf4-b4f9f0bbb6de.mp4"><img src="https://img.museaigen.com/datasite/covers/b9c98ed0-d2ad-4857-8ead-c85419ab3615.webp" width="260"></a>
 
-**Warm-Light Kneeling Selfie Video**
+**[Warm-Light Kneeling Selfie Video](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Handheld #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2008,12 +2058,13 @@ Keep only the sweet pop light-music BGM plus breathing and movement sounds; abso
 
 <a href="https://img.museaigen.com/datasite/results/videos/f9b14d96-9205-4085-b639-2135dac2bba1.mp4"><img src="https://img.museaigen.com/datasite/covers/8b0c4437-4761-4c21-8af1-faca9d85c3ee.webp" width="260"></a>
 
-**Night Car Selfie Close-Up Expressions**
+**[Night Car Selfie Close-Up Expressions](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Close-Up #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2048,12 +2099,13 @@ Face shape drift, facial feature proportions jumping, unnatural mouth movements,
 
 <a href="https://img.museaigen.com/datasite/results/videos/243142f8-4a25-4e7e-ab4d-671f620d570c.mp4"><img src="https://img.museaigen.com/datasite/covers/e0c231a0-057a-45e3-a08f-f0f28df2df4f.webp" width="260"></a>
 
-**White Sweater Twin-Tails Wardrobe Hand Dance**
+**[White Sweater Twin-Tails Wardrobe Hand Dance](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #HandGestures #SelfieVlog #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2129,12 +2181,13 @@ Exclude horizontal orientation, camera switching, orbiting camera, automatic fac
 
 <a href="https://img.museaigen.com/datasite/results/videos/4b20410f-b201-4d9c-9bda-f756602b80b0.mp4"><img src="https://img.museaigen.com/datasite/covers/437b6d91-3444-4738-b34a-2d1dab83de58.webp" width="260"></a>
 
-**Night Street Phone Face Reveal**
+**[Night Street Phone Face Reveal](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Night #SelfieVlog #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2146,12 +2199,13 @@ Generate an 11.12-second realistic phone-shot short video, vertical 9:16, 720×1
 
 <a href="https://img.museaigen.com/datasite/results/videos/df29a2b0-eb82-442f-a7f5-7e19258bac58.mp4"><a href="https://caiwnls.github.io/muse-prompts/#selfie-vlog-video"><img src="https://img.museaigen.com/datasite/covers/92eee7cd-2385-4d69-8366-ad2414dcdd34.webp" width="260"></a>
 
-**Window-Light Extreme Close-Up Gaze and Blinks**
+**[Window-Light Extreme Close-Up Gaze and Blinks](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Close-Up #SelfieVlog #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2163,12 +2217,13 @@ Prompt: Generate a video with a strict duration of 9.00 seconds and lifelike rea
 
 <a href="https://img.museaigen.com/datasite/results/videos/eb42f1de-9be7-4e4f-bf4d-9b96e2a9f201.mp4"><img src="https://img.museaigen.com/datasite/covers/353f5799-d559-4293-a990-d519d84cd534.webp" width="260"></a>
 
-**Car Backseat Selfie Lean-In and Shy Laugh**
+**[Car Backseat Selfie Lean-In and Shy Laugh](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2180,12 +2235,13 @@ Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing ph
 
 <a href="https://img.museaigen.com/datasite/results/videos/332e884f-dba0-4cc4-84c4-26998e73961d.mp4"><img src="https://img.museaigen.com/datasite/covers/872237e9-48fe-464a-96b3-7f21156e4824.webp" width="260"></a>
 
-**Ferry Cabin Plaid Scarf Over-Shoulder Gaze**
+**[Ferry Cabin Plaid Scarf Over-Shoulder Gaze](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #SelfieVlog #Cinematic #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2200,12 +2256,13 @@ Handheld camera feel, 4k, photorealistic, cinematic lighting, moody color gradin
 
 <a href="https://img.museaigen.com/datasite/results/videos/b7f69db8-712e-4545-837b-fd1ad548a75e.mp4"><img src="https://img.museaigen.com/datasite/covers/ed6e9205-043e-400d-8fae-aff410d1cdd4.webp" width="260"></a>
 
-**Night Sidewalk Playful Hand Gesture Routine**
+**[Night Sidewalk Playful Hand Gesture Routine](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Night #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2217,12 +2274,13 @@ Create a 10-second, 9:16 vertical realistic nighttime street hand-gesture video,
 
 <a href="https://img.museaigen.com/datasite/results/videos/01830caf-ec62-4742-a2ca-590d88b02da3.mp4"><img src="https://img.museaigen.com/datasite/covers/f1124ce2-5303-4d7e-9fa5-bc5d96711fd8.webp" width="260"></a>
 
-**Sunset Sea Cliff White Hat Hair Tuck**
+**[Sunset Sea Cliff White Hat Hair Tuck](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Coast #Sunset #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2262,12 +2320,13 @@ Accompanied by short background music starting immediately at a steady volume an
 
 <a href="https://img.museaigen.com/datasite/results/videos/5cc9dd39-8744-4819-a55f-2b7586b95a6d.mp4"><img src="https://img.museaigen.com/datasite/covers/6443eb7a-083d-4cf6-af37-f3a03e3403d2.webp" width="260"></a>
 
-**Night Terrace Playful Gesture Selfie**
+**[Night Terrace Playful Gesture Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Night #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2329,12 +2388,13 @@ Every movement draws natural momentum from the previous pose: chin-rest to forwa
 
 <a href="https://img.museaigen.com/datasite/results/videos/fc41fd2b-161b-45dd-9572-1ff3dca521ab.mp4"><img src="https://img.museaigen.com/datasite/covers/95f74f66-8912-4937-b397-deca5f8de364.webp" width="260"></a>
 
-**Hotel Room Hand Gesture Dance Selfie**
+**[Hotel Room Hand Gesture Dance Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #HandGestures #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2426,12 +2486,13 @@ Verify alignment checkpoints at F036 medium shot, F061 single-eye wink, F124 cro
 
 <a href="https://img.museaigen.com/datasite/results/videos/69eb2045-31fe-4092-9539-634a1f5c2e61.mp4"><img src="https://img.museaigen.com/datasite/covers/7509130f-c8c1-4767-8bb1-904a699181a4.webp" width="260"></a>
 
-**Sunny City Park Stroll Selfie**
+**[Sunny City Park Stroll Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Portrait #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2489,12 +2550,13 @@ Keep the exact same face across extreme close-up, left profile, right profile, a
 
 <a href="https://img.museaigen.com/datasite/results/videos/ebab51d1-305a-4d7c-b3db-d160dc33582d.mp4"><img src="https://img.museaigen.com/datasite/covers/11310377-c3c4-490b-ba15-541f8eb2be8c.webp" width="260"></a>
 
-**Phone-on-Table POV**
+**[Phone-on-Table POV](https://caiwnls.github.io/muse-prompts/)**
 
 `3:4` · 视频
 
 #SelfieVlog #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2506,12 +2568,13 @@ The perspective is the camera itself on the smartphone placed on the table. Init
 
 <a href="https://img.museaigen.com/datasite/results/videos/3132dde2-441f-4e9a-aa8e-fed7067855f0.mp4"><img src="https://img.museaigen.com/datasite/covers/e1a72255-0137-4b87-b71b-90b74da771dc.webp" width="260"></a>
 
-**Shy Rhythm**
+**[Shy Rhythm](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2531,18 +2594,21 @@ Image quality constraints: This is a real front-facing video from a mobile phone
 
 </details>
 
+👉 [Repo Topic →](#selfie-vlog-video) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#selfie-vlog-video)
+
 ## 🎬 Boyfriend POV Videos (18)
 
 > First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
 <a href="https://img.museaigen.com/datasite/results/videos/008bfc72-0672-4a15-925b-c1f758a15687.mp4"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260"></a>
 
-**Christmas Car Toe-Tap Fashion Video**
+**[Christmas Car Toe-Tap Fashion Video](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Fashion #Close-Up #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2592,12 +2658,13 @@ Forbidden: door/steering wheel swapping sides, car moving, changing seats, extra
 
 <a href="https://img.museaigen.com/datasite/results/videos/eac83859-c245-49a5-82c7-b22700744301.mp4"><img src="https://img.museaigen.com/datasite/covers/179be29b-cf6a-4998-83cd-f944425ff1ea.webp" width="260"></a>
 
-**Cyber Girlfriend: Night Stroll POV**
+**[Cyber Girlfriend: Night Stroll POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2609,12 +2676,13 @@ Referencing Image 03 for identity and Image 01 for composition/lighting. Maintai
 
 <a href="https://img.museaigen.com/datasite/results/videos/52fc85f9-c58c-4305-8968-d14f005fc54a.mp4"><img src="https://img.museaigen.com/datasite/covers/fe3d0678-6f4d-4ec1-8992-65052e26611d.webp" width="260"></a>
 
-**Late Night Bedtime Selfie**
+**[Late Night Bedtime Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #SelfieVlog
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2626,12 +2694,13 @@ Consistent character face and features throughout. POV selfie, girl lying sidewa
 
 <a href="https://img.museaigen.com/datasite/results/videos/1b2183d8-0e1a-4a18-b25a-029985e2975b.mp4"><img src="https://img.museaigen.com/datasite/covers/bcdae9ab-49c9-40d0-82ea-285a0850e332.webp" width="260"></a>
 
-**Lazy Candlelit Gaze on Hotel Bed**
+**[Lazy Candlelit Gaze on Hotel Bed](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2646,12 +2715,13 @@ Avoid: facial distortion, face swap, altered features or face shape, exaggerated
 
 <a href="https://img.museaigen.com/datasite/results/videos/783cb971-a47e-492d-9961-55b6b9de26ca.mp4"><img src="https://img.museaigen.com/datasite/covers/6ccdd6ad-4cea-4baf-9129-3a22cdffe710.webp" width="260"></a>
 
-**Warm Smile by Breezy White Curtains**
+**[Warm Smile by Breezy White Curtains](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #BoyfriendPOV
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2663,12 +2733,13 @@ Photorealistic handheld smartphone video in soft natural daylight. The young wom
 
 <a href="https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4"><img src="https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp" width="260"></a>
 
-**Cool Girlfriend Amusement Park & Campus Date**
+**[Cool Girlfriend Amusement Park & Campus Date](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2722,12 +2793,13 @@ Both segments are continuous one-take shots internally, with a direct hard cut a
 
 <a href="https://img.museaigen.com/datasite/results/videos/ebb60506-5956-4155-a04c-1142fc426186.mp4"><img src="https://img.museaigen.com/datasite/covers/4437ef9d-115e-410f-85ce-00d70b95ecf6.webp" width="260"></a>
 
-**Mall Pizza Girlfriend Vertical POV**
+**[Mall Pizza Girlfriend Vertical POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2810,12 +2882,13 @@ No subtitles, stickers, speech bubbles, timecode, watermark, camera UI or end ca
 
 <a href="https://img.museaigen.com/datasite/results/videos/b3c4f63b-8aff-4580-a3e6-972b7dc79918.mp4"><img src="https://img.museaigen.com/datasite/covers/0debaabf-972b-482d-b669-0c9dab59b97e.webp" width="260"></a>
 
-**Glasses Girl's Sweet Head-Tilt Wink**
+**[Glasses Girl's Sweet Head-Tilt Wink](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2840,12 +2913,13 @@ Preserve realistic skin texture, pores, fine peach fuzz and natural light and sh
 
 <a href="https://img.museaigen.com/datasite/results/videos/443a5d6c-920c-44b8-8fc7-66430941b660.mp4"><img src="https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp" width="260"></a>
 
-**Night Snow Toss and Hair Flip**
+**[Night Snow Toss and Hair Flip](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #WinterSnow #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2932,12 +3006,13 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 <a href="https://img.museaigen.com/datasite/results/videos/0f5f424a-21b5-4996-8613-ace6801c455a.mp4"><img src="https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp" width="260"></a>
 
-**Windy Rooftop Sunset Promise POV**
+**[Windy Rooftop Sunset Promise POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2949,12 +3024,13 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 <a href="https://img.museaigen.com/datasite/results/videos/0252003d-3548-4132-ba5e-560ec29476d5.mp4"><img src="https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp" width="260"></a>
 
-**Rooftop Sunset Back Hug Boyfriend POV**
+**[Rooftop Sunset Back Hug Boyfriend POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2966,12 +3042,13 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 <a href="https://img.museaigen.com/datasite/results/videos/6df7d5e8-7d3f-4ad8-a21a-c667bf5ddc83.mp4"><img src="https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp" width="260"></a>
 
-**Living Room Doodle Pouty Cheeks POV**
+**[Living Room Doodle Pouty Cheeks POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -2983,12 +3060,13 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 <a href="https://img.museaigen.com/datasite/results/videos/73818e57-cd33-47b8-9ed1-98e2b95b31e6.mp4"><img src="https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp" width="260"></a>
 
-**Beach Sunset White Dress Lookback POV**
+**[Beach Sunset White Dress Lookback POV](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #BoyfriendPOV #Coast #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3000,12 +3078,13 @@ Authentic iPhone candid lifestyle shot. Strict first-person perspective througho
 
 <a href="https://img.museaigen.com/datasite/results/videos/1f893c2c-3da1-4df3-b6dd-4a51911f5bac.mp4"><img src="https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp" width="260"></a>
 
-**Late Night Rock Paper Scissors POV**
+**[Late Night Rock Paper Scissors POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Night #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3017,12 +3096,13 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 <a href="https://img.museaigen.com/datasite/results/videos/282783ab-6bd4-4d84-98fb-9450f3037e11.mp4"><img src="https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp" width="260"></a>
 
-**New Dress Playful Wink Chase POV**
+**[New Dress Playful Wink Chase POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3034,12 +3114,13 @@ Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish
 
 <a href="https://img.museaigen.com/datasite/results/videos/7f1670f7-b668-4905-bc58-d8efafffd398.mp4"><a href="https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video"><img src="https://img.museaigen.com/datasite/covers/141a6f5c-ef54-470f-bd87-3690e9eb26d7.webp" width="260"></a>
 
-**Riverside Breeze Boyfriend POV Shoulder Lean**
+**[Riverside Breeze Boyfriend POV Shoulder Lean](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Sunset #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3051,12 +3132,13 @@ Chinese prompt: [POV Boyfriend Perspective, Episode 94, 10s, 9:16 vertical] Auth
 
 <a href="https://img.museaigen.com/datasite/results/videos/13a16845-06c8-4ad1-bf31-5e5094ac8164.mp4"><img src="https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp" width="260"></a>
 
-**Playful Girlfriend Handheld Phone POV**
+**[Playful Girlfriend Handheld Phone POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #Interactive
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3068,12 +3150,13 @@ My girlfriend acting playfully affectionate and clingy toward me, intimate mood,
 
 <a href="https://img.museaigen.com/datasite/results/videos/152c86d5-ac9c-40e1-af01-fbf7a2aeecd1.mp4"><img src="https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp" width="260"></a>
 
-**Boyfriend POV**
+**[Boyfriend POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #BoyfriendPOV #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3093,18 +3176,21 @@ Negative Constraints: No cuts, no scene changes, no teleportation; the boyfriend
 
 </details>
 
+👉 [Repo Topic →](#boyfriend-pov-video) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#boyfriend-pov-video)
+
 ## 🎬 80s & 90s Retro Video (14)
 
 > A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.
 
 <a href="https://img.museaigen.com/datasite/results/videos/0b25d24f-8f6d-4b61-b5a0-fd6fe1f28f1f.mp4"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260"></a>
 
-**1994 Summer Night CRT TV & Electric Fan**
+**[1994 Summer Night CRT TV & Electric Fan](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Film #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3116,12 +3202,13 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 <a href="https://img.museaigen.com/datasite/results/videos/f35ecf81-7e72-4cd1-a28e-be8123b7ab57.mp4"><a href="https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video"><img src="https://img.museaigen.com/datasite/covers/0a2c03de-811d-4313-9b71-ce2b26966c29.webp" width="260"></a>
 
-**1996 Dusk Corner Grocery Store**
+**[1996 Dusk Corner Grocery Store](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Film #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3133,12 +3220,13 @@ A 1994 summer night inside an old Chinese bedroom with the overhead light off, h
 
 <a href="https://img.museaigen.com/datasite/results/videos/42f6f3f7-d430-405f-8811-642f7e0b0307.mp4"><img src="https://img.museaigen.com/datasite/covers/d14fafa0-76d7-49d4-8334-d1b7b7bbb5c0.webp" width="260"></a>
 
-**1990s Winter Night Coal Stove & Roasted Tangerines**
+**[1990s Winter Night Coal Stove & Roasted Tangerines](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Film #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3150,12 +3238,13 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 <a href="https://img.museaigen.com/datasite/results/videos/b30b0a7c-5465-4ac7-9750-e072f6cfc12c.mp4"><img src="https://img.museaigen.com/datasite/covers/bc6c4305-26cc-4e33-b6eb-f9daa3cdf6de.webp" width="260"></a>
 
-**1995 Courtyard Well Chilled Watermelon**
+**[1995 Courtyard Well Chilled Watermelon](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Film #Childhood
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3167,12 +3256,13 @@ A 1990s ordinary Chinese family living room on a winter night under a low-hangin
 
 <a href="https://img.museaigen.com/datasite/results/videos/eff7a999-b422-4077-997e-bc3629496b3b.mp4"><img src="https://img.museaigen.com/datasite/covers/040b83c3-6f39-4ff1-a1e7-89cb571e32c3.webp" width="260"></a>
 
-**1999 Summer Blackout Candlelight Homework**
+**[1999 Summer Blackout Candlelight Homework](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3185,12 +3275,13 @@ Scene: On an old wooden desk covered in carved scratches stands a half-melted wh
 
 <a href="https://img.museaigen.com/datasite/results/videos/7ae0d73e-6a50-41ba-a97c-9b98dba8a7b3.mp4"><img src="https://img.museaigen.com/datasite/covers/949e6a51-5d6f-4620-86fd-1121b76db0a8.webp" width="260"></a>
 
-**1994 Tuning a Black-and-White TV Antenna**
+**[1994 Tuning a Black-and-White TV Antenna](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3203,12 +3294,13 @@ Scene: Peeling earthen walls are decorated with old New Year prints and school c
 
 <a href="https://img.museaigen.com/datasite/results/videos/6b3ce7ae-d581-46ae-92d9-242aaecd03ba.mp4"><img src="https://img.museaigen.com/datasite/covers/580fa258-ad3a-4f8b-a76f-5f31b2fd9ea1.webp" width="260"></a>
 
-**1995 Father's Bicycle Backseat at Dusk**
+**[1995 Father's Bicycle Backseat at Dusk](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3221,12 +3313,13 @@ Scene: A rural father in a dark-blue canvas work jacket and vintage liberation c
 
 <a href="https://img.museaigen.com/datasite/results/videos/a3a820b9-2666-4318-a1a3-fbd648ea909a.mp4"><img src="https://img.museaigen.com/datasite/covers/30408edc-363b-4704-831a-fb5fdbc951b1.webp" width="260"></a>
 
-**1997 Classroom Coal Stove Winter Recess**
+**[1997 Classroom Coal Stove Winter Recess](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3239,12 +3332,13 @@ Scene: Pitted concrete floor and thick frost flowers covering the windows. In th
 
 <a href="https://img.museaigen.com/datasite/results/videos/820589a5-c5b8-4e47-9261-e2bcc0d19118.mp4"><img src="https://img.museaigen.com/datasite/covers/c063624e-9182-4874-b494-214a7af75ca2.webp" width="260"></a>
 
-**2001 Small-Town Cassette & VCD Shop**
+**[2001 Small-Town Cassette & VCD Shop](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Film #Childhood
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3257,12 +3351,13 @@ Scene: The weathered glass door is plastered with yellowed, curling early-2000s 
 
 <a href="https://img.museaigen.com/datasite/results/videos/8cd2a591-ffbc-403b-ac11-b1660eff8ab4.mp4"><img src="https://img.museaigen.com/datasite/covers/399c276f-5acc-4f62-8b11-3eecb4525686.webp" width="260"></a>
 
-**2004 Night Study Shared MP3 Earbuds**
+**[2004 Night Study Shared MP3 Earbuds](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3275,12 +3370,13 @@ Scene: Tall stacks of worn textbooks, exam papers, and Xinhua dictionaries crowd
 
 <a href="https://img.museaigen.com/datasite/results/videos/1a7a3f58-5ccc-4667-9933-b5d3209d6b1d.mp4"><img src="https://img.museaigen.com/datasite/covers/dec0ecf4-44fd-45a5-a4a8-cbf4c75f016a.webp" width="260"></a>
 
-**2002 Retro Town Internet Cafe Evening**
+**[2002 Retro Town Internet Cafe Evening](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3293,12 +3389,13 @@ Scene: Two rows of bulky beige CRT monitors and yellowed PC towers line the dim 
 
 <a href="https://img.museaigen.com/datasite/results/videos/e2c3bd45-0b30-4e08-b415-80748e2f9809.mp4"><img src="https://img.museaigen.com/datasite/covers/274ade79-bca0-47ff-bc23-87038eba23c7.webp" width="260"></a>
 
-**1998 Frosty Morning Walk to School**
+**[1998 Frosty Morning Walk to School](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3311,12 +3408,13 @@ Scene: The ground is hard, uneven frost-crusted frozen earth with white frost co
 
 <a href="https://img.museaigen.com/datasite/results/videos/75c570d9-1dca-4652-80ca-bbd058e1e510.mp4"><img src="https://img.museaigen.com/datasite/covers/c87bd1df-adf2-4c82-bb0d-ef707d6444d8.webp" width="260"></a>
 
-**2000 Boy with Torn Umbrella in Snowy Schoolyard**
+**[2000 Boy with Torn Umbrella in Snowy Schoolyard](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3334,12 +3432,13 @@ Background: As the boy walks through the schoolyard, a row of weathered red-bric
 
 <a href="https://img.museaigen.com/datasite/results/videos/021b7229-0606-4975-aa76-156dacb016c4.mp4"><img src="https://img.museaigen.com/datasite/covers/3b5bcb0c-58c8-49e9-8b84-dd896c64f4e8.webp" width="260"></a>
 
-**2000 Rural School Winter Snow Sweeping**
+**[2000 Rural School Winter Snow Sweeping](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Retro #Childhood #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3353,18 +3452,21 @@ Scene & subjects: In the background stands a row of weathered red-brick single-s
 
 </details>
 
+👉 [Repo Topic →](#80s-90s-retro-video) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#80s-90s-retro-video)
+
 ## 🎬 Transitions & Outfit Changes (5)
 
 > Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
 <a href="https://img.museaigen.com/datasite/results/videos/78fae850-1a2b-4e34-9d74-48650f5a209b.mp4"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260"></a>
 
-**Pajamas to Black Dress Hard-Cut Outfit Change**
+**[Pajamas to Black Dress Hard-Cut Outfit Change](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Fashion #CreativeStyle
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3389,12 +3491,13 @@ Audio: no Chinese lyrics or narration, only strong electronic drum beat, with a 
 
 <a href="https://img.museaigen.com/datasite/results/videos/b0686baa-0d44-4d1c-b456-3537fe0ac581.mp4"><img src="https://img.museaigen.com/datasite/covers/350d6059-54e6-40ef-92f5-24a527fd5cb8.webp" width="260"></a>
 
-**Rooftop A Cappella: Snap to Sunrise**
+**[Rooftop A Cappella: Snap to Sunrise](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #CreativeStyle #HandGestures
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3427,12 +3530,13 @@ One continuous shot throughout. Keep facial features, hairstyle, outfit, and bui
 
 <a href="https://img.museaigen.com/datasite/results/videos/c74d3fa9-d8d7-48a2-b1e6-8aab803f749d.mp4"><img src="https://img.museaigen.com/datasite/covers/a02df2f4-8d6d-40d0-aff1-bbef830143e3.webp" width="260"></a>
 
-**Hair-Flip Outfit Change: Seaside Red Dress**
+**[Hair-Flip Outfit Change: Seaside Red Dress](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Cinematic #Film #Coast
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3458,12 +3562,13 @@ Overall: filtered look, slow-motion ending; same person before and after outfit 
 
 <a href="https://img.museaigen.com/datasite/results/videos/743e369a-992d-4b2d-b301-4cb308a27baf.mp4"><img src="https://img.museaigen.com/datasite/covers/98cd4281-0d21-43cd-a8bb-c2aa6de589ba.webp" width="260"></a>
 
-**Red-Lit Kitchen Makeover Transition**
+**[Red-Lit Kitchen Makeover Transition](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Handheld #Fashion
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3502,12 +3607,13 @@ NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face
 
 <a href="https://img.museaigen.com/datasite/results/videos/64f51820-a486-4e8f-a748-4fa31161a51f.mp4"><a href="https://caiwnls.github.io/muse-prompts/#transitions-outfit-change"><img src="https://img.museaigen.com/datasite/covers/78a74d11-b6fb-497f-87cc-6f5465ca8497.webp" width="260"></a>
 
-**Whip-Pan Transition Street Style Under the Overpass**
+**[Whip-Pan Transition Street Style Under the Overpass](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #SelfieVlog #Fashion #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3548,18 +3654,21 @@ Negative prompt: face swap, outfit change, character changes after the transitio
 
 </details>
 
+👉 [Repo Topic →](#transitions-outfit-change) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#transitions-outfit-change)
+
 ## 🎬 Cinematic Story & Drama (8)
 
 > Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
 <a href="https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260"></a>
 
-**Windblown Hair by the Pine: Three Gazes**
+**[Windblown Hair by the Pine: Three Gazes](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Cinematic #Portrait #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3619,12 +3728,13 @@ Avoid face drift, sudden pupil-size changes, mismatched eye direction, over-beau
 
 <a href="https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4"><img src="https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp" width="260"></a>
 
-**Kamakura Seaside Tram Station Girl Glances Back**
+**[Kamakura Seaside Tram Station Girl Glances Back](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #Handheld #Coast
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3674,12 +3784,13 @@ No face swap, identity drift, changing features, sudden eye-size change, abnorma
 
 <a href="https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4"><img src="https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp" width="260"></a>
 
-**Cinematic Single Tear Extreme Close-Up in Snow**
+**[Cinematic Single Tear Extreme Close-Up in Snow](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Close-Up #Cinematic #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3691,12 +3802,13 @@ Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 s
 
 <a href="https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4"><img src="https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp" width="260"></a>
 
-**Blue Hour Snow Mountain Cinematic Portrait**
+**[Blue Hour Snow Mountain Cinematic Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #WinterSnow #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3729,12 +3841,13 @@ beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fin
 
 <a href="https://img.museaigen.com/datasite/results/videos/c3ede457-5a60-49fc-8bf1-e8046e334dd6.mp4"><img src="https://img.museaigen.com/datasite/covers/e6ec5164-e6f1-4d4b-a39a-93d8d5332fea.webp" width="260"></a>
 
-**Sanya Beach White Dress Youth Short Film**
+**[Sanya Beach White Dress Youth Short Film](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Coast #Cinematic #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3756,12 +3869,13 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 
 <a href="https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4"><img src="https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp" width="260"></a>
 
-**Summer Stroll at an Old Southern Fishing Harbor**
+**[Summer Stroll at an Old Southern Fishing Harbor](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Cinematic #Coast #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3777,12 +3891,13 @@ The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-g
 
 <a href="https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4"><a href="https://caiwnls.github.io/muse-prompts/#cinematic-story-drama"><img src="https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp" width="260"></a>
 
-**Girl Herding Buffalo in the Rain**
+**[Girl Herding Buffalo in the Rain](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #Retro #Close-Up
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3810,12 +3925,13 @@ Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character cli
 
 <a href="https://img.museaigen.com/datasite/results/videos/9ec2c2e8-7d6b-4960-8cde-28132d2fda79.mp4"><img src="https://img.museaigen.com/datasite/covers/80f6606a-ff3f-432e-a1d0-d0a9bc14e8f3.webp" width="260"></a>
 
-**Two Glances in the Forest Breeze**
+**[Two Glances in the Forest Breeze](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Portrait #Close-Up #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3970,18 +4086,21 @@ Exclude a static background, looping tree shadows, bending trunks, the pine swap
 
 </details>
 
+👉 [Repo Topic →](#cinematic-story-drama) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#cinematic-story-drama)
+
 ## 🎬 Dance & Choreography (3)
 
 > AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
 
 <a href="https://img.museaigen.com/datasite/results/videos/506d5aa3-6704-4d22-ba10-37ac3e222091.mp4"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260"></a>
 
-**Underground Garage Preppy Girl Hip-Hop Dance**
+**[Underground Garage Preppy Girl Hip-Hop Dance](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Dance #Handheld #Night
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -3993,12 +4112,13 @@ A 24-year-old Chinese woman, short hair with blunt bangs, big eyes, playful look
 
 <a href="https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4"><img src="https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp" width="260"></a>
 
-**Blonde Updo Sequin Dress K-Pop High-Energy Dance**
+**[Blonde Updo Sequin Dress K-Pop High-Energy Dance](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Dance #Action
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4032,12 +4152,13 @@ No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.
 
 <a href="https://img.museaigen.com/datasite/results/videos/f5db4776-d0dd-4727-9bdc-a37a6683818b.mp4"><a href="https://caiwnls.github.io/muse-prompts/#dance-choreography"><img src="https://img.museaigen.com/datasite/covers/63af779e-701a-4a19-8dae-67afefeca59e.webp" width="260"></a>
 
-**Vietnamese Drum Beat Upper-Body Dance**
+**[Vietnamese Drum Beat Upper-Body Dance](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Portrait #Dance #Action
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4071,18 +4192,21 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
 
 </details>
 
+👉 [Repo Topic →](#dance-choreography) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#dance-choreography)
+
 ## 🎬 Documentary & Landscapes (5)
 
 > AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.
 
 <a href="https://img.museaigen.com/datasite/results/videos/19b1df0e-3b5c-41dd-be73-e73205ac38b7.mp4"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260"></a>
 
-**Chaka Salt Lake FPV Red Train Chase**
+**[Chaka Salt Lake FPV Red Train Chase](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #Action
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4108,12 +4232,13 @@ Full 30s, silky stable transition from high-speed water skimming to high-altitud
 
 <a href="https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4"><img src="https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp" width="260"></a>
 
-**Swiss Snowy Night Drive POV**
+**[Swiss Snowy Night Drive POV](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Cinematic #Night #WinterSnow
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4129,12 +4254,13 @@ Segment 4: back to windshield POV, car leaves the village, streetlights bloom in
 
 <a href="https://img.museaigen.com/datasite/results/videos/98af0c5a-1035-4f26-8567-720a15601316.mp4"><a href="https://caiwnls.github.io/muse-prompts/#documentary-landscapes"><img src="https://img.museaigen.com/datasite/covers/469857da-1ed9-4f8b-a20f-b459ea11a5f4.webp" width="260"></a>
 
-**African Elder Documentary Portrait Close-Up**
+**[African Elder Documentary Portrait Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Portrait #Cinematic #Film
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4146,12 +4272,13 @@ African humanities documentary photography: BBC/National Geographic-grade Africa
 
 <a href="https://img.museaigen.com/datasite/results/videos/aaedfac9-85ae-42df-9b87-3c2f180f37eb.mp4"><img src="https://img.museaigen.com/datasite/covers/652aac72-3317-4960-9761-74864a18e3c7.webp" width="260"></a>
 
-**Late-Autumn Ginkgo Avenue Ride**
+**[Late-Autumn Ginkgo Avenue Ride](https://caiwnls.github.io/muse-prompts/)**
 
 `4:3` · 视频
 
 #Cinematic #Handheld #Sunset
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4170,12 +4297,13 @@ Avoid over-smoothed skin, exaggerated blur, oversaturation, stiff posing, slow m
 
 <a href="https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4"><img src="https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp" width="260"></a>
 
-**Tibetan Old Town Stone Path and Black Yak**
+**[Tibetan Old Town Stone Path and Black Yak](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #Handheld
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4185,18 +4313,21 @@ Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibet
 
 </details>
 
+👉 [Repo Topic →](#documentary-landscapes) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#documentary-landscapes)
+
 ## 🎬 Ancient Chinese & Oriental Aesthetics (2)
 
 > Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
 <a href="https://img.museaigen.com/datasite/results/videos/82d7573c-c587-4771-a5f3-aa544298c213.mp4"><a href="https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics"><img src="https://img.museaigen.com/datasite/covers/3a7a2aee-3c18-4889-a147-c0da87e26b8d.webp" width="260"></a>
 
-**China in a Drop of Ink**
+**[China in a Drop of Ink](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #OrientalAesthetics #CreativeStyle
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4208,12 +4339,13 @@ Chinese-style short film "China in a Drop of Ink": a drop of ink falls onto rice
 
 <a href="https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4"><img src="https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp" width="260"></a>
 
-**Nine-Tailed White Fox Bows to Red-Clad Swordswoman**
+**[Nine-Tailed White Fox Bows to Red-Clad Swordswoman](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Cinematic #OrientalAesthetics #AncientMythology
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4261,16 +4393,19 @@ Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw br
 
 </details>
 
+👉 [Repo Topic →](#ancient-chinese-aesthetics) · [🌐 Website Topic →](https://caiwnls.github.io/muse-prompts/#ancient-chinese-aesthetics)
+
 ## ✨ Standalone Examples (19)
 
 <img src="https://img.museaigen.com/datasite/covers/e575cf9e-ca7c-4b1d-bbf9-2a814b538563.webp" width="260" alt="Overhead Portrait of Tattooed Woman on Leather Sofa">
 
-**Overhead Portrait of Tattooed Woman on Leather Sofa**
+**[Overhead Portrait of Tattooed Woman on Leather Sofa](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · Image
 
 #Portrait #Close-Up
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4282,12 +4417,13 @@ Adult East Asian woman, long black hair, black letter-strap bra, black lace pant
 
 <img src="https://img.museaigen.com/datasite/covers/6ed83129-5184-4390-870a-5e6954e40852.webp" width="260" alt="Cozy Sofa Lazy Selfie Close-Up">
 
-**Cozy Sofa Lazy Selfie Close-Up**
+**[Cozy Sofa Lazy Selfie Close-Up](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · Image
 
 #Portrait #SelfieVlog #Handheld
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4299,12 +4435,13 @@ Vertical close-up selfie, clearly adult Asian woman in her twenties, same consis
 
 <img src="https://img.museaigen.com/datasite/covers/b9c5e9b3-2ee5-4b83-80c3-94d729be3f74.webp" width="260" alt="Winter Fitting-Room Mirror Selfie">
 
-**Winter Fitting-Room Mirror Selfie**
+**[Winter Fitting-Room Mirror Selfie](https://caiwnls.github.io/muse-prompts/)**
 
 `3:4` · Image
 
 #Portrait #Fashion #Handheld
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4340,12 +4477,13 @@ Negative: facial deformation, face swap, asymmetrical features, changed hairstyl
 
 <img src="https://img.museaigen.com/datasite/covers/06d9ce5c-13dc-4220-925c-293327a729a0.webp" width="260" alt="Evening Bedroom Japanese CCD Retro Portrait">
 
-**Evening Bedroom Japanese CCD Retro Portrait**
+**[Evening Bedroom Japanese CCD Retro Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `3:4` · Image
 
 #Portrait #Retro #Close-Up
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4357,12 +4495,13 @@ Dim evening bedroom, adult Asian woman with Korean features, cool-toned ultra-fa
 
 <img src="https://img.museaigen.com/datasite/covers/47dea2b3-f58a-48e7-bc5b-323341114033.webp" width="260" alt="Cool-Toned Dreamcore Girl Portrait">
 
-**Cool-Toned Dreamcore Girl Portrait**
+**[Cool-Toned Dreamcore Girl Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · Image
 
 #Portrait #Handheld #Close-Up
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4374,12 +4513,13 @@ Slightly blurry realistic photo, cool-toned, porcelain-pale skin, natural pose, 
 
 <img src="https://img.museaigen.com/datasite/covers/aa32aa0c-adfa-4801-a534-3f0fd3a085c3.webp" width="260" alt="Mori Retro CCD Girl Portrait">
 
-**Mori Retro CCD Girl Portrait**
+**[Mori Retro CCD Girl Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · Image
 
 #Portrait #Retro #Film
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4399,12 +4539,13 @@ Signature vintage CCD exposure with an old DV camcorder texture. Soft lighting, 
 
 <a href="https://img.museaigen.com/datasite/results/videos/ace0df6e-4d17-4141-9838-ca796785f1c5.mp4"><img src="https://img.museaigen.com/datasite/covers/480acc28-0d7c-4178-ac73-f8ee71549776.webp" width="260"></a>
 
-**Windswept Beach White Scarf and Hair Tuck**
+**[Windswept Beach White Scarf and Hair Tuck](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Coast #Cinematic #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4473,12 +4614,13 @@ Avoid the scarf turning camel, plaid, striped, or patterned with text; avoid spa
 
 <a href="https://img.museaigen.com/datasite/results/videos/5e3927b1-8152-41fc-81cb-617d2cf509eb.mp4"><img src="https://img.museaigen.com/datasite/covers/d106cc8d-f191-4320-9214-13ae13903ffc.webp" width="260"></a>
 
-**Hong Kong Night Market Step-Printed Run**
+**[Hong Kong Night Market Step-Printed Run](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Night #Cinematic #HongKong
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4510,12 +4652,13 @@ Negative Prompts: optical flow frame interpolation, smooth high frame rate, unif
 
 <a href="https://img.museaigen.com/datasite/results/videos/1cc31e0d-3c69-4a97-be64-cdd68bee021e.mp4"><img src="https://img.museaigen.com/datasite/covers/4a2e6254-9da0-4374-870d-cf7b8c7e174f.webp" width="260"></a>
 
-**Blue Hour Snowboarder Carve and Jump**
+**[Blue Hour Snowboarder Carve and Jump](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #WinterSnow #Action #Cinematic
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4573,12 +4716,13 @@ The groomed slope shows longitudinal and cross-cut snow tracks, with red-orange 
 
 <a href="https://img.museaigen.com/datasite/results/videos/da71fb85-4872-4609-9096-ed106cd4542c.mp4"><img src="https://img.museaigen.com/datasite/covers/76d5e227-808e-4be9-85a1-dfb96f3797a7.webp" width="260"></a>
 
-**Retro Ferry Porthole Pink Hair Breeze**
+**[Retro Ferry Porthole Pink Hair Breeze](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · 视频
 
 #Cinematic #Film #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4676,12 +4820,13 @@ Fabric and hair occlusion advances realistically: when pink hair covers a should
 
 <a href="https://img.museaigen.com/datasite/results/videos/0d15943c-61cc-48ae-9921-9b1deddc5a5a.mp4"><img src="https://img.museaigen.com/datasite/covers/c520adee-30b9-46c9-85b2-01c0ea005dec.webp" width="260"></a>
 
-**Veiled on the Clouds**
+**[Veiled on the Clouds](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #CreativeStyle #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4734,12 +4879,13 @@ Negative warning words: face swapping, veil removal, eyes revealed, hairstyle ch
 
 <img src="https://img.museaigen.com/datasite/covers/6cfea24b-6a6e-4836-915c-bef8a1e8d534.webp" width="260" alt="Vertical Poster Concept">
 
-**Vertical Poster Concept**
+**[Vertical Poster Concept](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · Image
 
 #Ecommerce&Poster #CreativeStyle
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4751,12 +4897,13 @@ Design a vertical poster for an independent science-fiction film set in Türkiye
 
 <img src="https://img.museaigen.com/datasite/covers/0fd2a995-0505-4edd-b403-292f7ad248ac.webp" width="260" alt="Old-Master Portrait Look">
 
-**Old-Master Portrait Look**
+**[Old-Master Portrait Look](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · Image
 
 #ClassicalArt #Portrait
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4770,12 +4917,13 @@ Behind her, mottled teal and deep-blue plaster suggests age and quiet grandeur. 
 
 <img src="https://img.museaigen.com/datasite/covers/8afb3b8b-b384-4d10-925c-e60571f4c46e.webp" width="260" alt="Renaissance Portrait">
 
-**Renaissance Portrait**
+**[Renaissance Portrait](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · Image
 
 #ClassicalArt #Portrait
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4787,12 +4935,13 @@ While preserving the subject's likeness and features, illustrate a classical Ren
 
 <img src="https://img.museaigen.com/datasite/covers/59a01b7e-a2e4-4c81-9c94-e880896c5eca.webp" width="260" alt="Claymation Character">
 
-**Claymation Character**
+**[Claymation Character](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · Image
 
 #CreativeStyle #Portrait
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4804,12 +4953,13 @@ Transform the subject from the input image into appealing claymation character, 
 
 <img src="https://img.museaigen.com/datasite/covers/20f089aa-d64b-43de-ab12-8aa60bf879fe.webp" width="260" alt="Photo With My Future Self">
 
-**Photo With My Future Self**
+**[Photo With My Future Self](https://caiwnls.github.io/muse-prompts/)**
 
 `1:1` · Image
 
 #CreativeStyle #Portrait #Retro
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4821,12 +4971,13 @@ Generate an image of me and my future self in 30 years, looking at camera, heads
 
 <a href="https://img.museaigen.com/datasite/results/videos/94a43f23-22cd-4e78-b6f8-ed2ad9b8ff81.mp4"><img src="https://img.museaigen.com/datasite/covers/606520ab-337b-48e3-a603-e3f89b47633b.webp" width="260"></a>
 
-**Ferry Window Light**
+**[Ferry Window Light](https://caiwnls.github.io/muse-prompts/)**
 
 `16:9` · 视频
 
 #Cinematic #Close-Up #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4838,12 +4989,13 @@ A cinematic 10-second video of a beautiful young Asian woman on a moving ferry,p
 
 <a href="https://img.museaigen.com/datasite/results/videos/a3621edf-3a6a-4a76-9130-f2a8230c3262.mp4"><img src="https://img.museaigen.com/datasite/covers/dc784492-4111-4563-961b-6430bfbdf87e.webp" width="260"></a>
 
-**Close-Up Chat**
+**[Close-Up Chat](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · 视频
 
 #Close-Up #Handheld #Portrait
 
+[▶ Watch Video & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4879,12 +5031,13 @@ Maintain continuity and stability in the character's identity, facial features, 
 
 <img src="https://img.museaigen.com/datasite/covers/ffb74b5c-9d7d-4e87-b95e-3a006c1a8a91.webp" width="260" alt="Lipstick e-commerce">
 
-**Lipstick e-commerce**
+**[Lipstick e-commerce](https://caiwnls.github.io/muse-prompts/)**
 
 `9:16` · Image
 
 #Ecommerce&Poster #Product
 
+[🖼️ View HD Image & Generate Similar →](https://caiwnls.github.io/muse-prompts/)
 
 <details><summary>📋 View Prompt</summary>
 
@@ -4895,6 +5048,10 @@ Korean female model lipstick e-commerce promotional image
 </details>
 
 ---
+
+---
+
+Maintained by [MusePrompts](https://caiwnls.github.io/muse-prompts/) · Pay per use, no subscription · [Visit the Prompt Library →](https://caiwnls.github.io/muse-prompts/)
 
 ## License
 
