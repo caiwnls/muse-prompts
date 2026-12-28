@@ -118,6 +118,40 @@ footer{text-align:center;color:#7a6d96;line-height:1.9;padding:34px 18px 46px;fo
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:80;background:#1d1430;color:#fff;border-radius:999px;padding:13px 22px;font-weight:850;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* screenshot menu + extra pages */
+.menu-pop{left:14px;right:14px;top:76px;max-width:680px;margin:0 auto;max-height:calc(100vh - 96px);overflow:auto;border-radius:34px;padding:26px 28px 28px;background:#fffffff7}
+.menu-main button{font-size:clamp(24px,5vw,32px);padding:17px 8px;border-radius:16px}
+.menu-auth{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 20px}
+.menu-auth button{padding:20px;border-radius:999px;font-size:22px;font-weight:950}
+.menu-auth .m-login{border:1px solid #e6def7;background:#fff;color:#1d1430}
+.menu-auth .m-register{border:0;background:linear-gradient(90deg,#8b5cf6,#ec4899,#fb923c);color:#fff}
+.menu-lang{display:flex;align-items:center;gap:18px;font-size:22px;font-weight:900;margin:6px 0 22px}
+.lang-switch{display:flex;background:#eeeaf8;border-radius:999px;padding:5px}
+.lang-switch button{border:0;background:transparent;border-radius:999px;padding:12px 24px;font-size:19px;font-weight:900;color:#4c3a75}
+.lang-switch button.on{background:#3b0764;color:#fff}
+.menu-short{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid #eee6fb;padding-top:22px}
+.menu-short button{border:0;background:#f0ecfb;color:#1d1430;border-radius:22px;padding:24px 18px;text-align:left;font-size:clamp(18px,4vw,24px);font-weight:950;line-height:1.35}
+.menu-short button:hover{background:#e7defc}
+@media(max-width:560px){.menu-pop{padding:18px}.menu-main button{padding:13px 6px}.menu-auth{gap:12px}.menu-auth button{padding:16px 8px;font-size:19px}.menu-short{gap:11px}.menu-short button{padding:18px 13px}}
+.card-wrap{position:relative}.card-wrap .card{width:100%;height:100%}
+.fav-btn{position:absolute;z-index:3;top:11px;right:11px;width:42px;height:42px;border:0;border-radius:50%;background:#000000a6;color:#fff;font-size:21px;line-height:1;backdrop-filter:blur(4px)}
+.fav-btn.on{color:#fde047;background:#7c2d12cc}
+.info-card{background:#ffffffd9;border:1px solid #fff;border-radius:28px;padding:24px;box-shadow:0 12px 30px #6d28d918;backdrop-filter:blur(8px)}
+.api-table{width:100%;border-collapse:collapse;font-size:15px}.api-table th,.api-table td{text-align:left;padding:13px 10px;border-bottom:1px solid #eee6fb;vertical-align:top;line-height:1.6}
+.api-table code{background:#f1eaff;color:#6d28d9;border-radius:8px;padding:3px 7px;word-break:break-all}
+.faq-item{background:#ffffffd9;border:1px solid #fff;border-radius:24px;padding:4px 22px;margin-bottom:13px;box-shadow:0 10px 26px #6d28d914}
+.faq-item summary{cursor:pointer;font-weight:950;font-size:18px;padding:19px 0}.faq-item p{color:#655a7d;line-height:1.85;margin:0 0 20px}
+.field{width:100%;padding:15px 18px;border-radius:18px;border:2px solid #e2d7ff;background:#fff;font-size:16px;outline:none;margin:5px 0 13px;font-family:inherit}
+textarea.field{min-height:130px;resize:vertical;line-height:1.7}.field:focus{border-color:#a78bfa}
+.form-label{display:block;font-weight:900;margin-top:8px}
+.auth-body{padding:30px}.auth-body h3{font-size:clamp(34px,7vw,48px);margin-bottom:14px}.auth-lead{color:#655a7d;line-height:1.85;font-size:17px}
+.google-btn{width:100%;border:0;background:#fff;color:#1d1430;border-radius:24px;padding:20px;font-size:22px;font-weight:950;box-shadow:0 10px 28px #6d28d91f;margin:18px 0 10px}
+.google-g{font-weight:950;background:linear-gradient(90deg,#4285f4,#ea4335,#fbbc05,#34a853);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:28px;margin-right:10px}
+.divider{display:flex;align-items:center;gap:18px;color:#7a6d96;margin:24px 0}.divider:before,.divider:after{content:"";height:1px;background:#ddd2ff;flex:1}
+.code-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}.code-row .btn{padding:16px 20px;margin-top:5px}
+.auth-note{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:18px;padding:14px 16px;line-height:1.75;font-size:14px}
+.pw-wrap{position:relative}.pw-wrap button{position:absolute;right:12px;top:16px;border:0;background:none;font-size:20px}
 </style></head>
 <body>
 <header class="topbar">
@@ -130,38 +164,56 @@ footer{text-align:center;color:#7a6d96;line-height:1.9;padding:34px 18px 46px;fo
   <button class="menu" id="menuBtn" onclick="toggleMenu(event)" aria-label="菜单">☰</button>
 </header>
 <div class="menu-pop hidden" id="menuPop">
-  <button onclick="goSection('topics')">▣ 精选专题</button>
-  <button onclick="goSection('preview')">✦ 灵感预览</button>
-  <button onclick="goSection('models')">⬢ 模型工作台</button>
-  <button onclick="goSection('library')">▤ 提示词库</button>
-  <button onclick="goSection('pricing')">⚡ 积分包</button>
-  <button onclick="account()">◎ 我的积分 / 卡密</button>
+  <div class="menu-main">
+    <button onclick="goSection('topics')" data-en="Home">首页</button>
+    <button onclick="goSection('models')" data-en="Models">模型</button>
+    <button onclick="goSection('library')" data-en="Prompt Library">提示词库</button>
+    <button onclick="goSection('pricing')" data-en="Pricing">价格</button>
+    <button onclick="goSection('api')">API</button>
+    <button onclick="goSection('faq')" data-en="FAQ">问答</button>
+  </div>
+  <div class="menu-auth">
+    <button class="m-login" id="menuLoginBtn" onclick="menuAuth('login')" data-en="Log in">登录</button>
+    <button class="m-register" id="menuRegBtn" onclick="menuAuth('register')" data-en="Register">注册</button>
+  </div>
+  <div class="menu-lang"><span data-en="Language">语言</span><div class="lang-switch">
+    <button id="langEnBtn" onclick="setUiLang('en')">🇺🇸 EN</button>
+    <button id="langZhBtn" onclick="setUiLang('zh')">🇨🇳 中</button>
+  </div></div>
+  <div class="menu-short">
+    <button onclick="goSection('topics')" data-en="▣ Featured Topics">▣ 精选提示词专题</button>
+    <button onclick="showAll()" data-en="▦ All Prompts (132)">▦ 全部提示词 (132)</button>
+    <button onclick="showFavorites()"><span data-en="★ My Favorites">★ 我的收藏</span> (<span id="favCount">0</span>)</button>
+    <button onclick="addPromptModal()" data-en="+ Add Prompt">+ 添加提示词</button>
+    <button onclick="randomPrompt()" data-en="🎲 Random One">🎲 随机一条</button>
+    <button onclick="menuAccount()">⚡ <span data-en="My Credits">我的积分</span> · <span id="menuCredits">0</span> <span data-en="credits">积分</span></button>
+  </div>
 </div>
 <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
 <main class="wrap">
-  <div class="crumb">首页 <span>/ 精选提示词专题</span></div>
+  <div class="crumb" data-en="Home / Featured Prompt Topics">首页 <span>/ 精选提示词专题</span></div>
   <section id="topics" style="scroll-margin-top:86px">
-    <h1><span class="sq">▣</span> 精选提示词专题</h1>
-    <p class="lead">132 条精选提示词 · 9 个专题 · 120 个视频 + 12 张图片，免费看、免费复制，登录还能在线生成。</p>
+    <h1 data-en="▣ Featured Prompt Topics"><span class="sq">▣</span> 精选提示词专题</h1>
+    <p class="lead" data-en="132 curated prompts · 9 topics · 120 videos + 12 images. Free to browse and copy; log in to generate online.">132 条精选提示词 · 9 个专题 · 120 个视频 + 12 张图片，免费看、免费复制，登录还能在线生成。</p>
     <div class="topic-grid" id="topicGrid"></div>
   </section>
 
   <section class="section" id="preview">
-    <h2><span class="sq">✦</span> 灵感瀑布流</h2>
-    <p class="sub">先刷效果图，点开任意一张就能看完整提示词、复制或在线生成。</p>
+    <h2 data-en="✦ Inspiration Feed"><span class="sq">✦</span> 灵感瀑布流</h2>
+    <p class="sub" data-en="Browse previews first. Open any card to view, copy, or generate from the full prompt.">先刷效果图，点开任意一张就能看完整提示词、复制或在线生成。</p>
     <div class="masonry" id="masonry"></div>
-    <button class="enter" onclick="goSection('library')">进入提示词库 →</button>
+    <button class="enter" onclick="goSection('library')" data-en="Enter Prompt Library →">进入提示词库 →</button>
   </section>
 
   <section class="section" id="models">
-    <h2><span class="sq">⬢</span> 模型工作台</h2>
-    <p class="sub">已接入的模型可直接用积分生成；专题示例与赞助推荐会明确标注。</p>
+    <h2 data-en="⬢ Model Studio"><span class="sq">⬢</span> 模型工作台</h2>
+    <p class="sub" data-en="Connected models can generate with credits; examples and sponsored tools are clearly labeled.">已接入的模型可直接用积分生成；专题示例与赞助推荐会明确标注。</p>
     <div class="model-grid" id="modelGrid"></div>
   </section>
 
   <section class="section" id="sponsors">
-    <h2><span class="sq">◆</span> 赞助推荐</h2>
-    <p class="sub">站长在用的 AI 工具，点开看看有没有适合你的。</p>
+    <h2 data-en="◆ Sponsored Picks"><span class="sq">◆</span> 赞助推荐</h2>
+    <p class="sub" data-en="AI tools the site owner uses.">站长在用的 AI 工具，点开看看有没有适合你的。</p>
     <div class="sponsors">
       <a class="sponsor s1" href="https://higgsfield.ai?fpr=jack-4655ea" target="_blank" rel="noopener sponsored"><b>Higgsfield</b><p>AI 视频生成，镜头运动和人物动作效果出色，适合做短视频。</p><span>去看看 →</span></a>
       <a class="sponsor s2" href="https://refer.getimg.ai/c-l-jack" target="_blank" rel="noopener sponsored"><b>getimg.ai</b><p>40+ 全球先进模型，在线生成图片和视频，新用户首购 85 折。</p><span>去看看 →</span></a>
@@ -171,9 +223,9 @@ footer{text-align:center;color:#7a6d96;line-height:1.9;padding:34px 18px 46px;fo
   </section>
 
   <section class="section" id="library">
-    <h2><span class="sq">▤</span> 提示词库</h2>
-    <p class="sub">按专题、类型筛选，或直接搜关键词。点卡片看详情。</p>
-    <input class="search" id="search" placeholder="🔍 搜索提示词、标签、专题…" oninput="renderList()">
+    <h2 data-en="▤ Prompt Library"><span class="sq">▤</span> 提示词库</h2>
+    <p class="sub" data-en="Filter by topic or type, or search by keyword. Tap a card for details.">按专题、类型筛选，或直接搜关键词。点卡片看详情。</p>
+    <input class="search" id="search" placeholder="🔍 搜索提示词、标签、专题…" data-en-placeholder="🔍 Search prompts, tags, topics…" oninput="renderList()">
     <div class="chips" id="topicChips"></div>
     <div class="chips" id="kindChips"></div>
     <div class="count" id="count"></div>
@@ -181,7 +233,7 @@ footer{text-align:center;color:#7a6d96;line-height:1.9;padding:34px 18px 46px;fo
   </section>
 
   <section class="section" id="pricing">
-    <h2><span class="sq">⚡</span> 积分包</h2>
+    <h2 data-en="⚡ Credit Packs"><span class="sq">⚡</span> 积分包</h2>
     <p class="sub">提示词免费看、免费复制。在线生成图片 1 积分/张、视频 10 积分/条，失败自动退积分。注册送 5 积分，每天登录再送 2 积分。</p>
     <div class="pricing">
       <div class="price"><div class="amt">¥10</div><div class="cr">80 积分</div><p>永久有效 · 一次性激活<br>适合先体验生成</p><button class="btn" onclick="buyNote()">购买卡密</button></div>
@@ -189,6 +241,38 @@ footer{text-align:center;color:#7a6d96;line-height:1.9;padding:34px 18px 46px;fo
       <div class="price"><div class="amt">¥50</div><div class="cr">460 积分</div><p>永久有效 · 一次性激活<br>量大更划算</p><button class="btn" onclick="buyNote()">购买卡密</button></div>
     </div>
     <p class="note">客服 QQ：<span class="qq">2480778723</span> <button class="btn ghost" style="padding:7px 16px" onclick="copyText('2480778723','QQ号已复制')">复制 QQ</button><br>扫码付款后把付款截图发给客服，客服发卡密，登录后点右上角积分即可激活。</p>
+  </section>
+
+  <section class="section" id="api">
+    <h2 data-en="⌘ API">⌘ API</h2>
+    <p class="sub" data-en="The browser gallery uses this API for accounts, credits, card keys, and generation. The Zhipu key stays on the server and is never exposed in the page.">浏览器画廊通过这个 API 处理账号、积分、卡密和在线生成。智谱 Key 只保存在服务器端，不会出现在网页里。</p>
+    <div class="info-card">
+      <p><b data-en="Base URL">接口地址</b>：<code>https://prompt-gallery-api.caiwnls.workers.dev</code>
+      <button class="btn ghost" style="padding:7px 16px" onclick="copyText('https://prompt-gallery-api.caiwnls.workers.dev','API 地址已复制')">复制</button></p>
+      <div style="overflow-x:auto"><table class="api-table">
+        <tr><th data-en="Endpoint">接口</th><th data-en="Purpose">用途</th><th data-en="Credits">积分</th></tr>
+        <tr><td><code>GET /api/health</code></td><td data-en="Health check">服务状态检查</td><td>—</td></tr>
+        <tr><td><code>POST /api/register</code></td><td data-en="Register with email + password; 5 free credits">邮箱+密码注册，送 5 积分</td><td data-en="+5">+5</td></tr>
+        <tr><td><code>POST /api/login</code></td><td data-en="Log in; first login each day +2 credits">登录，每天首次登录 +2 积分</td><td data-en="+2/day">每天 +2</td></tr>
+        <tr><td><code>GET /api/me</code></td><td data-en="Current account and balance (Bearer token)">当前账号与积分（Bearer token）</td><td>—</td></tr>
+        <tr><td><code>POST /api/redeem</code></td><td data-en="Redeem a one-time card key">激活一次性卡密</td><td data-en="By pack">按卡密面额</td></tr>
+        <tr><td><code>POST /api/generate</code></td><td data-en="Generate an image or video; failed jobs are refunded">生成图片或视频，失败自动退积分</td><td data-en="Image 1 / Video 10">图片 1 / 视频 10</td></tr>
+        <tr><td><code>GET /api/task?id=…</code></td><td data-en="Poll a video generation task">查询视频生成进度</td><td>—</td></tr>
+        <tr><td><code>POST /api/logout</code></td><td data-en="Log out">退出登录</td><td>—</td></tr>
+      </table></div>
+      <p class="note" style="text-align:left" data-en="No public developer API key is issued yet. For integration questions, contact QQ 2480778723.">目前暂未开放对外开发者 API Key；如需对接咨询，请联系客服 QQ 2480778723。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2 data-en="？ FAQ">？ 问答</h2>
+    <p class="sub" data-en="Common questions about credits, card keys, favorites, and generation.">关于积分、卡密、收藏和生成的常见问题。</p>
+    <details class="faq-item"><summary data-en="Are prompts free?">提示词免费吗？</summary><p data-en="Yes. All 132 prompts are free to browse and copy. Credits are only charged for online generation.">免费。132 条提示词都可以免费看、免费复制；只有在线生成才扣积分。</p></details>
+    <details class="faq-item"><summary data-en="How do credits work?">积分怎么算？</summary><p data-en="Registration gives 5 credits and the first login each day gives 2 more. Image generation costs 1 credit, video costs 10, and failed generations are refunded.">注册送 5 积分，每天首次登录再送 2 积分。图片生成 1 积分/张，视频生成 10 积分/条，生成失败自动退积分。</p></details>
+    <details class="faq-item"><summary data-en="How do I buy and redeem a card key?">卡密怎么买、怎么激活？</summary><p data-en="Packs are ¥10/80, ¥30/240, and ¥50/460 credits. Contact QQ 2480778723 to pay and receive a key, then log in and tap your credit balance to redeem it.">积分包为 ¥10/80 积分、¥30/240 积分、¥50/460 积分。联系客服 QQ 2480778723 付款后领取卡密，登录后点右上角积分即可激活。</p></details>
+    <details class="faq-item"><summary data-en="Can I register with Google or an email code?">能用 Google 或邮箱验证码注册吗？</summary><p data-en="Not yet: Google sign-in and email-code delivery are not connected. Please register with email + password for now.">暂未开通：Google 登录和邮箱验证码发送还没接通，目前请用邮箱+密码注册。</p></details>
+    <details class="faq-item"><summary data-en="Where are favorites and my added prompts saved?">收藏和我添加的提示词存在哪？</summary><p data-en="They are saved locally in this browser only. Clearing browser data or switching devices will not carry them over.">只保存在当前浏览器本地。清理浏览器数据或换设备后不会同步。</p></details>
+    <details class="faq-item"><summary data-en="What if generation fails?">生成失败怎么办？</summary><p data-en="Credits for a failed generation are refunded automatically. If a video times out, wait a moment and try again; contact QQ 2480778723 if it keeps failing.">生成失败会自动退积分。视频超时可稍等后重试；反复失败请联系客服 QQ 2480778723。</p></details>
   </section>
 </main>
 <footer>提示词画廊 · 132 条精选提示词 · 9 个专题 · 120 个视频 + 12 张图片<br>注册送5积分，每天登录+2；卡密激活后在线生成图片/视频。客服 QQ 2480778723。</footer>
@@ -199,25 +283,58 @@ const DATA={"topics":[{"slug":"fashion-closeup-video","titleZh":"时尚特写","
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let curTopic='all',curKind='all',curPrompt=null,lang='zh';
-const marqueeItems=['✦ 新用户送 5 积分，每天登录再送 2 积分！','✦ 132 条提示词免费看、免费复制！','✦ 9 个精选专题，点开看完整提示词','✦ 图片生成 1 积分，视频生成 10 积分，失败退积分','✦ 积分卡密 ¥10 起，客服 QQ 2480778723'];
+let uiLang=localStorage.getItem('g_lang')||'zh';
+const T=(zh,en)=>uiLang==='en'?en:zh;
+let favs=[];try{favs=JSON.parse(localStorage.getItem('g_favs')||'[]')}catch(e){favs=[]}
+let customPrompts=[];try{customPrompts=JSON.parse(localStorage.getItem('g_custom')||'[]')}catch(e){customPrompts=[]}
+customPrompts.forEach(p=>{if(!DATA.prompts.some(x=>x.slug===p.slug))DATA.prompts.push(p)});
+function pTitle(p){return uiLang==='en'?(p.titleEn||p.titleZh):p.titleZh}
+function isFav(slug){return favs.includes(slug)}
+function updateMenuCounts(){$('favCount').textContent=favs.length;$('menuCredits').textContent=me?(me.credits??0):0;$('langEnBtn').classList.toggle('on',uiLang==='en');$('langZhBtn').classList.toggle('on',uiLang==='zh')}
+function setUiLang(l){localStorage.setItem('g_lang',l);location.reload()}
+function applyI18n(){if(uiLang!=='en')return;document.documentElement.lang='en';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset.en);document.querySelectorAll('[data-en-placeholder]').forEach(el=>el.placeholder=el.dataset.enPlaceholder);$('loginBtn').textContent=me?'Log out':'Log in';$('regBtn').textContent='Register'}
+function menuAuth(mode){$('menuPop').classList.add('hidden');authModal(mode)}
+function menuAccount(){$('menuPop').classList.add('hidden');account()}
+function showAll(){curTopic='all';curKind='all';renderChips();renderList();goSection('library')}
+function showFavorites(){curTopic='all';curKind='fav';renderChips();renderList();goSection('library')}
+function toggleFav(slug,e){if(e)e.stopPropagation();favs=isFav(slug)?favs.filter(x=>x!==slug):[...favs,slug];localStorage.setItem('g_favs',JSON.stringify(favs));updateMenuCounts();renderChips();renderList();const b=$('favDetailBtn');if(b)b.textContent=isFav(slug)?T('★ 已收藏','★ Favorited'):T('☆ 收藏','☆ Favorite');toast(isFav(slug)?T('已收藏','Added to favorites'):T('已取消收藏','Removed from favorites'))}
+function randomPrompt(){$('menuPop').classList.add('hidden');const p=DATA.prompts[Math.floor(Math.random()*DATA.prompts.length)];openPrompt(p.slug)}
+function addPromptModal(){$('menuPop').classList.add('hidden');
+ $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button><div class="body"><h3>${T('添加提示词','Add Prompt')}</h3><p class="auth-lead">${T('只保存在当前浏览器本地，不会上传到服务器。','Saved locally in this browser only; nothing is uploaded.')}</p>
+ <label class="form-label">${T('标题','Title')}</label><input class="field" id="cpTitle" placeholder="${T('给提示词起个名字','Name your prompt')}">
+ <label class="form-label">${T('类型','Type')}</label><select class="field" id="cpKind"><option value="image">${T('图片','Image')}</option><option value="video">${T('视频','Video')}</option></select>
+ <label class="form-label">${T('专题','Topic')}</label><select class="field" id="cpTopic">${DATA.topics.map(t=>`<option value="${t.slug}">${esc(uiLang==='en'?t.titleEn:t.titleZh)}</option>`).join('')}</select>
+ <label class="form-label">${T('封面图片链接（可选）','Cover image URL (optional)')}</label><input class="field" id="cpCover" placeholder="https://…">
+ <label class="form-label">${T('标签（逗号分隔，可选）','Tags (comma separated, optional)')}</label><input class="field" id="cpTags">
+ <label class="form-label">${T('中文提示词','Chinese prompt')}</label><textarea class="field" id="cpZh"></textarea>
+ <label class="form-label">English prompt (${T('可选','optional')})</label><textarea class="field" id="cpEn"></textarea>
+ <div class="actions"><button class="btn" onclick="saveCustomPrompt()">${T('保存到本地','Save locally')}</button></div></div>`;
+ $('modal').classList.remove('hidden');document.body.style.overflow='hidden'}
+function saveCustomPrompt(){const title=$('cpTitle').value.trim(),zh=$('cpZh').value.trim();if(!title||!zh)return toast(T('标题和中文提示词都要填','Title and Chinese prompt are required'));
+ const topic=$('cpTopic').value,t=DATA.topics.find(x=>x.slug===topic),cover=$('cpCover').value.trim()||(t?t.coverUrl:'');
+ const p={slug:'custom-'+Date.now(),topic,kind:$('cpKind').value,titleZh:title,titleEn:title,cover,result:cover,tags:$('cpTags').value.split(/[,，]/).map(x=>x.trim()).filter(Boolean),promptZh:zh,promptEn:$('cpEn').value.trim()||zh,model:'Custom',custom:true};
+ customPrompts.push(p);localStorage.setItem('g_custom',JSON.stringify(customPrompts));DATA.prompts.push(p);renderChips();renderList();openPrompt(p.slug);toast(T('已保存到本地','Saved locally'))}
+function deleteCustomPrompt(slug){customPrompts=customPrompts.filter(p=>p.slug!==slug);localStorage.setItem('g_custom',JSON.stringify(customPrompts));DATA.prompts=DATA.prompts.filter(p=>p.slug!==slug);favs=favs.filter(x=>x!==slug);localStorage.setItem('g_favs',JSON.stringify(favs));updateMenuCounts();renderChips();renderList();closeModal();toast(T('已删除本地提示词','Local prompt deleted'))}
+
+const marqueeItems=uiLang==='en'?['✦ 5 free credits on signup, +2 every day!','✦ 132 prompts free to browse and copy!','✦ 9 featured topics with full prompts','✦ Image 1 credit · Video 10 credits · Failures refunded','✦ Credit packs from ¥10 · QQ 2480778723']:['✦ 新用户送 5 积分，每天登录再送 2 积分！','✦ 132 条提示词免费看、免费复制！','✦ 9 个精选专题，点开看完整提示词','✦ 图片生成 1 积分，视频生成 10 积分，失败退积分','✦ 积分卡密 ¥10 起，客服 QQ 2480778723'];
 $('marquee').innerHTML=[...marqueeItems,...marqueeItems].map(t=>`<span>${t}</span>`).join('');
 function toggleMenu(e){e.stopPropagation();$('menuPop').classList.toggle('hidden')}
 document.addEventListener('click',e=>{if(!$('menuPop').contains(e.target))$('menuPop').classList.add('hidden')});
 function goSection(id){$('menuPop').classList.add('hidden');$(id).scrollIntoView({behavior:'smooth'})}
 function topicCount(slug){return DATA.prompts.filter(p=>p.topic===slug).length}
-function topicTitle(slug){const t=DATA.topics.find(x=>x.slug===slug);return t?t.titleZh:''}
+function topicTitle(slug){const t=DATA.topics.find(x=>x.slug===slug);return t?(uiLang==='en'?t.titleEn:t.titleZh):''}
 $('topicGrid').innerHTML=DATA.topics.map(t=>`
  <button class="topic-card" onclick="filterTopic('${t.slug}')">
-  <img src="${esc(t.coverUrl)}" alt="${esc(t.titleZh)}" loading="lazy">
-  <span class="badge">${topicCount(t.slug)} 个示例</span>
-  <span class="topic-title">${esc(t.titleZh)}<small>${esc(t.descriptionZh||'')}</small></span>
+  <img src="${esc(t.coverUrl)}" alt="${esc(uiLang==='en'?t.titleEn:t.titleZh)}" loading="lazy">
+  <span class="badge">${topicCount(t.slug)} ${T('个示例','examples')}</span>
+  <span class="topic-title">${esc(uiLang==='en'?t.titleEn:t.titleZh)}<small>${esc(uiLang==='en'?(t.descriptionEn||t.descriptionZh||''):(t.descriptionZh||''))}</small></span>
  </button>`).join('');
 const preview=[...DATA.prompts].filter((_,i)=>i%5===0).slice(0,28);
 $('masonry').innerHTML=preview.map((p,i)=>`
  <button class="m-card" onclick="openPrompt('${p.slug}')">
-  <img class="h${i%4+1}" src="${esc(p.cover)}" alt="${esc(p.titleZh)}" loading="lazy">
-  <span class="play">${p.kind==='video'?'▶ 视频':'🖼 图片'}</span>
-  <span class="m-title">${esc(p.titleZh)}</span>
+  <img class="h${i%4+1}" src="${esc(p.cover)}" alt="${esc(pTitle(p))}" loading="lazy">
+  <span class="play">${p.kind==='video'?T('▶ 视频','▶ Video'):T('🖼 图片','🖼 Image')}</span>
+  <span class="m-title">${esc(pTitle(p))}</span>
  </button>`).join('');
 const MODELS=[
  ['CogView-4','智谱图片生成，已接入画廊','图片 1 积分 · 可用','library'],
@@ -241,36 +358,38 @@ $('modelGrid').innerHTML=MODELS.map(m=>`
  </button>`).join('');
 function modelGo(dest){if(dest==='library')goSection('library');else if(dest)window.open(dest,'_blank');else toast('这个模型还没接入，先用已接入的生成')}
 function renderChips(){
- $('topicChips').innerHTML=[{slug:'all',titleZh:'全部专题'},...DATA.topics].map(t=>
-  `<button class="chip ${curTopic===t.slug?'on':''}" onclick="filterTopic('${t.slug}',false)">${esc(t.titleZh)}${t.slug==='all'?' 132':' '+topicCount(t.slug)}</button>`).join('');
- $('kindChips').innerHTML=[['all','全部类型'],['video','🎬 视频 120'],['image','🖼 图片 12']].map(k=>
+ $('topicChips').innerHTML=[{slug:'all',titleZh:'全部专题',titleEn:'All Topics'},...DATA.topics].map(t=>
+  `<button class="chip ${curTopic===t.slug?'on':''}" onclick="filterTopic('${t.slug}',false)">${esc(uiLang==='en'?t.titleEn:t.titleZh)}${t.slug==='all'?' 132':' '+topicCount(t.slug)}</button>`).join('');
+ $('kindChips').innerHTML=[['all',T('全部类型','All Types')],['video',T('🎬 视频 120','🎬 Videos 120')],['image',T('🖼 图片 12','🖼 Images 12')],['fav',T('★ 我的收藏 ','★ Favorites ')+favs.length]].map(k=>
   `<button class="chip ${curKind===k[0]?'on':''}" onclick="filterKind('${k[0]}')">${k[1]}</button>`).join('');
 }
 function filterTopic(slug,scroll=true){curTopic=slug;renderChips();renderList();if(scroll)goSection('library')}
 function filterKind(kind){curKind=kind;renderChips();renderList()}
 function renderList(){
  const q=$('search').value.trim().toLowerCase();
- let list=DATA.prompts.filter(p=>(curTopic==='all'||p.topic===curTopic)&&(curKind==='all'||p.kind===curKind));
+ let list=DATA.prompts.filter(p=>(curTopic==='all'||p.topic===curTopic)&&(curKind==='all'||(curKind==='fav'?isFav(p.slug):p.kind===curKind)));
  if(q)list=list.filter(p=>(p.titleZh+' '+p.titleEn+' '+topicTitle(p.topic)+' '+p.tags.join(' ')+' '+p.promptZh+' '+p.promptEn).toLowerCase().includes(q));
- $('count').textContent='共 '+list.length+' 条'+(curTopic==='all'?'':' · '+topicTitle(curTopic));
+ $('count').textContent=(uiLang==='en'?list.length+' prompts':('共 '+list.length+' 条'))+(curKind==='fav'?T(' · 我的收藏',' · Favorites'):(curTopic==='all'?'':' · '+topicTitle(curTopic)));
  $('grid').innerHTML=list.map(p=>`
-  <button class="card" onclick="openPrompt('${p.slug}')">
-   <img class="thumb" src="${esc(p.cover)}" alt="${esc(p.titleZh)}" loading="lazy">
-   <div class="meta"><div class="t">${esc(p.titleZh)}</div><div class="tag">${p.kind==='video'?'🎬 视频':'🖼 图片'} · ${esc(topicTitle(p.topic))}</div></div>
-  </button>`).join('')||'<p>没有找到，换个关键词试试。</p>';
+  <div class="card-wrap"><button class="card" onclick="openPrompt('${p.slug}')">
+   <img class="thumb" src="${esc(p.cover)}" alt="${esc(pTitle(p))}" loading="lazy">
+   <div class="meta"><div class="t">${esc(pTitle(p))}</div><div class="tag">${p.kind==='video'?T('🎬 视频','🎬 Video'):T('🖼 图片','🖼 Image')} · ${esc(topicTitle(p.topic))}${p.custom?T(' · 本地添加',' · Local'):''}</div></div>
+  </button><button class="fav-btn ${isFav(p.slug)?'on':''}" aria-label="${T('收藏','Favorite')}" onclick="toggleFav('${p.slug}',event)">${isFav(p.slug)?'★':'☆'}</button></div>`).join('')||('<p>'+(curKind==='fav'?T('还没有收藏，点卡片右上角的 ☆ 收藏。','No favorites yet. Tap ☆ on a card.') : T('没有找到，换个关键词试试。','Nothing found. Try another keyword.'))+'</p>');
 }
 function openPrompt(slug){
- const p=DATA.prompts.find(x=>x.slug===slug);if(!p)return;curPrompt=p;lang='zh';
- const media=p.kind==='video'
+ const p=DATA.prompts.find(x=>x.slug===slug);if(!p)return;curPrompt=p;lang=uiLang;
+ const media=(p.kind==='video'&&!(p.custom&&p.result===p.cover))
   ?`<video class="media" src="${esc(p.result)}" poster="${esc(p.cover)}" controls playsinline loop></video>`
-  :`<img class="media" src="${esc(p.result||p.cover)}" alt="${esc(p.titleZh)}">`;
+  :`<img class="media" src="${esc(p.result||p.cover)}" alt="${esc(pTitle(p))}">`;
  $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button>${media}<div class="body">
-  <h3>${esc(p.titleZh)}</h3><div class="tags">${p.kind==='video'?'🎬 视频':'🖼 图片'} · ${esc(topicTitle(p.topic))} · ${esc(p.tags.join(' / '))}</div>
-  <div class="tabs"><button class="tab on" id="tabZh" onclick="setLang('zh')">中文提示词</button><button class="tab" id="tabEn" onclick="setLang('en')">English</button></div>
-  <div class="prompt" id="promptText">${esc(p.promptZh)}</div>
+  <h3>${esc(pTitle(p))}</h3><div class="tags">${p.kind==='video'?T('🎬 视频','🎬 Video'):T('🖼 图片','🖼 Image')} · ${esc(topicTitle(p.topic))} · ${esc((p.tags||[]).join(' / '))}</div>
+  <div class="tabs"><button class="tab ${lang==='zh'?'on':''}" id="tabZh" onclick="setLang('zh')">中文提示词</button><button class="tab ${lang==='en'?'on':''}" id="tabEn" onclick="setLang('en')">English</button></div>
+  <div class="prompt" id="promptText">${esc(lang==='en'?p.promptEn:p.promptZh)}</div>
   <div class="actions">
-   <button class="btn" onclick="copyPrompt()">一键复制提示词</button>
-   <button class="btn ghost" onclick="generate()">在线生成（${p.kind==='video'?'视频10积分':'图片1积分'}）</button>
+   <button class="btn" onclick="copyPrompt()">${T('一键复制提示词','Copy Prompt')}</button>
+   <button class="btn ghost" id="favDetailBtn" onclick="toggleFav('${p.slug}',event)">${isFav(p.slug)?T('★ 已收藏','★ Favorited'):T('☆ 收藏','☆ Favorite')}</button>
+   <button class="btn ghost" onclick="generate()">${T('在线生成','Generate Online')}（${p.kind==='video'?T('视频10积分','Video 10 credits'):T('图片1积分','Image 1 credit')}）</button>
+   ${p.custom?`<button class="btn ghost" onclick="deleteCustomPrompt('${p.slug}')">${T('删除本地提示词','Delete Local Prompt')}</button>`:''}
   </div></div>`;
  $('modal').classList.remove('hidden');document.body.style.overflow='hidden';
 }
@@ -286,11 +405,28 @@ function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show')
 const API='https://prompt-gallery-api.caiwnls.workers.dev';
 let token=localStorage.getItem('g_token')||'',me=null;
 async function api(path,opt={}){const r=await fetch(API+path,{...opt,headers:{'content-type':'application/json',authorization:'Bearer '+token}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'请求失败');return d}
-function setMe(d){me=d;if(d.token){token=d.token;localStorage.setItem('g_token',token)}$('creditsBtn').textContent='⚡ '+(d.credits??0);$('loginBtn').textContent=d.email?'退出':'登录';$('regBtn').style.display=d.email?'none':''}
+function setMe(d){me=d;if(d.token){token=d.token;localStorage.setItem('g_token',token)}$('creditsBtn').textContent='⚡ '+(d.credits??0);$('loginBtn').textContent=d.email?T('退出','Log out'):T('登录','Log in');$('regBtn').style.display=d.email?'none':'';$('menuLoginBtn').textContent=d.email?T('退出登录','Log out'):T('登录','Log in');$('menuRegBtn').style.display=d.email?'none':'';updateMenuCounts()}
 async function refreshMe(){if(!token)return;try{setMe(await api('/api/me'))}catch(e){token='';localStorage.removeItem('g_token')}}
-function authModal(mode){if(me&&mode==='login'){api('/api/logout',{method:'POST'}).finally(()=>{token='';me=null;localStorage.removeItem('g_token');location.reload()});return}
- $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button><div class="body"><h3>${mode==='register'?'注册送5积分':'登录'}</h3><input class="search" id="email" placeholder="邮箱" autocomplete="email"><input class="search" id="pw" type="password" placeholder="密码至少6位" autocomplete="${mode==='register'?'new-password':'current-password'}"><div class="actions"><button class="btn" onclick="doAuth('${mode}')">${mode==='register'?'注册':'登录'}</button></div></div>`;$('modal').classList.remove('hidden');document.body.style.overflow='hidden'}
-async function doAuth(mode){try{const d=await api('/api/'+mode,{method:'POST',body:JSON.stringify({email:$('email').value,password:$('pw').value})});setMe(d);closeModal();toast('成功，当前积分 '+d.credits)}catch(e){toast(e.message)}}
+function googleNote(){toast(T('Google 登录暂未开通，请用邮箱+密码注册/登录','Google sign-in is not connected yet. Please use email + password.'))}
+function codeNote(){toast(T('邮箱验证码暂未开通（无邮件服务），验证码不用填，直接用邮箱+密码注册','Email codes are not connected yet (no mail service). Leave the code blank and register with email + password.'))}
+function togglePw(id,btn){const i=$(id);i.type=i.type==='password'?'text':'password';btn.textContent=i.type==='password'?'👁':'🙈'}
+function authModal(mode){$('menuPop').classList.add('hidden');if(me&&mode==='login'){api('/api/logout',{method:'POST'}).finally(()=>{token='';me=null;localStorage.removeItem('g_token');location.reload()});return}
+ const reg=mode==='register';
+ $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button><div class="body auth-body"><h3>${reg?T('注册账号','Create Account'):T('登录','Log In')}</h3>
+ ${reg?`<p class="auth-lead">${T('可以用邮箱+密码注册本站账号，新手送 5 积分，每天登录再送 2 积分。','Register with email + password. Get 5 free credits, plus 2 more on your first login each day.')}</p>
+ <button class="google-btn" onclick="googleNote()"><span class="google-g">G</span>${T('使用 Google 继续','Continue with Google')}</button>
+ <p class="auth-note">${T('Google 登录暂未开通，点上面不会跳转；请用下面的邮箱+密码注册。','Google sign-in is not connected yet and the button will not redirect. Please register with email + password below.')}</p>
+ <div class="divider">${T('或','or')}</div>
+ <label class="form-label">${T('邮箱验证码注册','Email Code Registration')}</label>
+ <div class="code-row"><input class="field" id="emailCode" inputmode="numeric" placeholder="${T('6 位数字验证码','6-digit code')}"><button class="btn ghost" onclick="codeNote()">${T('发送验证码','Send Code')}</button></div>
+ <p class="auth-note">${T('邮箱验证码暂未开通（无邮件服务），验证码不用填，直接填邮箱和密码注册即可。','Email codes are not connected yet (no mail service). Leave the code blank and register with email + password.')}</p>`:''}
+ <label class="form-label">${T('邮箱','Email')}</label><input class="field" id="email" placeholder="${T('请输入邮箱，例如 you@example.com','Email, e.g. you@example.com')}" autocomplete="email">
+ <label class="form-label">${T('密码','Password')}</label><div class="pw-wrap"><input class="field" id="pw" type="password" placeholder="${T('请输入密码（至少 6 位）','Password (at least 6 characters)')}" autocomplete="${reg?'new-password':'current-password'}"><button type="button" onclick="togglePw('pw',this)" aria-label="show password">👁</button></div>
+ ${reg?`<label class="form-label">${T('确认密码','Confirm Password')}</label><div class="pw-wrap"><input class="field" id="pw2" type="password" placeholder="${T('再输入一次密码','Enter password again')}" autocomplete="new-password"><button type="button" onclick="togglePw('pw2',this)" aria-label="show password">👁</button></div>`:''}
+ <div class="actions"><button class="btn" onclick="doAuth('${mode}')">${reg?T('注册送5积分','Register · 5 Free Credits'):T('登录','Log In')}</button>
+ <button class="btn ghost" onclick="authModal('${reg?'login':'register'}')">${reg?T('已有账号，去登录','Already have an account? Log in'):T('没有账号，去注册','No account? Register')}</button></div></div>`;
+ $('modal').classList.remove('hidden');document.body.style.overflow='hidden'}
+async function doAuth(mode){if(mode==='register'&&$('pw').value!==$('pw2').value)return toast(T('两次密码不一致','Passwords do not match'));try{const d=await api('/api/'+mode,{method:'POST',body:JSON.stringify({email:$('email').value,password:$('pw').value})});setMe(d);closeModal();toast('成功，当前积分 '+d.credits)}catch(e){toast(e.message)}}
 function account(){if(!me)return authModal('login');
  $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button><div class="body"><h3>我的积分 ⚡ ${me.credits}</h3><p>${esc(me.email)}</p><input class="search" id="cardkey" placeholder="输入卡密激活"><div class="actions"><button class="btn" onclick="redeem()">激活卡密</button><button class="btn ghost" onclick="buyNote()">购买卡密 QQ</button></div></div>`;$('modal').classList.remove('hidden');document.body.style.overflow='hidden'}
 async function redeem(){try{const d=await api('/api/redeem',{method:'POST',body:JSON.stringify({key:$('cardkey').value})});me.credits=d.credits;setMe(me);toast('激活成功 +'+d.added+'积分');account()}catch(e){toast(e.message)}}
@@ -301,7 +437,7 @@ async function generate(){if(!me)return authModal('login');const kind=curPrompt.
  }catch(e){toast(e.message);refreshMe()}}
 function showGen(h){$('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button>`+h;$('modal').classList.remove('hidden')}
 function buyNote(){copyText('2480778723','QQ号已复制，加客服购买卡密')}
-renderChips();renderList();refreshMe();
+applyI18n();updateMenuCounts();renderChips();renderList();refreshMe();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 const params=new URLSearchParams(location.search);
 if(params.get('prompt'))openPrompt(params.get('prompt'));
