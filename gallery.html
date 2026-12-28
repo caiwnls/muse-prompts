@@ -231,6 +231,28 @@ textarea.field{min-height:130px;resize:vertical;line-height:1.7}.field:focus{bor
 .balance{text-align:center;font-weight:950;font-size:16px;margin:6px 0 20px}
 .balance b{color:#7c3aed}
 .price-pill{background:#f1eaff;color:#6d28d9;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:950;white-space:nowrap}
+
+/* fix 2026-12-28: left blur overlay / horizontal overflow / centered pricing / 4 packs */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.wrap,.section,.preview-grid,.model-grid,.pricing{min-width:0;max-width:100%}
+.pv-card,.model-card,.info-card,.filter-panel,.sponsor{backdrop-filter:none;-webkit-backdrop-filter:none}
+.pv-card{background:#ffffff;display:inline-block;width:100%}
+.preview-grid{column-fill:balance}
+.model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.model-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1020px){.model-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.model-card{min-width:0;overflow:hidden}
+.model-top{flex-wrap:wrap}
+.model-name{overflow-wrap:anywhere}
+.model-price{margin-left:0}
+.menu-pop.hidden,.modal.hidden{display:none!important}
+.price{text-align:center}
+.price .amt,.price .cr{text-align:center}
+.price ul{text-align:center}
+.price ul li{text-align:center}
+.price .btn{display:block;width:fit-content;min-width:168px;margin:0 auto;text-align:center}
+.buy-packs{grid-template-columns:repeat(2,1fr)}
+@media(min-width:560px){.buy-packs{grid-template-columns:repeat(4,1fr)}}
 </style></head>
 <body>
 <header class="topbar">
@@ -338,6 +360,7 @@ textarea.field{min-height:130px;resize:vertical;line-height:1.7}.field:focus{bor
       <div class="price"><div class="amt">¥10</div><div class="cr">80 积分</div><ul><li>✓ 永久有效</li><li>✓ 一次性激活</li><li>✓ 适合先体验生成</li></ul><button class="btn" onclick="buyPack(10,80)">扫码购买</button></div>
       <div class="price hot"><span class="hot-badge">热卖</span><div class="amt">¥30</div><div class="cr">240 积分</div><ul><li>✓ 永久有效</li><li>✓ 一次性激活</li><li>✓ 最受欢迎</li></ul><button class="btn" onclick="buyPack(30,240)">扫码购买</button></div>
       <div class="price"><div class="amt">¥50</div><div class="cr">460 积分</div><ul><li>✓ 永久有效</li><li>✓ 一次性激活</li><li>✓ 量大更划算</li></ul><button class="btn" onclick="buyPack(50,460)">扫码购买</button></div>
+      <div class="price"><div class="amt">¥100</div><div class="cr">1000 积分</div><ul><li>✓ 永久有效</li><li>✓ 一次性激活</li><li>✓ 单价最低，最划算</li></ul><button class="btn" onclick="buyPack(100,1000)">扫码购买</button></div>
       <div class="price"><div class="amt">激活</div><div class="cr">已有卡密</div><ul><li>✓ 登录后激活</li><li>✓ 积分立即到账</li><li>✓ 客服 QQ 2480778723</li></ul><button class="btn" onclick="account()">输入卡密激活</button></div>
     </div>
     <p class="note">客服 QQ：<span class="qq">2480778723</span> <button class="btn ghost" style="padding:7px 16px" onclick="copyText('2480778723','QQ号已复制')">复制 QQ</button><br>扫码付款后把付款截图发给客服，客服发卡密，登录后点右上角积分即可激活。</p>
@@ -370,7 +393,7 @@ textarea.field{min-height:130px;resize:vertical;line-height:1.7}.field:focus{bor
     <p class="sub" data-en="Common questions about credits, card keys, favorites, and generation.">关于积分、卡密、收藏和生成的常见问题。</p>
     <details class="faq-item"><summary data-en="Are prompts free?">提示词免费吗？</summary><p data-en="Yes. All 132 prompts are free to browse and copy. Credits are only charged for online generation.">免费。132 条提示词都可以免费看、免费复制；只有在线生成才扣积分。</p></details>
     <details class="faq-item"><summary data-en="How do credits work?">积分怎么算？</summary><p data-en="Registration gives 5 credits and the first login each day gives 2 more. Image generation costs 1 credit, video costs 10, and failed generations are refunded.">注册送 5 积分，每天首次登录再送 2 积分。图片生成 1 积分/张，视频生成 10 积分/条，生成失败自动退积分。</p></details>
-    <details class="faq-item"><summary data-en="How do I buy and redeem a card key?">卡密怎么买、怎么激活？</summary><p data-en="Packs are ¥10/80, ¥30/240, and ¥50/460 credits. Contact QQ 2480778723 to pay and receive a key, then log in and tap your credit balance to redeem it.">积分包为 ¥10/80 积分、¥30/240 积分、¥50/460 积分。联系客服 QQ 2480778723 付款后领取卡密，登录后点右上角积分即可激活。</p></details>
+    <details class="faq-item"><summary data-en="How do I buy and redeem a card key?">卡密怎么买、怎么激活？</summary><p data-en="Packs are ¥10/80, ¥30/240, ¥50/460, and ¥100/1000 credits. Contact QQ 2480778723 to pay and receive a key, then log in and tap your credit balance to redeem it.">积分包为 ¥10/80 积分、¥30/240 积分、¥50/460 积分、¥100/1000 积分。联系客服 QQ 2480778723 付款后领取卡密，登录后点右上角积分即可激活。</p></details>
     <details class="faq-item"><summary data-en="How do I register?">怎么注册？</summary><p data-en="Register with Google or email + password. New accounts get 5 free credits.">用 Google 或邮箱+密码注册即可，新账号送 5 积分。</p></details>
     <details class="faq-item"><summary data-en="Where are favorites and my added prompts saved?">收藏和我添加的提示词存在哪？</summary><p data-en="They are saved locally in this browser only. Clearing browser data or switching devices will not carry them over.">只保存在当前浏览器本地。清理浏览器数据或换设备后不会同步。</p></details>
     <details class="faq-item"><summary data-en="What if generation fails?">生成失败怎么办？</summary><p data-en="Credits for a failed generation are refunded automatically. If a video times out, wait a moment and try again; contact QQ 2480778723 if it keeps failing.">生成失败会自动退积分。视频超时可稍等后重试；反复失败请联系客服 QQ 2480778723。</p></details>
@@ -575,7 +598,7 @@ function copyBuyOrder(){copyText(T('我已扫码付款，请确认后发卡密�
 function markPaid(){buyState.paidAt=new Date();buyState.step='done';renderBuyModal()}
 function backToPay(){buyState.step='pay';renderBuyModal()}
 function renderBuyModal(){
- const packs=[[10,80],[30,240],[50,460]];
+ const packs=[[10,80],[30,240],[50,460],[100,1000]];
  const methodName=buyMethodName();
  if(buyState.step==='done'){
   $('sheet').innerHTML=`<button class="close" onclick="closeModal()" aria-label="关闭">✕</button><div class="buy-body">
