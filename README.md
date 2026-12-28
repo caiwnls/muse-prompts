@@ -4,11 +4,11 @@
 
 **[English](./README.en.md) · 简体中文**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-caiwnls.github.io-7c3aed?style=for-the-badge)](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs) [![Prompts](https://img.shields.io/badge/Prompts-132-ec4899?style=for-the-badge)](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs) [![Videos](https://img.shields.io/badge/Videos-120-0ea5e9?style=for-the-badge)](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs) [![Images](https://img.shields.io/badge/Images-12-f59e0b?style=for-the-badge)](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-caiwnls.github.io-7c3aed?style=for-the-badge)](https://caiwnls.github.io/muse-prompts/gallery.html) [![Prompts](https://img.shields.io/badge/Prompts-132-ec4899?style=for-the-badge)](https://caiwnls.github.io/muse-prompts/gallery.html) [![Videos](https://img.shields.io/badge/Videos-120-0ea5e9?style=for-the-badge)](https://caiwnls.github.io/muse-prompts/gallery.html) [![Images](https://img.shields.io/badge/Images-12-f59e0b?style=for-the-badge)](https://caiwnls.github.io/muse-prompts/gallery.html) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://caiwnls.github.io/muse-prompts/gallery.html) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 精选 **Muse Video / Muse Image** 高质量 AI 视频与图片提示词开源库。<br/>每张封面点击即可跳转官网观看高清原片并一键复刻同款提示词。
 
-**[🌐 在线提示词库 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs)** &nbsp;·&nbsp; **[⚡ 查看 Muse 模型 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs)** &nbsp;·&nbsp; **[🚀 立即在线生成 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs)**
+**[🌐 在线提示词库 →](https://caiwnls.github.io/muse-prompts/gallery.html)** &nbsp;·&nbsp; **[⚡ 查看 Muse 模型 →](https://caiwnls.github.io/muse-prompts/gallery.html)** &nbsp;·&nbsp; **[🚀 立即在线生成 →](https://caiwnls.github.io/muse-prompts/gallery.html)**
 
 </div>
 
@@ -43,53 +43,53 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#fashion-closeup-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/fashion-closeup-video.jpg" alt="时尚特写" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#fashion-closeup-video">时尚特写</a></strong> &nbsp;<code>14 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#fashion-closeup-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/fashion-closeup-video.jpg" alt="时尚特写" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#fashion-closeup-video">时尚特写</a></strong> &nbsp;<code>14 条提示词</code><br/>
       <sub>电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。</sub><br/><br/>
-      <a href="./topics/fashion-closeup-video.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#fashion-closeup-video">🌐 官网在线看 →</a>
+      <a href="./topics/fashion-closeup-video.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#fashion-closeup-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#selfie-vlog-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>44 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#selfie-vlog-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>44 条提示词</code><br/>
       <sub>真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。</sub><br/><br/>
-      <a href="./topics/selfie-vlog-video.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#selfie-vlog-video">🌐 官网在线看 →</a>
+      <a href="./topics/selfie-vlog-video.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#selfie-vlog-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-video">男友POV视角互动</a></strong> &nbsp;<code>18 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#boyfriend-pov-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#boyfriend-pov-video">男友POV视角互动</a></strong> &nbsp;<code>18 条提示词</code><br/>
       <sub>第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。</sub><br/><br/>
-      <a href="./topics/boyfriend-pov-video.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-video">🌐 官网在线看 →</a>
+      <a href="./topics/boyfriend-pov-video.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#boyfriend-pov-video">🌐 官网在线看 →</a>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#80s-90s-retro-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/80s-90s-retro-video.jpg" alt="80/90年代怀旧视频" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#80s-90s-retro-video">80/90年代怀旧视频</a></strong> &nbsp;<code>14 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#80s-90s-retro-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/80s-90s-retro-video.jpg" alt="80/90年代怀旧视频" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#80s-90s-retro-video">80/90年代怀旧视频</a></strong> &nbsp;<code>14 条提示词</code><br/>
       <sub>抖音热门的 80/90年代怀旧视频生成提示词合集</sub><br/><br/>
-      <a href="./topics/80s-90s-retro-video.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#80s-90s-retro-video">🌐 官网在线看 →</a>
+      <a href="./topics/80s-90s-retro-video.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#80s-90s-retro-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>5 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>5 条提示词</code><br/>
       <sub>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。</sub><br/><br/>
-      <a href="./topics/transitions-outfit-change.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change">🌐 官网在线看 →</a>
+      <a href="./topics/transitions-outfit-change.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama">电影感剧情短片</a></strong> &nbsp;<code>8 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama">电影感剧情短片</a></strong> &nbsp;<code>8 条提示词</code><br/>
       <sub>聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。</sub><br/><br/>
-      <a href="./topics/cinematic-story-drama.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama">🌐 官网在线看 →</a>
+      <a href="./topics/cinematic-story-drama.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama">🌐 官网在线看 →</a>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#dance-choreography"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/dance-choreography.jpg" alt="舞蹈与动作表演" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#dance-choreography">舞蹈与动作表演</a></strong> &nbsp;<code>3 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#dance-choreography"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/dance-choreography.jpg" alt="舞蹈与动作表演" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#dance-choreography">舞蹈与动作表演</a></strong> &nbsp;<code>3 条提示词</code><br/>
       <sub>整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。</sub><br/><br/>
-      <a href="./topics/dance-choreography.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#dance-choreography">🌐 官网在线看 →</a>
+      <a href="./topics/dance-choreography.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#dance-choreography">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#documentary-landscapes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/documentary-landscapes.jpg" alt="纪实与自然风光" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#documentary-landscapes">纪实与自然风光</a></strong> &nbsp;<code>5 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#documentary-landscapes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/documentary-landscapes.jpg" alt="纪实与自然风光" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#documentary-landscapes">纪实与自然风光</a></strong> &nbsp;<code>5 条提示词</code><br/>
       <sub>汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。</sub><br/><br/>
-      <a href="./topics/documentary-landscapes.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#documentary-landscapes">🌐 官网在线看 →</a>
+      <a href="./topics/documentary-landscapes.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#documentary-landscapes">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#ancient-chinese-aesthetics"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>2 条提示词</code><br/>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html#ancient-chinese-aesthetics"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html#ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>2 条提示词</code><br/>
       <sub>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。</sub><br/><br/>
-      <a href="./topics/ancient-chinese-aesthetics.zh.md">📄 仓库全部列表</a> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#ancient-chinese-aesthetics">🌐 官网在线看 →</a>
+      <a href="./topics/ancient-chinese-aesthetics.zh.md">📄 仓库全部列表</a> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html#ancient-chinese-aesthetics">🌐 官网在线看 →</a>
     </td>
   </tr>
 </table>
@@ -103,10 +103,10 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=subway-car-realistic-storyboard-short"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/subway-car-realistic-storyboard-short.jpg" alt="地铁车厢写实分镜短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=subway-car-realistic-storyboard-short">地铁车厢写实分镜短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #电影感</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=subway-car-realistic-storyboard-short"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=subway-car-realistic-storyboard-short"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/subway-car-realistic-storyboard-short.jpg" alt="地铁车厢写实分镜短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=subway-car-realistic-storyboard-short">地铁车厢写实分镜短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍 #电影感</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=subway-car-realistic-storyboard-short"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>人物
@@ -181,10 +181,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-beret-slow-glance-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/snowfield-white-beret-slow-glance-back.jpg" alt="雪地白帽女子慢速回眸" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-beret-slow-glance-back">雪地白帽女子慢速回眸</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #冬日雪景 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-beret-slow-glance-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-beret-slow-glance-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/snowfield-white-beret-slow-glance-back.jpg" alt="雪地白帽女子慢速回眸" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-beret-slow-glance-back">雪地白帽女子慢速回眸</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #冬日雪景 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-beret-slow-glance-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16 连续镜头，真实时间、动作自然缓慢。沿用本次对话中最早生成的原创竖屏首帧，作为第零帧和人物身份参考。
@@ -193,10 +193,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-by-streetlamp-wind-amusement-park"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-by-streetlamp-wind-amusement-park.jpg" alt="游乐园路灯边风中回望的少女" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-by-streetlamp-wind-amusement-park">游乐园路灯边风中回望的少女</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #情绪特写 #电影感</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-by-streetlamp-wind-amusement-park"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-by-streetlamp-wind-amusement-park"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-by-streetlamp-wind-amusement-park.jpg" alt="游乐园路灯边风中回望的少女" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-by-streetlamp-wind-amusement-park">游乐园路灯边风中回望的少女</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #情绪特写 #电影感</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-by-streetlamp-wind-amusement-park"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段长 10.00 秒的真人动态影像，横向 4∶3 画幅，960 × 720 像素，每秒 30 帧，共 300 帧（画面帧编号从 0 起算）。从第一帧直接进入游乐场的路灯边。镜头离一位年轻成年东亚女性很近，跟着微风一起轻轻摇晃。她起初低着眼睛，一大束乌黑长发贴在脸颊和衣裙上，风突然把几绺头发卷到她眼前。她隔着发丝望向镜头，很短的时间里，眼睛完全露出来。身后缤纷的彩旗轻轻飘动，她的目光却很安静。日光骤然漫进来，景别拉开，她转向画面左侧的乐园，风将长发掀到脑后。随后直接切近，她低着下巴再次看向镜头。风从眉心卷走，脸渐渐露清，她抬起头，画面往下退开一点，在动作尚未结束时模糊。
@@ -344,20 +344,20 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=maid-twintail-bathtub-wink-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/maid-twintail-bathtub-wink-video.jpg" alt="女仆双马尾浴缸眨眼视频" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=maid-twintail-bathtub-wink-video">女仆双马尾浴缸眨眼视频</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=maid-twintail-bathtub-wink-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=maid-twintail-bathtub-wink-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/maid-twintail-bathtub-wink-video.jpg" alt="女仆双马尾浴缸眨眼视频" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=maid-twintail-bathtub-wink-video">女仆双马尾浴缸眨眼视频</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=maid-twintail-bathtub-wink-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>一位年轻东亚女性，黑色长直发双马尾，齐刘海，大眼睛，精致妆容，皮肤白皙，穿白色蕾丝女仆风连衣裙，泡泡袖，白色蕾丝头饰，白色颈带蝴蝶结，白色蕾丝袖套，白色大腿袜，坐在白色浴缸边缘，双腿自然垂下，一只手抱着另一只手臂，看向镜头，室内明亮柔和光线，白色百叶窗背景，写实摄影，高清。生成5秒竖屏视频：她俏皮可爱地微笑，头轻轻歪一下，眨一下眼，手机拍摄质感，无字幕，背景轻音乐。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-hat-rack-focus-turn"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/snowfield-white-hat-rack-focus-turn.jpg" alt="雪地白帽人像拉焦转身" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-hat-rack-focus-turn">雪地白帽人像拉焦转身</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #冬日雪景 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=snowfield-white-hat-rack-focus-turn"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-hat-rack-focus-turn"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/snowfield-white-hat-rack-focus-turn.jpg" alt="雪地白帽人像拉焦转身" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-hat-rack-focus-turn">雪地白帽人像拉焦转身</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #冬日雪景 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=snowfield-white-hat-rack-focus-turn"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【基础参数】
@@ -410,10 +410,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=heiress-white-gown-try-on"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/heiress-white-gown-try-on.jpg" alt="千金感白礼服试穿" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=heiress-white-gown-try-on">千金感白礼服试穿</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=heiress-white-gown-try-on"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=heiress-white-gown-try-on"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/heiress-white-gown-try-on.jpg" alt="千金感白礼服试穿" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=heiress-white-gown-try-on">千金感白礼服试穿</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=heiress-white-gown-try-on"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，乌黑及腰长直发，钻石水滴耳环、细项链、花枝钻石戒指和银白色亮片宽肩带长礼服始终不变。镜头在她正前方平视拍摄，像朋友用手机帮她拍，镜头基本固定，只有轻微手持晃动。
@@ -425,7 +425,7 @@
   </tr>
 </table>
 
-👉 **[查看「时尚特写」全部 14 条提示词（还有 8 条）→](./topics/fashion-closeup-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#fashion-closeup-video)**
+👉 **[查看「时尚特写」全部 14 条提示词（还有 8 条）→](./topics/fashion-closeup-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#fashion-closeup-video)**
 
 ---
 
@@ -436,30 +436,30 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=window-light-extreme-closeup-gaze-and-blinks"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/window-light-extreme-closeup-gaze-and-blinks.jpg" alt="阴天窗光极近脸部移目与慢眨眼" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=window-light-extreme-closeup-gaze-and-blinks">阴天窗光极近脸部移目与慢眨眼</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#情绪特写 #自拍Vlog #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=window-light-extreme-closeup-gaze-and-blinks"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=window-light-extreme-closeup-gaze-and-blinks"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/window-light-extreme-closeup-gaze-and-blinks.jpg" alt="阴天窗光极近脸部移目与慢眨眼" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=window-light-extreme-closeup-gaze-and-blinks">阴天窗光极近脸部移目与慢眨眼</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#情绪特写 #自拍Vlog #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=window-light-extreme-closeup-gaze-and-blinks"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>提示词：生成一条时长严格为 9.00 秒的真人质感视频。9:16 竖屏，24 fps，共 216 帧，画幅以 720 × 1280 为基准。一镜到底拍摄年轻成年东亚女性的极近距离脸部特写。开场时鼻尖朝画面右侧，两眼都可见，靠镜头的眼睛在画面左边。全片的动作依次发生在眼珠、眼皮、头部和嘴角，幅度很小。人物先看向镜头附近，继而把视线移向画面右侧，闭眼片刻，慢慢转成更侧的角度。她的目光由低处抬向右上方，随后脸转回，视线短暂落回镜头附近，最后在一次眨眼和移目的余势里切断。  开场构图与镜头  镜头与人脸距离很近，视角大致在双眼高度。脸从左边压住画幅，头顶和近侧太阳穴被上沿、左沿截住，画面右侧有一道较窄的背景。把近侧虹膜放在距左缘约 15%、距顶缘约 24% 的位置，远侧虹膜约在横向 66%、纵向 27% 的位置。鼻尖处在画幅右半部，唇缝约在画面三分之二的高度，下巴底缘约在 88% 的高度。鼻尖、嘴唇和下巴在画面上形成一条由右向左回收的轮廓。下缘只容纳少量颈侧、深发和右下方一小片肩部，让双眼、鼻翼与唇部占主要面积。  保持固定机位和贴脸景别。转头时让脸在画框内自然偏移，鼻尖从右半部向右缘靠近，回转后再向画幅中部收回。左边界切到的位置随转头改变，侧得更深时画面能容纳更多近侧脸颊，回转时近眼的外缘重新靠近左边界。对焦落在眼睛和近侧颊面，近眼的睫毛、虹膜和毛孔清楚，远眼略柔，鼻尖与嘴唇仍有足够细节。空间透视允许近侧眼睛稍大，远侧眼睛因夹角变窄。用连续的透视过渡呈现侧脸，眼眉鼻唇都随同一个头部转动。  取约 5.75 秒的侧转和约 8.21 秒的回望作为两个取景参照。侧转时近眼移到画幅中部略偏右，画面左侧能看到较完整的颧部和下颌，鼻尖与右缘间只留一窄条空间。回望时两眼的连线略趋水平，近眼移回画幅左上部，眼尾有几帧靠近裁切线。让头部绕颈侧转过一个小角度，前后距离只有自然起伏，颈侧和肩在下缘给出轻微的相对位移。脸的大小主要随自然透视改变。  背景上部是一块暗灰绿色墙面。画面约 65% 高度的水平分界以下是近黑色平面。墙面低对比，边缘轻虚，最明显的一段分界在鼻唇轮廓右侧。深色头发跨在背景和脸部之间，给右边缘留出零碎的灰绿空隙。转头时这些空隙由人物遮挡而改变，固定背景始终维持同一位置和透视。保留参考画面简洁的室内空间感。  人物面貌与近摄细节  用首帧锁定同一张脸的骨相、眼距、眉形、鼻形、唇形和原有小痣。近侧眉毛深灰黑，眉头顺着眉骨向上，眉身较浓，眉尾柔和收细。保留不同方向和疏密的眉毛。眼睛为深褐色，瞳孔与虹膜之间有可辨的深浅差别，虹膜外圈略深。上眼睑有薄薄的折线，睫毛根部略深，单根睫毛有细小长度差。眼下带一点浅粉与极柔的阴影，内眼角只保留正常的湿润质感。眼白是自然的微冷浅色，内眼角附近和睑缘可见很轻的色差。  上睑褶皱在闭眼时逐渐展平，重开时重新折起。下睑沿眼球弧度轻贴，刚闭上时两片眼睑之间留有一条有厚度的暗边。重睁的第一瞬先露出靠下的一小部分虹膜，睑缘继续上升，直到自然停住。睫毛从眼尾到眼头有细小方向差，合眼时随上睑向下，睁开时由睫毛根部带回原来的弧度。几次较浅的眨眼保持短暂眼缝，细微的瞳色仍能从眼缝中看见。  鼻梁有柔软的明暗过渡，鼻头圆润，近侧鼻翼微微外展，鼻孔为一小块自然深影。光泽主要落在鼻头和鼻翼外缘，跟随鼻子转动连续移动。近侧脸颊向镜头展开时，靠近口角高度、偏脸颊外侧原有的小深色痣可逐渐进入画面。痣固定在皮肤上的同一位置，随脸颊的转动进出裁切边缘，保留原来的大小和深浅。颧部饱满度和下颌弧线由参考脸决定。下巴转动时带动下颌到颈侧的整条轮廓，肩部只随姿态产生微弱响应。  皮肤偏白，鼻尖、近侧面颊和下眼睑带很淡的粉色。额头与面颊有细密的毛孔和浅浅的肤色起伏，颊部亮处还能看见少量绒毛，鼻翼过渡处留有真实的细小肌理。面部每一区域的纹理尺度不同，脸颊偏细，鼻头略有自然光泽，眼周更柔软。毛孔和浅色斑点随表面转动和受光改变可见程度。人物动起来仍像同一块连续的皮肤，睑缘、鼻翼和嘴角的质感随表情牵动。  嘴唇是低饱和的自然粉红色，下唇略饱满，上唇较薄，唇峰圆软，唇缘融入附近肤色。自然合唇时中间有一条细暗线，唇面可见顺着形状延伸的细竖纹，微微湿润。下唇靠中部的亮度略高，两侧和嘴角较深。全片维持闭口状态，唇缝的少量变化来自正常呼吸、合唇的轻微压力和嘴角松紧。头部侧转后，远侧嘴角在透视中逐渐收进轮廓，近侧嘴角仍留在同一条唇线上。  留意唇部在转头各阶段的受光。开头下唇的正面面积较大，合唇线中间稍暗。转到侧面，亮面由下唇中间收向近侧边缘，唇前散发与唇缝短暂交叠。抬眼后的短时间内让下唇轻贴上唇，口角产生几乎察觉不到的牵动。眼神回到镜头时，两唇稍松而继续接触，唇面随回转显得更完整。嘴部的轻微变化晚于视线变化，也小于眼睑的开合。  窗光、色彩与清晰度  采用画面左前上方的大面积柔光，接近阴天窗边的室内自然光。额头、近侧眼眶、脸颊和鼻梁获得宽而平缓的亮面。鼻翼下缘、上唇上方和下颌下方形成短而软的阴影，暗处有正常细节。远眼比近眼略暗，眼睛睁开时可见一小块竖向矩形窗格反光，近眼更明显，随眼球角度的改变沿虹膜表面小幅移动，合眼时被上眼睑连续遮住。脸转得更侧时，颊面受光面积随角度增大，鼻尖和近侧鼻翼亮度自然变化。  白平衡以中性略冷的自然日光为基准，皮肤保留微暖的肉粉色，黑发和深色背景压低整体饱和度。鼻梁和面颊的亮部有充足层次，唇色收在温和的粉里，虹膜深褐而清透。整条画面的曝光、光源方向和色温连续稳定。纹理清晰度接近真实手机贴脸拍摄，保留微弱的运动柔化，只在快眨或转头较快的几帧出现。脸停下后，眼睫和皮肤细节自然恢复清楚。  让脸部各区域保留不同宽度的亮面。眉弓上方的光最平，眼下的亮部向外颊散开，近眼下沿的浅粉比颧部集中。鼻头转向右侧时，最亮的位置逐步接近它的外轮廓。上唇受光集中在人中两侧与唇峰附近，鼻下的短影随头部角度收窄。沿下巴往下，颜色由浅肉粉过渡到颈侧的淡暖灰，发间和背景下半部保留接近黑色的暗层次。  头发、呼吸与动作幅度  黑色直发的大部分贴在头部，沿画面右缘垂下，后侧的头发落在颈侧和肩附近。几缕散发从右侧垂发里分出来，以细弧线经过鼻梁侧面、鼻尖外沿和上唇前方。开场最深的一缕从画面右侧向左下方延伸，弧线底部在上唇上方，边上是几根更细、更浅的发丝。极细的额发贴着画面上沿掠过额头。不同离脸距离的发丝有轻微虚实差，贴近鼻尖的发丝线条清楚，悬在近处的部分边缘较柔。  让发丝根部随头部运动，末端稍晚滑动。人物轻微换气或调整头部时，发丝以各自的弧度缓慢换位，有的从鼻翼旁移动至唇线上，有的从脸颊的亮处移入深色背景。侧脸角度增加时，鼻唇前显眼的弧线自然向右收，留下几根稀疏细线。回转时，散发随转动重新跨过鼻侧和唇前，依次横到近侧脸颊。发丝的深浅随背景、皮肤和遮挡关系改变，运动保持低幅、缓慢、连贯。  最靠脸的一缕在接触鼻翼时形成细小转折，离开皮肤后恢复较开阔的弧度。悬在唇前的几根发丝有各自的落点，头部稍停时末端还有一点惯性。部分发丝在暗背景前几乎融进去，进入亮肤色前才清楚显出，发梢斜过嘴角时保留嘴唇轮廓的可见性。  把呼吸压到能从鼻翼、下巴与颈侧看出一点生命感的程度。眨眼时主要由上睑下落，下睑只做轻微迎合，眉毛、鼻尖和嘴角基本各自维持原来的放松状态。双眼按同一视线目标协同运动，近远两眼的开合看起来略有差别，来自透视和眼形。眼球转动、眼睑闭合、头部开始跟随之间留出短暂的错位，整体动作保持日常、从容。  逐秒表演  0.00–1.33 秒｜保持开场凝视  从完整的开场侧角度进入，鼻尖指向画面右侧，身体已经停好。两眼睁在放松的幅度，目光停在接近镜头的位置，近眼能看见靠鼻侧较宽的眼白与虹膜上的小窗格。眉头松，眼尾平稳，嘴唇轻轻合着，下巴自然垂落。前约半秒让一缕深发缓慢下滑，原先处于鼻下与上唇之间的弧线渐渐接近上唇边缘。约一秒时几根细发斜搭在鼻翼和唇前，瞳孔、下巴和肩的位置只有极小的调整。此时把注意力留给眼神和发丝，保持较长的静止感，为第一次移目留出空间。  1.33–1.75 秒｜第一次短眨，视线移向右侧  约 1.38 秒，上眼皮开始落下，靠镜头一侧的眼裂逐渐缩小。约 1.46 秒达到接近合闭的位置，眼角和睫毛留下一条暗线，随后眼皮回升。视线在回升过程中向画面右侧滑移一点，近眼虹膜从初始位置向鼻侧移动，眼白露出的比例随之变化。远眼同时跟随相同方向。重新睁开时眼皮比开场略松，目光在右侧停稳。头部只有很小的自然偏移，嘴唇与肩颈延续上一段姿态。用上睑从眼球前滑过的动作完成眨眼，虹膜的高光随开合逐步隐现。  1.75–2.79 秒｜停在新的视线点  保持朝右的眼神，像在安静看近处的某个位置，眼球在到位后有很细的调整。两眼张开的程度自然不同，远侧眉眼被鼻梁和脸部透视挤得略窄，近侧眼皮把虹膜上缘遮住一小段。眉和眼角都放松，下巴高度几乎维持。让一根散发在鼻侧前轻微弯动，较深的发丝落在靠近上唇的高度，几根淡线向左下颊延伸。面部停留在同一侧角度，给眼神落稳后的动作留出停顿。呼吸通过鼻旁明暗和唇线一点点的松紧显现。  2.79–3.58 秒｜第二次浅眨  约 2.83 秒再落一次上眼睑，约 2.92 秒眼裂收至很窄，眼缝短暂保留。接着从低位逐步张开，3.17 至 3.25 秒左右回到此前的开放幅度。虹膜在重新露出时仍朝画面右侧，视线回到刚才的落点。这一段眨眼只改变眼皮的开合，脸部角度保持平稳，唇缝附近的细发可有少量滑动。眼睑重新抬起后让眼神稳住约三分之一秒，脸上的明暗和鼻尖位置维持连续，准备进入紧接着发生的慢闭眼。  3.58–4.08 秒｜一次较慢的闭眼停顿  从约 3.58 秒起，上睑逐步压低，虹膜的可见面积一点一点减少。约 3.75 秒时两眼自然闭上，保持到约 4.00 秒。睑缘轻轻贴合，睫毛压出细线，眼球突度和眼睑褶在柔光下仍有很小的起伏。此处的合闭保持时间比前两次明显长，眉间平顺，颊部保持自然饱满，鼻唇区域松弛。停顿里留一点鼻呼吸和发丝的缓移。约 4.04 秒上睑开始离开下睑，先出现细眼缝，然后让虹膜从缝里逐步露出来。  4.08–4.83 秒｜睁眼后开始向画面右侧转头  上眼睑继续抬到自然开度，目光顺着画面右侧略低的位置落下。随后带动头部缓慢转向画面右边。鼻尖开始沿连续弧线靠近右缘，下颌跟随，近侧脸颊露出的范围逐步增大。远侧眼睛随侧向角度加深而显得窄，远侧鼻翼逐渐收到鼻梁后面。面颊原有的小痣随着近侧脸颊进入画面左下部分而变得明显。鼻下发丝随头部拖动，发梢在上唇前的滑移稍慢于鼻尖。保留固定机位形成的这一组透视变化，转头起步柔和，眼神先到，鼻尖和嘴唇随后跟上。  4.83–5.75 秒｜短眨，完成更深的侧向角度  约 4.88 秒上眼皮在转头过程中再次下落，约 4.96 秒短暂闭合，5.08 至 5.21 秒逐步重新张开。睁开后仍望向画面右侧偏低处。约 5.33 至 5.71 秒，脸进入全片较深的侧向角度，鼻尖接近画面右缘，远眼仍有很窄一部分可见。近侧眉骨、颊部与下巴的纵向轮廓清楚，鼻翼后的阴影较薄，唇缝自然收向右侧。脸颊微微下沉，头部逐渐减速停住。几根发丝从鼻尖前散开，较细的一根仍从鼻侧掠向近颊，让脸的轮廓在极轻的散发摆动中稳下来。  5.75–6.79 秒｜短眨后，目光慢慢抬高  在侧向角度较深的位置，约 5.79 秒开始眨眼，约 5.88 秒合眼，随后重新睁开。虹膜出现时先承接原来偏低的目光，再缓慢向画面右上方走。到约 6.50 至 6.75 秒，近眼的视线比这一段起点明显抬高，眼球下方和外侧的眼白随之更可见。近侧眉形及颊面保留松弛感，额头只随上眼睑产生很轻的牵连。头部轻微抬稳，鼻尖大致停在侧向位置。嘴唇略拢，唇缘显得柔和，嘴角只有非常少的收紧。眼神抬起时仍维持平静的面部表情。  6.79–7.67 秒｜抬眼短眨，随后回转  约 6.83 至 6.92 秒做一次短眨，睫毛合成细线后很快离开。眼睛睁开时仍看画面右侧偏高的位置，保留一点抬眼的余势。随后头部开始朝镜头方向回转，约 7.08 至 7.58 秒间，近侧眉眼从画面右一点的位置移回左上方，远眼逐渐露得更多。鼻尖离开右边缘，沿浅弧向画面中间靠近，下巴随之回收。让右侧一绺黑发稍晚于脸回转，细发从鼻侧拉到鼻前，几根更轻的线移向上唇和近侧脸颊。头已经回转一段时，眼珠还短暂留在画面右侧，表现出视线落点的滞后。  7.67–8.75 秒｜回望镜头附近  约 7.71 秒，眼睑在回转中放下，7.79 至 7.88 秒短暂闭合。眼睑回升时，虹膜从侧上方慢慢回到镜头附近。约 8.08 至 8.21 秒，脸回到比开场稍正的角度，近眼外侧贴近画面左边，双眼较充分露出，鼻尖更接近画幅中部。把目光稳定在镜头附近约半秒，睑缘松弛，唇缝自然闭合，嘴角有一点点舒展。画面右侧头发在这时垂到鼻尖和嘴边前，数根细发构成有层次的斜线。让眼睛仍能透过这些细线清楚传达凝视，鼻翼、唇形和下巴在回转结束后自然落稳。  8.75–9.00 秒｜片尾的短眨与余光  维持贴脸取景，让回望持续到约 8.79 秒。上眼睑随后再次下落，约 8.88 秒短暂合闭。约 8.92 秒至最后一帧，眼睑睁回一部分，视线带出一点向画面右侧的余光。尾部的移目幅度很小，面部姿态、嘴唇和肩颈跟随此前的放松状态。保留鼻尖和唇前的斜向散发，发梢刚完成一个很轻的跟随动作。最后一帧保留轻眨后向右移目的余势，视频在 9.00 秒准时结束。  连续性与声音  各段的首尾连在同一个运动里。上眼皮的下落、接触与回升有各自的速度，每次短眨之间保留原片那样长短不同的停留。视线先给出方向，头部转动随后展开，发梢再稍晚跟上。光在眼球、鼻尖与唇面上的变化服从同一处窗光，脸部纹理、发根和唇缘随实体移动。镜头持续锁定，使用自然的实时速度。画面中的人物全程闭口。需保留原片听感时，生成画面后从第一帧起对齐参考的音轨，画面和音轨同步在 9.00 秒结束。  负面提示词  脸部重绘，换脸，眉毛变形，异色瞳，瞳孔放大缩小，虹膜贴图跳动，斗鸡眼，双眼朝向分离，眼白边缘破碎，瞬间开闭眼，睫毛穿插，眼睑闭合时虹膜浮在表面，频繁机械眨眼，瞪眼，眉头夸张收缩，流泪，夸张表情，张嘴讲话，露齿，撅嘴，口型循环，嘴角抖动，下巴弹跳，鼻尖伸缩，下颌拉长，痣换位，肤色闪烁，蜡像皮肤，重度美颜，浮动毛孔，涂抹感，厚眼线，强假睫毛，玻璃唇，过饱和口红，发丝穿过皮肤或眼睛，断裂头发，整片头发随风甩动，发际线漂移，强光斑，硬阴影，光源换边，曝光跳动，强烈暖橙滤镜，青紫色偏，背景平移，虚化跳变，焦点抽动，突然推拉，手持晃动，数字变焦，转场，慢动作，叠影，边框，水印，字幕，贴纸，新人物，新道具</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-backseat-selfie-lean-in-shy-laugh"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/car-backseat-selfie-lean-in-shy-laugh.jpg" alt="车后座贴脸自拍憋不住捂嘴笑" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-backseat-selfie-lean-in-shy-laugh">车后座贴脸自拍憋不住捂嘴笑</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #情绪特写 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-backseat-selfie-lean-in-shy-laugh"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-backseat-selfie-lean-in-shy-laugh"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/car-backseat-selfie-lean-in-shy-laugh.jpg" alt="车后座贴脸自拍憋不住捂嘴笑" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-backseat-selfie-lean-in-shy-laugh">车后座贴脸自拍憋不住捂嘴笑</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #情绪特写 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-backseat-selfie-lean-in-shy-laugh"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段 严格 10 秒、9:16 竖屏、24fps 的写实手机前置自拍视频。白天，一位年轻成年东亚女性坐在汽车后排靠窗的位置。全片保持一个连续的手持自拍视角。她先托腮看镜头，松手歪头，安静地看了一会儿，忽然把脸凑得特别近，最后自己先憋不住，退回去低头捂嘴笑。  人物与首帧。 从已经托好腮的姿势直接开始。镜头接近眼睛高度，略微俯看，头顶留少量空间，下缘收到上胸。她留着接近中分的深棕色长直发，额头露出，两侧头发垂在胸前。靠窗的一侧被阳光照出栗棕色发丝。深棕色眼睛，细长睫毛，眼尾略微上扬，眼皮是浅暖粉色，唇色自然偏玫瑰红。画面左侧那只眼睛的外眼角下方贴着一颗很小的亮蓝色爱心，旁边还有细小闪点。她穿深红色宽领针织上衣，长罗纹袖口遮着半个手掌。颈间戴窄黑色颈圈，下面叠着两条细银链，带很小的蓝色坠饰。  光线与空间。 上方是米棕色车顶，身后是棕色座椅头枕，窗外只露出小片天空和模糊的街道。低角度暖阳从画面左前方斜照进车内，鼻梁一面明亮，另一面有清楚的阴影。几缕头发的细影落在眉骨、眼尾和脸颊上，随她歪头轻轻移动。脸颊受光处透出蜜桃色，暗部保留自然肤色。 时间动作、构图与表情 0.00–1.25 秒红袖从画面左下方伸上来，掌心托住同侧脸颊，脸颊被轻轻顶起，嘴角也随之有一点不对称。她下巴微收，抬眼看镜头，嘴唇合拢。开头这一秒让她保持安静，只有眼珠和手持画面极轻的移动。 1.25–2.25 秒她轻眨一下眼，手掌松开，指尖沿脸颊滑到下颌，红袖才落出左下角。头顶慢慢偏向画面右侧，双眼连线随之倾斜，长发顺着脸侧滑下。手移开后，黑色颈圈和叠戴的细链露出来。 2.25–4.50 秒保持歪头的全脸近景，下缘还能看到颈圈。她看着镜头，视线偶尔落低一点，像在看手机屏幕里的自己。嘴唇轻轻分开，到三秒多时嘴角短暂浮起一点笑意，又收住。让这个姿势停留片刻，能看清她眼下的蓝色爱心和发丝投下的细影。 4.50–5.65 秒她忽然把脸往手机前凑。在不到一秒里，额头越过上边缘，肩膀和车窗退出画面，眼睛、鼻梁、嘴唇依次放大。红色袖口和几根微弯的手指从左下方重新进入，指节轻抵嘴角，指尖在受光的脸上投下小块阴影。 5.65–7.65 秒到达全片最近的位置。鼻尖占据画面中央，画面左上的眼睛和蓝色爱心贴近边缘，另一只眼睛被裁掉一部分。 下方只见一截嘴唇、指节和红袖口。保留手机近距离拍摄时鼻尖略大的透视感。她先睁眼停一瞬，在约 6.8–7.0 秒慢慢眯眼、闭眼，脸颊微微抬起。闭眼以后再停半拍。 7.65–8.40 秒她迅速往后缩，完整的脸、下巴和颈圈重新入画。同步让面部从金色直射光退入较暗的车内阴影，鼻梁上鲜明的亮暗分界随之消失。眼睛仍然眯着，两边嘴角终于扬起来，头也跟着低下去。 8.40–10.00 秒她用包在红袖里的手捂住嘴，弯起的眼睛和鼻尖露在手指上方。头和肩膀随着笑轻轻动两下，长发从两侧垂下来遮住部分脸颊。最后半秒，她仍在笑，脸向画面左下方偏出去，右边露出更多棕色头枕和明亮车窗。就在这个动作里结束。   负面提示词 硬切，多机位，绕拍，第三人称视角，整张画面等比放大，开场大笑，夸张张嘴，持续对口型，蓝色爱心左右换位，两侧脸颊同时出现蓝钻，项链漂浮，手指穿过嘴唇，多指，鼻尖变形，鱼眼圆框，塑料磨皮，环形灯眼神光，整段恒定橙光，强烈频闪，结尾定格，黑场淡出，字幕，水印</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=dark-room-selfie-grimaces-9s"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/dark-room-selfie-grimaces-9s.jpg" alt="暗室自拍连做鬼脸九秒" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=dark-room-selfie-grimaces-9s">暗室自拍连做鬼脸九秒</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #情绪特写 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=dark-room-selfie-grimaces-9s"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=dark-room-selfie-grimaces-9s"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/dark-room-selfie-grimaces-9s.jpg" alt="暗室自拍连做鬼脸九秒" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=dark-room-selfie-grimaces-9s">暗室自拍连做鬼脸九秒</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #情绪特写 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=dark-room-selfie-grimaces-9s"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>一、整体画面
@@ -562,10 +562,10 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=urban-girl-daily-vlog-day-in-the-life"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/urban-girl-daily-vlog-day-in-the-life.jpg" alt="都市女生日常Vlog一日跟拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=urban-girl-daily-vlog-day-in-the-life">都市女生日常Vlog一日跟拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #生活实拍 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=urban-girl-daily-vlog-day-in-the-life"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=urban-girl-daily-vlog-day-in-the-life"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/urban-girl-daily-vlog-day-in-the-life.jpg" alt="都市女生日常Vlog一日跟拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=urban-girl-daily-vlog-day-in-the-life">都市女生日常Vlog一日跟拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #生活实拍 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=urban-girl-daily-vlog-day-in-the-life"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>规格
@@ -614,20 +614,20 @@ Negative（全片禁止）
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-selfie-gentle-smile"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/car-selfie-gentle-smile.jpg" alt="车内自拍温柔微笑" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-selfie-gentle-smile">车内自拍温柔微笑</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #人像 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=car-selfie-gentle-smile"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-selfie-gentle-smile"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/car-selfie-gentle-smile.jpg" alt="车内自拍温柔微笑" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-selfie-gentle-smile">车内自拍温柔微笑</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #人像 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=car-selfie-gentle-smile"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>0-3秒：她平静地看向镜头，缓慢眨眼，几缕散落发丝轻轻飘动。3-6秒：她微微侧头，露出淡淡温柔的微笑。6-10秒：她短暂望向窗外，随后放松地看回镜头。全程带有轻微的手持自拍晃动，像伸臂举着手机；车辆缓慢行驶，窗外街景缓缓掠过；柔和阴天日光，动作缓慢自然，整段视频保持面部一致。避免：面部扭曲、面部变化或变形、身份改变、手部畸形、多余手指或手臂、快速动作、闪烁、背景或车内空间扭曲、突然变焦、夸张表情。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=luxury-closet-mirror-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/luxury-closet-mirror-selfie.jpg" alt="奢华衣帽间对镜自拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=luxury-closet-mirror-selfie">奢华衣帽间对镜自拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #人像 #电影感</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=luxury-closet-mirror-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=luxury-closet-mirror-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/luxury-closet-mirror-selfie.jpg" alt="奢华衣帽间对镜自拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=luxury-closet-mirror-selfie">奢华衣帽间对镜自拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #人像 #电影感</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=luxury-closet-mirror-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>高级感对镜自拍视频，奢华酒店衣帽间，暖金色灯光，大理石墙面，背景有白色花束和衣架。一位深棕色湿发大背头的女生，戴黑色窄框猫眼墨镜、珍珠耳钉和珍珠戒指，穿焦糖色大毛领皮草外套，用银色手机挡住下半张脸对镜自拍。
@@ -642,7 +642,7 @@ Negative（全片禁止）
   </tr>
 </table>
 
-👉 **[查看「自拍Vlog」全部 44 条提示词（还有 38 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#selfie-vlog-video)**
+👉 **[查看「自拍Vlog」全部 44 条提示词（还有 38 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#selfie-vlog-video)**
 
 ---
 
@@ -653,20 +653,20 @@ Negative（全片禁止）
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/riverside-evening-breeze-pov-lean.jpg" alt="江边晚风拂发男友 POV 靠肩" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean">江边晚风拂发男友 POV 靠肩</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #日落 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=riverside-evening-breeze-pov-lean"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=riverside-evening-breeze-pov-lean"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/riverside-evening-breeze-pov-lean.jpg" alt="江边晚风拂发男友 POV 靠肩" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=riverside-evening-breeze-pov-lean">江边晚风拂发男友 POV 靠肩</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#男友POV #日落 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=riverside-evening-breeze-pov-lean"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>中文提示词： 【POV男友视角，第94集，10秒，9:16竖屏】真实iPhone生活抓拍。全程严格第一人称：镜头就是男友的眼睛，男友本人绝不入镜，只允许手或前臂偶尔出现在画面边缘。 人物：年轻东方美女，黑色长发，侧脸绝美，是那种风一吹就美到不像话的类型。 场景：傍晚江边，晚风正劲，江面波光粼粼，远处灯火初上。 剧情： 0-2秒：她站在江边栏杆前，晚风把长发吹乱，她抬手把发丝别到耳后，侧脸在暮色里美得惊人。 2-5秒：镜头慢慢靠近，她转头看向镜头，发丝还在飞扬，对着镜头轻轻笑。 5-7秒：一条前臂入镜，男友伸手帮她按住被风吹乱的头发，她顺势靠过来，头轻轻靠在镜头旁边（男友肩头）。 7-10秒：两人一起看江面，江风拂面，远处灯火闪烁，她轻声说&quot;真好&quot;，镜头微微晃动（男友点头）。 对白：&quot;真好。&quot; 声音：江风声、水声。不要字幕、水印、logo。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="清冷女友游乐园校园约会" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date">清冷女友游乐园校园约会</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #生活实拍 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=boyfriend-pov-amusement-park-campus-date"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=boyfriend-pov-amusement-park-campus-date"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="清冷女友游乐园校园约会" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=boyfriend-pov-amusement-park-campus-date">清冷女友游乐园校园约会</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#男友POV #生活实拍 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=boyfriend-pov-amusement-park-campus-date"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【人物一致性控制】
@@ -715,10 +715,10 @@ Negative（全片禁止）
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="圣诞车内袜尖轻点时尚短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video">圣诞车内袜尖轻点时尚短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#时尚街拍 #情绪特写 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=christmas-car-toe-tap-fashion-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=christmas-car-toe-tap-fashion-video"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="圣诞车内袜尖轻点时尚短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=christmas-car-toe-tap-fashion-video">圣诞车内袜尖轻点时尚短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#时尚街拍 #情绪特写 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=christmas-car-toe-tap-fashion-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【规格与人物】
@@ -771,30 +771,30 @@ Negative（全片禁止）
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cyber-girlfriend-night-walk-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cyber-girlfriend-night-walk-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cyber-girlfriend-night-walk-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>以人物参考图03作为唯一人物身份依据，以首帧图01确定原始构图、人物站位、拍摄距离及环境光线。以关键帧04、06、08作为表情变化参考。严格保持同一人物的面部骨骼、眼型、鼻尖形态、唇形、下颌弧度及发际线，尤其保持低头、抬眼、侧脸微笑时的身份一致性。22岁左右的东亚女生，身材纤细，白皙精致的小鹅蛋脸，柔和饱满的额头，自然舒展的细眉，清澈湿润的杏眼，眼尾略微上扬，纤细分明的睫毛，极细的深棕色眼线，淡淡的粉色卧蚕，小巧挺翘的鼻尖，柔软饱满的玫瑰豆沙色嘴唇，干净的半哑光裸妆。黑色中分长直发，一侧头发自然别在耳后，另一侧垂落胸前，穿奶白色蕾丝花边连衣裙。场景：夜晚热闹的中国城市商业步行街，街道两侧密集的红色发光店招、紫色竖向霓虹招牌、暖色路灯、亮着灯的沿街商铺及零散经过的行人。灯光：人物经过不同店铺时，红橙色灯光自然扫过额头、鼻梁、脸颊、耳朵及颈部，肤色从柔和暖肉色逐渐过渡至偏红的环境色，头发边缘带有微弱红色反光，背光侧保留真实暗部。人物与背景共享同一套曝光与白平衡。镜头：竖屏手机情侣同行自拍记录，9秒一镜到底。手机伸至两人斜前方约45厘米，接近女生眼睛高度，略向下倾斜。人物站位：女生位于画面左侧及中央，占据画面约70%，男生位于画面右侧，仅露出肩膀、部分颈部及下颌。动作表演：两人并肩缓慢行走，镜头伴随男生步伐产生自然轻微起伏、左右偏移及不规则构图。核心表演情绪序列（0-9s）：专注倾听、自然交谈、低头抿笑、依恋对视。画质：普通手机夜间视频质感，保留暗部随机颗粒、轻微彩噪、自然运动拖影，皮肤细腻半哑光，保留微弱毛孔。禁止反复眨眼、机械转头、诡异微笑、油亮皮肤、面部独立补光。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #自拍Vlog</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-night-bedtime-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-night-bedtime-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍 #自拍Vlog</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-night-bedtime-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变。女生侧躺在床上，脸贴着怀里抱着的白色蓬松枕头，一只手伸直举着手机自拍，前置摄像头视角，镜头始终在她面前固定距离，轻微手持晃动。开头她困倦地看着镜头，眼睛半睁，慢慢眨了几下眼。接着她把脸往枕头里轻轻蹭了蹭，抱着枕头的手指收紧了一下，像在找一个更舒服的姿势。然后她的眼睛慢慢闭上，停顿片刻，又缓缓睁开重新看向镜头，像差点睡着。最后她嘴角浮现一点淡淡的、困困的笑意，眼神温柔慵懒地看着镜头。整个过程动作缓慢、轻柔、自然，像深夜睡前随手拍的日常。深棕色长发散落在枕头和被子上，几缕碎发随呼吸轻轻颤动。穿着米白色毛绒睡衣，领口有白色蕾丝花边。背景是温馨的卧室，床头柜上亮着一盏暖黄色的台灯，放着水杯、纸巾和护肤品，窗外是首尔夜晚的城市灯光，有几盏灯在远处轻轻闪烁，白色纱帘微微晃动。室内暖黄色的台灯光，柔和昏暗，安静温柔的深夜氛围。真实手机拍摄质感，轻微噪点和颗粒感，写实风格。避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、抬头、起身、翻身、遮挡面部、模糊脸、多余的手、手指畸形、手指融进枕头、手臂扭曲、动作过快、动作突变、镜头剧烈晃动、光线忽明忽暗、卡通、塑料感皮肤、过度磨皮。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="烛光酒店床畔慵懒温柔凝视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze">烛光酒店床畔慵懒温柔凝视</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=candlelit-hotel-bed-lazy-gaze"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=candlelit-hotel-bed-lazy-gaze"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="烛光酒店床畔慵懒温柔凝视" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=candlelit-hotel-bed-lazy-gaze">烛光酒店床畔慵懒温柔凝视</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=candlelit-hotel-bed-lazy-gaze"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，细银色双层锁骨链和白色缎面抹胸礼服不变。她侧趴在白色蓬松的床上，头枕在手臂上。镜头固定，轻微手持晃动。
@@ -806,7 +806,7 @@ Negative（全片禁止）
   </tr>
 </table>
 
-👉 **[查看「男友POV视角互动」全部 18 条提示词（还有 12 条）→](./topics/boyfriend-pov-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#boyfriend-pov-video)**
+👉 **[查看「男友POV视角互动」全部 18 条提示词（还有 12 条）→](./topics/boyfriend-pov-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#boyfriend-pov-video)**
 
 ---
 
@@ -817,30 +817,30 @@ Negative（全片禁止）
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 黄昏街角小卖部" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store">1996 黄昏街角小卖部</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1996-dusk-corner-grocery-store"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1996-dusk-corner-grocery-store"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 黄昏街角小卖部" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1996-dusk-corner-grocery-store">1996 黄昏街角小卖部</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #日落</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1996-dusk-corner-grocery-store"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1996年中国小镇傍晚六点半，黄昏晚霞泛着暖橘与淡紫色。街角一间老式砖木结构小卖部，亮着温暖的白炽灯泡，敞开的木窗台上摆满玻璃糖果罐、老式玻璃瓶汽水、彩色零食袋。门口水泥地上放着一台老式白色冰柜，旁边是一棵大槐树和几把小马扎，远处巷子里有晚归行人的模糊背影和骑车剪影。浓郁的90年代中国市井烟火气，柯达Portra 400胶片色彩，柔和泛光，柔和颗粒感，电影级构图，9:16竖屏，画面中不要出现清晰的错乱汉字。舒缓的手持电影感微推镜头，从街角缓缓靠近暖黄灯光的小卖部窗口。门帘被傍晚微风轻轻吹动，门口灯泡周围有几只小飞虫绕光飞舞，远处巷子里有模糊的自行车剪影缓缓经过。氛围温暖宁静，怀旧老电影质感。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-summer-night-crt-tv-electric-fan"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1994年夏夜的中国老式卧室，房间里没开主灯，只有一台老式大屁股彩色电视机散发着柔和的蓝白色微光，照亮半个房间。木板床上铺着泛红发亮的旧竹席和花布薄被，床头放着一盘正在燃烧的绿色蚊香，升起一缕细细的青烟。床尾地面放着一台老式绿色铁壳落地风扇，木窗敞开，白色纱帘微微鼓起，窗外是深蓝色的夏夜星空与远处的万家灯火。极具氛围感的复古胶片电影画面，低照度微颗粒质感，安静催泪，9:16竖屏。静止微摇镜头。绿色老式电风扇缓缓左右摇头吹风，白色纱帘随夜风轻柔起伏，床头绿色蚊香顶端红点微亮并缓缓升起细长青烟，老电视屏幕的光影在墙面微微闪烁变化。极致安静的夏夜氛围，无画面闪烁崩坏</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s 冬夜煤炉烤橘子与红薯" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines">1990s 冬夜煤炉烤橘子与红薯</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1990s-winter-night-coal-stove-tangerines"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1990s-winter-night-coal-stove-tangerines"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1990s-winter-night-coal-stove-tangerines.jpg" alt="1990s 冬夜煤炉烤橘子与红薯" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1990s-winter-night-coal-stove-tangerines">1990s 冬夜煤炉烤橘子与红薯</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1990s-winter-night-coal-stove-tangerines"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1990年代中国普通家庭的冬夜客厅，一盏暖黄色老式白炽灯低垂。前景是一个烧得通红的蜂窝煤炉，铁皮炉盘边缘烤着两个微微焦黄的橘子和一块烤红薯，炉上坐着一把旧铝水壶，壶嘴正冒出袅袅白烟。炉旁放着两张小木凳和一只印着红花的搪瓷茶缸。背景是贴着旧年画的石灰墙和挂着白霜的木格窗户，窗外是静谧的蓝调雪夜。温暖与寒冷的强烈光影对比，王家卫与是枝裕和混合电影质感，35mm胶片颗粒，极致写实，9:16竖屏。缓慢平稳的微距平推镜头。煤炉里的炭火微微明暗闪烁，铝水壶嘴里持续升起柔和的白雾热气，烤橘子表面泛起细微热油光泽，窗外隐约有细雪缓缓飘落。整体节奏舒缓治愈，保持胶片暖光氛围。</pre>
@@ -849,20 +849,20 @@ Negative（全片禁止）
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 老院井水冰镇西瓜" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon">1995 老院井水冰镇西瓜</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #童年校园</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1995-courtyard-well-chilled-watermelon"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1995-courtyard-well-chilled-watermelon"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1995-courtyard-well-chilled-watermelon.jpg" alt="1995 老院井水冰镇西瓜" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1995-courtyard-well-chilled-watermelon">1995 老院井水冰镇西瓜</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #童年校园</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1995-courtyard-well-chilled-watermelon"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1995年中国南方农村老家院子，夏日午后四点半的金色斜阳穿过葡萄架洒下斑驳光影。院子角落一口青石老水井旁，放着一个深蓝色搪瓷盆，清水里泡着半个切开的红瓤西瓜和两瓶玻璃瓶汽水，水珠挂在盆沿。旁边是一把泛黄的旧竹椅和一把蒲扇，红砖矮墙上爬满绿藤，墙角停着一辆老式二八大杠自行车。柯达胶片摄影风格，柔和自然光，轻微胶片颗粒，温暖怀旧色调，电影级景深，写实细节，9:16竖屏，无现代元素，无文字水印。固定微推镜头，镜头极其缓慢地向前推进。葡萄架的树叶随微风轻轻晃动，地面斑驳的树影缓缓摇曳，搪瓷盆里的井水泛起细微涟漪，阳光在水面闪烁，空气中漂浮着几粒金色尘埃。画面沉静、温暖、真实胶片质感，无大幅度镜头畸变。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 夏夜停电烛光写作业" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework">1999 夏夜停电烛光写作业</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1999-summer-blackout-candlelight-homework"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1999-summer-blackout-candlelight-homework"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1999-summer-blackout-candlelight-homework.jpg" alt="1999 夏夜停电烛光写作业" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1999-summer-blackout-candlelight-homework">1999 夏夜停电烛光写作业</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1999-summer-blackout-candlelight-homework"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国80、90后童年记忆，1999年夏夜，农村老屋突然停电后的房间内，整体画面漆黑，仅靠中心一豆温暖摇曳的烛光照亮，强烈的明暗对比，无对白，无配乐。一镜到底，特写缓慢拉至近景，无剪辑，无转场。
@@ -870,10 +870,10 @@ Negative（全片禁止）
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 冬夜拍打黑白电视调天线" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna">1994 冬夜拍打黑白电视调天线</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=1994-tuning-black-and-white-tv-antenna"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-tuning-black-and-white-tv-antenna"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/1994-tuning-black-and-white-tv-antenna.jpg" alt="1994 冬夜拍打黑白电视调天线" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-tuning-black-and-white-tv-antenna">1994 冬夜拍打黑白电视调天线</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #童年校园 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=1994-tuning-black-and-white-tv-antenna"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>时长10秒，16:9横屏，写实风格的怀旧中国农村家庭记忆，1994年冬夜，昏暗简陋的农村老屋堂屋，只有一盏昏黄的白炽灯泡和电视屏幕的冷光，无对白，无配乐。一镜到底，固定机位中景，无剪辑，无转场。
@@ -883,7 +883,7 @@ Negative（全片禁止）
   </tr>
 </table>
 
-👉 **[查看「80/90年代怀旧视频」全部 14 条提示词（还有 8 条）→](./topics/80s-90s-retro-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#80s-90s-retro-video)**
+👉 **[查看「80/90年代怀旧视频」全部 14 条提示词（还有 8 条）→](./topics/80s-90s-retro-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#80s-90s-retro-video)**
 
 ---
 
@@ -894,10 +894,10 @@ Negative（全片禁止）
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="高架桥下甩镜转场街拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style">高架桥下甩镜转场街拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #时尚街拍 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="高架桥下甩镜转场街拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style">高架桥下甩镜转场街拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #时尚街拍 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>人物：
@@ -935,10 +935,10 @@ Negative（全片禁止）
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>所有左右均以观看者视角为准。实时 1 倍速，无慢放。以提供的首帧图作为开场第 0 帧，生成约 5 秒、9:16 竖屏变装视频。全程固定机位、禁数字变焦、禁推拉摇移，手机竖屏直出质感，室内暖光从左上方打下，暗部带轻微高感颗粒，禁 HDR 锐化。
@@ -958,10 +958,10 @@ Negative（全片禁止）
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>使用上传图片作为视频首帧和人物参考，生成一段真实自然、具有生活感的真人音乐短视频。
@@ -1000,10 +1000,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #胶片 #海边</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #胶片 #海边</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖屏 9:16，10 秒，一镜到底的变装短片。
@@ -1024,10 +1024,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="厨房红光变装转场" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition">厨房红光变装转场</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #时尚街拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="厨房红光变装转场" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition">厨房红光变装转场</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍 #时尚街拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>创建一段10秒、9:16竖屏、真实手机拍摄质感的变装转场视频。用一次隐藏硬切在约3.90秒处连接两个场景。无需参考图。
@@ -1077,7 +1077,7 @@ I make the sun rise
   </tr>
 </table>
 
-👉 **[仓库专题页 →](./topics/transitions-outfit-change.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change)**
+👉 **[仓库专题页 →](./topics/transitions-outfit-change.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change)**
 
 ---
 
@@ -1088,10 +1088,10 @@ I make the sun rise
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。
@@ -1114,10 +1114,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="松树旁风吹发丝与三次对视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes">松树旁风吹发丝与三次对视</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #人像 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="松树旁风吹发丝与三次对视" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes">松树旁风吹发丝与三次对视</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #人像 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一支10秒的真人实拍风格电影短片，横屏4:3画幅，分辨率960×720，帧率30fps，总计300帧（从第0帧开始编号）。
@@ -1185,10 +1185,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="镰仓海边电车站少女回眸短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back">镰仓海边电车站少女回眸短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #生活实拍 #海边</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="镰仓海边电车站少女回眸短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back">镰仓海边电车站少女回眸短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #生活实拍 #海边</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段10秒的真人写实青春电影街拍短片，横屏16:9，1280×720，24fps。
@@ -1493,20 +1493,20 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>固定机位电影感16:9极近特写，连续10秒一镜到底。前3秒，她保持与首帧完全一致的低垂眼神，脸颊干燥，双唇静止，克制情绪。第3秒时，她仅抬眼直视镜头，与此同时一滴晶莹的泪水瞬间溢出下眼睑，顺着脸颊迅速滑落。眼神接触释放了泪水：随着双眼睁大，泪珠清晰地向下滚动，折射出明亮的侧光，半秒内滑落至鼻翼旁。她保持注视镜头，神情平静克制、难以捉摸，脸颊留下一道晶莹泪痕。无抽泣、无皱眉、无嘴唇动作、无新泪水，头部几乎不动。全程保持画面左侧明亮的暖光、黑色帽子、雀斑、细密飘雪及深绿背景。固定构图，无剪辑、无文字、无对白。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【整体风格】 真人实拍的电影质感,35mm 胶片颗粒,16:9 宽银幕,雪山滑雪场日落后的蓝调时刻。深钴蓝的天空,地平线残留一缕粉紫色霞光,整体冷蓝色调,画面安静、克制,带着淡淡的怅惘与孤独。
@@ -1534,10 +1534,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段约10秒的真人写实青春电影短片，原生16:9横屏，1280×720，24fps。三亚海边夏日度假氛围，日系青春电影质感，真实自然，带轻微的手持摄影感。全片以海风吹动长发和人物眼神变化为核心，情绪安静、自由，带一点若有所思的感觉。以@图片1作为视频首帧，严格保持人物五官、黑色长发、白色吊带裙、贝壳项链、椰树及海岸线构图。从参考图中低头垂眼的状态自然开始，海风持续吹动发丝，随后缓缓抬眼直视镜头。保持真实手机拍摄质感。
@@ -1556,7 +1556,7 @@ I make the sun rise
   </tr>
 </table>
 
-👉 **[查看「电影感剧情短片」全部 8 条提示词（还有 2 条）→](./topics/cinematic-story-drama.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama)**
+👉 **[查看「电影感剧情短片」全部 8 条提示词（还有 2 条）→](./topics/cinematic-story-drama.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama)**
 
 ---
 
@@ -1567,10 +1567,10 @@ I make the sun rise
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="越南鼓点半身热舞" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance">越南鼓点半身热舞</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vietnamese-drum-beat-upper-body-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vietnamese-drum-beat-upper-body-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="越南鼓点半身热舞" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vietnamese-drum-beat-upper-body-dance">越南鼓点半身热舞</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vietnamese-drum-beat-upper-body-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏，10秒，24FPS，140 BPM。固定手机平视机位，保持首帧半身构图及头顶五分之一留白，一镜到底。
@@ -1601,20 +1601,20 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="地下停车场学院风女生随手拍街舞" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance">地下停车场学院风女生随手拍街舞</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#舞蹈 #生活实拍 #夜景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=underground-garage-preppy-hiphop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=underground-garage-preppy-hiphop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="地下停车场学院风女生随手拍街舞" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=underground-garage-preppy-hiphop-dance">地下停车场学院风女生随手拍街舞</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#舞蹈 #生活实拍 #夜景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=underground-garage-preppy-hiphop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>24岁中国女生，齐刘海短发、大眼睛、俏皮，淡妆，穿白衬衫配深蓝色百褶裙，学院风（成年大学生）。场景：晚上的地下停车场，顶灯直打，地上有黄色停车线。全身中景，跳街舞 hiphop，0 秒就开始动，全程 1 倍速。画质写成手机随手拍：低画质、柔和磨皮、哑光皮肤没油光、略有噪点。负面：网红脸、塑料皮肤、慢动作、肢体扭曲。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="浅金盘发亮片礼服韩系高能热舞" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance">浅金盘发亮片礼服韩系高能热舞</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blonde-updo-sequin-dress-kpop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blonde-updo-sequin-dress-kpop-dance"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="浅金盘发亮片礼服韩系高能热舞" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blonde-updo-sequin-dress-kpop-dance">浅金盘发亮片礼服韩系高能热舞</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blonde-updo-sequin-dress-kpop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>9:16竖屏，10秒，24FPS，138 BPM。固定手机平视机位，保持首帧半身构图及头顶五分之一留白，一镜到底。
@@ -1645,7 +1645,7 @@ I make the sun rise
   </tr>
 </table>
 
-👉 **[仓库专题页 →](./topics/dance-choreography.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#dance-choreography)**
+👉 **[仓库专题页 →](./topics/dance-choreography.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#dance-choreography)**
 
 ---
 
@@ -1656,20 +1656,20 @@ I make the sun rise
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/african-elder-documentary-portrait.jpg" alt="非洲老人纪实人像特写" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait">非洲老人纪实人像特写</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #电影感 #胶片</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=african-elder-documentary-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=african-elder-documentary-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/african-elder-documentary-portrait.jpg" alt="非洲老人纪实人像特写" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=african-elder-documentary-portrait">非洲老人纪实人像特写</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #电影感 #胶片</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=african-elder-documentary-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>非洲人文纪实摄影：BBC/国家地理级非洲人文纪实电影。85mm人像电影定焦镜头，低景深。画面中一名饱经沧桑的埃塞俄比亚黑人老人头部近景特写，极高精度的皮肤肌理、深邃沉静的眼神、花白胡茬与深刻的岁月皱纹，伴随极细微自然的呼吸与眼神微动。背景是烈日下略微虚化的非洲传统露天香料市集与过往人群。侧逆光勾勒人物面部轮廓，阴影深沉克制，低饱和度胶片调色，保留胶卷真实颗粒感。16:9横屏，10秒，固定机位微颤一镜到底，严禁AI过度磨皮与塑料光滑感，保持原汁原味的粗粝纪实触感。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/chaka-salt-lake-fpv-red-train-chase.jpg" alt="茶卡盐湖FPV追拍红火车" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase">茶卡盐湖FPV追拍红火车</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #运动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=chaka-salt-lake-fpv-red-train-chase"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=chaka-salt-lake-fpv-red-train-chase"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/chaka-salt-lake-fpv-red-train-chase.jpg" alt="茶卡盐湖FPV追拍红火车" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=chaka-salt-lake-fpv-red-train-chase">茶卡盐湖FPV追拍红火车</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #运动</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=chaka-salt-lake-fpv-red-train-chase"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>真实户外实拍质感，搭载专业电影级运动相机的FPV穿越机第一人称超广角长镜头跟拍视频，完整30秒一镜到底，带有自然的超广角镜头轻微桶形畸变、真实快门动态模糊与细腻的空气透视感，无CG与塑料渲染感。
@@ -1690,10 +1690,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="瑞士雪夜驾车第一人称" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov">瑞士雪夜驾车第一人称</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #夜景 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=swiss-snowy-night-drive-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=swiss-snowy-night-drive-pov"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="瑞士雪夜驾车第一人称" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=swiss-snowy-night-drive-pov">瑞士雪夜驾车第一人称</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #夜景 #冬日雪景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=swiss-snowy-night-drive-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖版9:16，31.4秒分四段生成后拼接，电影级实景，真实摄影质感，画面无文字无水印。主题：瑞士采尔马特雪夜行车第一人称。
@@ -1706,10 +1706,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="深秋银杏大道骑行" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling">深秋银杏大道骑行</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #生活实拍 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=late-autumn-ginkgo-avenue-cycling"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-autumn-ginkgo-avenue-cycling"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="深秋银杏大道骑行" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-autumn-ginkgo-avenue-cycling">深秋银杏大道骑行</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #生活实拍 #日落</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=late-autumn-ginkgo-avenue-cycling"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段10秒的写实电影感视频，4:3画幅，正常速度，自然连贯的长镜头。
@@ -1723,10 +1723,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="藏区古镇石板路与黑牦牛" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak">藏区古镇石板路与黑牦牛</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=tibetan-old-town-stone-path-black-yak"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=tibetan-old-town-stone-path-black-yak"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="藏区古镇石板路与黑牦牛" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=tibetan-old-town-stone-path-black-yak">藏区古镇石板路与黑牦牛</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=tibetan-old-town-stone-path-black-yak"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>藏区小镇古道与黑牦牛：藏区高原古镇依山而建的石板坡道，两侧是斑驳沧桑的藏式白墙平房与深色木质彩绘门窗，屋顶悬挂的彩色风马旗在微风中轻微飘动。远景是阴云笼罩下的险峻高耸雪山山峰。中景一名身穿传统深褐色藏袍的藏民缓步向石板路深处走去，背对镜头；近景右侧一头体型壮硕、毛色浓密的黑牦牛甩着尾巴慢步漫游。慢速手持摄影机缓步前移跟拍，带有自然呼吸感微颤。真实高原阴天漫射光，冷灰调色，空气中充满真实微尘与古道石板漫反射。16:9横屏，10秒，一镜到底，严禁艳丽俗气的高光与AI塑料平滑感，超写实纪录片质感。</pre>
@@ -1736,7 +1736,7 @@ I make the sun rise
   </tr>
 </table>
 
-👉 **[仓库专题页 →](./topics/documentary-landscapes.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#documentary-landscapes)**
+👉 **[仓库专题页 →](./topics/documentary-landscapes.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#documentary-landscapes)**
 
 ---
 
@@ -1747,20 +1747,20 @@ I make the sun rise
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#东方美学 #创意风格</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=china-in-a-drop-of-ink"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#东方美学 #创意风格</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>国风短片《一滴墨里的中国》：一滴墨落在宣纸上，晕开千里江山。一轮明月化作青花瓷盘，盘中的锦鲤游过丝绸与刺绣，穿越人间烟火，最终化作金龙腾空。以水墨转场串联画面，尽显东方美学。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #东方美学 #上古神话</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=nine-tailed-white-fox-red-clad-swordswoman"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #东方美学 #上古神话</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>视频时长：10秒
@@ -1853,7 +1853,7 @@ I make the sun rise
   </tr>
 </table>
 
-👉 **[仓库专题页 →](./topics/ancient-chinese-aesthetics.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#ancient-chinese-aesthetics)**
+👉 **[仓库专题页 →](./topics/ancient-chinese-aesthetics.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://caiwnls.github.io/muse-prompts/gallery.html#ancient-chinese-aesthetics)**
 
 ---
 
@@ -1862,30 +1862,30 @@ I make the sun rise
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overhead-leather-sofa-tattooed-woman-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overhead-leather-sofa-tattooed-woman-portrait.jpg" alt="俯拍皮沙发纹身女性写实照" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overhead-leather-sofa-tattooed-woman-portrait">俯拍皮沙发纹身女性写实照</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overhead-leather-sofa-tattooed-woman-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overhead-leather-sofa-tattooed-woman-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overhead-leather-sofa-tattooed-woman-portrait.jpg" alt="俯拍皮沙发纹身女性写实照" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overhead-leather-sofa-tattooed-woman-portrait">俯拍皮沙发纹身女性写实照</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overhead-leather-sofa-tattooed-woman-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>成年东亚女性，黑色长发，身穿黑色字母肩带文胸与黑色蕾丝内裤，双腿有彩色满腿纹身（樱花与锦鲤），锁骨纹身，双脚露出，坐在深棕色皮沙发上，手拿粉色爽肤水瓶，俯拍写实摄影，竖幅构图</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cozy-sofa-lazy-selfie-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cozy-sofa-lazy-selfie-closeup.jpg" alt="居家沙发慵懒自拍近景" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cozy-sofa-lazy-selfie-closeup">居家沙发慵懒自拍近景</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #自拍Vlog #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cozy-sofa-lazy-selfie-closeup"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cozy-sofa-lazy-selfie-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cozy-sofa-lazy-selfie-closeup.jpg" alt="居家沙发慵懒自拍近景" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cozy-sofa-lazy-selfie-closeup">居家沙发慵懒自拍近景</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #自拍Vlog #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cozy-sofa-lazy-selfie-closeup"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖构图近景自拍，明确成年的二十多岁亚洲女性，统一脸不变，五官脸型妆容保持同一人，冷白皮肤带自然水光，真实毛孔细小绒毛，底妆清透，眉毛自然平直，睫毛纤长卷翘，眼神安静直视镜头，唇色裸粉微润双唇轻闭，嘴角几乎看不出的淡淡笑意，表情冷淡慵懒不夸张。她侧躺在浅灰色布艺沙发上，头枕着沙发扶手或靠背，一只手托着脸颊，手指自然弯曲贴在下巴和脸侧，指甲干净裸粉色，另一只手臂垂在身侧或不出画，肩膀放松，身体微微蜷着，像在家随手拍的一瞬间。黑色长发散开铺在沙发和肩膀上，中分，脸两侧有碎发垂下来，几缕贴在脸颊，发丝有光泽不油腻，发尾自然弧度。服装是米白色长袖上衣，面料柔软微透，袖口有一圈白色蕾丝花边，领口略低但不暴露，衣服有真实褶皱。背景是暖白色墙面和浅灰沙发靠背，简洁干净没有多余家具，没有文字没有logo。光线是室内暖白柔光，从画面左前方照过来，脸部明亮均匀，皮肤高光在鼻尖颧骨，阴影柔和，整体曝光偏高，背景比脸略亮，色调暖米白低饱和，胶片颗粒轻微，真实摄影质感不是插画不是3D，皮肤保留纹理不磨皮不塑料。相机是手机前置，一臂距离，略微俯拍，焦点在眼睛，人物脸占画面大比例，头顶接近画面上缘，下巴和手在画面中部，沙发靠背在画面下半或侧边。构图地标：眼睛约画面35%高度，托脸的手约55%，蕾丝袖口清楚可见，头发占画面两侧，背景留白干净。避免换脸五官变化歪头过度大笑露齿墨镜帽子夸张首饰多余手臂手指畸形手指融进脸头发遮住眼睛衣服换色蕾丝消失背景杂乱文字水印logo卡通塑料皮肤过度磨皮皮肤发黄过曝。妆容锁定清透韩系底妆白皙水润眉形自然眼影浅棕眼线细睫毛卷翘卧蚕自然腮红极淡唇裸粉。皮肤锁定冷白底色毛孔可见纹理真实水润血色自然阴影淡冷灰不发黄。每一版只变表情视线和手的位置，淡淡笑闭眼看侧面托腮，构图服装发型光线背景全部定死，像同一次拍摄连拍。生成后放大检查脸手手指蕾丝袖口头发丝，确认无变形无多余肢体再交付，并说明检查结果。补充细节：沙发面料是细密布纹，靠背边缘有缝线，墙面平整带一点暖黄，人物耳边一枚小耳钉，脖子线条自然锁骨浅浅可见，上衣面料在肩膀处有拉伸褶皱，袖口蕾丝是小花边不夸张。眼神不要锐利带一点困倦和放松，眉毛放松不皱，鼻尖小巧高光，嘴唇微干带纹理。整体氛围安静居家柔软，像冬天下午窝在沙发上被朋友或自己随手拍下，不是摆拍写真，头发不整齐衣服有褶皱表情自然。画幅可以竖构图也可以横构图近景，横构图时人物横躺头在右侧手托脸，竖构图时脸占上半沙发在下。不要把场景换成床酒店咖啡厅户外，不要加道具杯子手机包包，不要站起来不要全身。保持暖白明亮不要夜晚暗调不要冷蓝调。量化参考平均明度偏高背景四角亮于脸中心饱和度低对比柔和。验收逐项核对脸头发手服装蕾丝背景光线构图，有一维偏了只改那一段重跑。再补充锁定：拍摄距离近到能看清睫毛和皮肤纹理，但不要广角变形不要大头小身，脸型保持鹅蛋下巴小巧，眼睛大小真实不放大，瞳孔深棕有眼神光，卧蚕和下眼睑阴影自然。手托脸时手指不要压变形脸颊，脸颊肉微微被托起，手指长度正常关节自然，指甲形状椭圆裸粉。头发根部蓬松发量多，散开时有层次，碎发横过额头但不挡眼睛，耳边头发别到耳后露出小耳钉。衣服颜色米白带一点奶油黄，面料是细针织或莫代尔，贴身但不紧绷，袖子长到手腕蕾丝边翻出来。沙发颜色浅灰带暖调，布面有细小颗粒，靠背高度到人物肩膀，背景墙和沙发之间有柔和阴影分界。光线不要直闪不要硬阴影，窗边自然光加室内暖光混合，脸部左右明暗差小，鼻影轻，修容弱。色彩以米白浅灰黑发肤色为主，没有鲜艳颜色，没有红色绿色抢眼。画面干净安静呼吸感强，留白在头顶和侧边，人物不在正中也可以偏一侧。负面再加：不要双下巴不要脸肿不要眼睛一大一小不要嘴歪不要鼻子变形不要耳朵消失不要脖子过长不要肩膀一高一低不要衣服透视走光不要蕾丝变粗糙不要沙发变床不要背景出现窗帘电视挂画人物。生成时一次一张，生成后和原图并排看构图姿势服装背景光线，偏了只改一段。交付说明检查了脸手头发服装背景哪项没过。保持同一张脸最高优先级参考图只供姿势服装场景光线不供身份。这套适合做连拍组图每张只换表情闭眼淡淡笑看侧面托腮手贴脸，背景服装发型定死连起来像同一天下午拍的。也可以换横构图做封面竖构图发帖，两种画幅人物占比都大脸清楚。最后再强调真实手机自拍感轻微噪点轻微柔焦对焦在眼睛皮肤不假白衣服褶皱真实头发丝真实。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=winter-fitting-room-mirror-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/winter-fitting-room-mirror-selfie.jpg" alt="冬日试衣间镜面自拍名媛" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=winter-fitting-room-mirror-selfie">冬日试衣间镜面自拍名媛</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>3:4</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #时尚街拍 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=winter-fitting-room-mirror-selfie"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=winter-fitting-room-mirror-selfie"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/winter-fitting-room-mirror-selfie.jpg" alt="冬日试衣间镜面自拍名媛" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=winter-fitting-room-mirror-selfie">冬日试衣间镜面自拍名媛</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>3:4</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #时尚街拍 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=winter-fitting-room-mirror-selfie"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>画面：一张冬日的试衣间镜子自拍，竖构图3:4，室内。一名年轻女性站在首尔一家精品店的试衣间里，对着全身镜举着手机拍照。画面就是镜子里的倒影：她从头顶到腰部出现在画面中间，身后左边是一面深炭灰色的墙，右边是一面米白色的墙角，背景极简。
@@ -1918,30 +1918,30 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=evening-bedroom-japanese-ccd-retro-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/evening-bedroom-japanese-ccd-retro-portrait.jpg" alt="傍晚卧室日系CCD复古人像抓拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=evening-bedroom-japanese-ccd-retro-portrait">傍晚卧室日系CCD复古人像抓拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>3:4</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #怀旧 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=evening-bedroom-japanese-ccd-retro-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=evening-bedroom-japanese-ccd-retro-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/evening-bedroom-japanese-ccd-retro-portrait.jpg" alt="傍晚卧室日系CCD复古人像抓拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=evening-bedroom-japanese-ccd-retro-portrait">傍晚卧室日系CCD复古人像抓拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>3:4</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #怀旧 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=evening-bedroom-japanese-ccd-retro-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>傍晚昏暗卧室，成年亚洲女性，韩系长相，冷调超白皮肤，V型鹅蛋脸，狭长狐狸眼，淡妆豆沙唇，黑长发半干微卷拨到背后，整张脸露出。穿浅色连体泳衣，侧身靠浅米色墙，一只手臂高举扶墙，头靠在手臂下，下巴微压，眼神慵懒看镜头。背景深灰布艺沙发，房间深处暗影。窗户暖黄余晖斜照，闪光灯正面补光，皮肤冷白不发黄。竖幅近景，2000年代日系CCD卡片机抓拍，闪光直打，彩色颗粒噪点，偏冷偏青，JPEG压缩感，真实毛孔质感，无磨皮。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cool-toned-dreamcore-girl-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cool-toned-dreamcore-girl-portrait.jpg" alt="冷调梦核风少女头像" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cool-toned-dreamcore-girl-portrait">冷调梦核风少女头像</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>1:1</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cool-toned-dreamcore-girl-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cool-toned-dreamcore-girl-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cool-toned-dreamcore-girl-portrait.jpg" alt="冷调梦核风少女头像" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cool-toned-dreamcore-girl-portrait">冷调梦核风少女头像</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>1:1</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cool-toned-dreamcore-girl-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>质感略显模糊的写实照片，冷调、如陶瓷般白皙的肌肤，自然的姿势，小头身比，头像构图，身材纤细瘦弱的漂亮少女。带有梦核氛围的前置摄像头随手拍，直视镜头，像随手一拍般自然慵懒，有种Instagram风格的日常记录感。深黑色长发盘起，搭配复古斜刘海，部分头发别到耳后，用碎发自然修饰脸部轮廓。身穿白色上衣，佩戴白色花朵耳环，妆容精致，眼妆略重。浅色偏暗的墙面背景，清纯却又带着一丝莫名的魅惑。完美的模特脸</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mori-retro-ccd-girl-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/mori-retro-ccd-girl-portrait.jpg" alt="森系复古CCD少女氛围感写真" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mori-retro-ccd-girl-portrait">森系复古CCD少女氛围感写真</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #怀旧 #胶片</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=mori-retro-ccd-girl-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=mori-retro-ccd-girl-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/mori-retro-ccd-girl-portrait.jpg" alt="森系复古CCD少女氛围感写真" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=mori-retro-ccd-girl-portrait">森系复古CCD少女氛围感写真</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #怀旧 #胶片</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=mori-retro-ccd-girl-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>一位年轻成年女性时尚模特站在小木屋院子的木栏杆旁。黑色长直发自然垂落，五官精致美丽，气质柔和又沉静清冷，肌肤是清透冷白的玉肌，身形纤细。
@@ -1958,10 +1958,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windswept-beach-white-scarf-hair-tuck"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windswept-beach-white-scarf-hair-tuck.jpg" alt="海边微风白围巾轻扬拢发背影" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windswept-beach-white-scarf-hair-tuck">海边微风白围巾轻扬拢发背影</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windswept-beach-white-scarf-hair-tuck"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windswept-beach-white-scarf-hair-tuck"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windswept-beach-white-scarf-hair-tuck.jpg" alt="海边微风白围巾轻扬拢发背影" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windswept-beach-white-scarf-hair-tuck">海边微风白围巾轻扬拢发背影</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windswept-beach-white-scarf-hair-tuck"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成 5.00 秒、9:16、720×1280、30 fps 的写实竖屏视频。全程一个连续全身镜头，按原速保持同一位女性、同一套穿搭、同一片海岸。重点对齐起始的左向侧脸、第一阵风吹开白围巾、腰前抬起和放落围巾的过程，以及末帧手指停在额角的姿势。下文的画面左右均以观众视角为准。
@@ -2025,10 +2025,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hong-kong-night-market-step-printed-escape"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hong-kong-night-market-step-printed-escape.jpg" alt="港风夜市抽帧急奔频频回头" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hong-kong-night-market-step-printed-escape">港风夜市抽帧急奔频频回头</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#夜景 #电影感 #港风</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hong-kong-night-market-step-printed-escape"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hong-kong-night-market-step-printed-escape"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hong-kong-night-market-step-printed-escape.jpg" alt="港风夜市抽帧急奔频频回头" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hong-kong-night-market-step-printed-escape">港风夜市抽帧急奔频频回头</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#夜景 #电影感 #港风</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hong-kong-night-market-step-printed-escape"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一条恰好 10.0 秒、16:9 横画幅的写实电影片段。拥挤的港式夜市里，一名黑色长发披肩、穿象牙白衬衫与深色牛仔裤的年轻东亚女子，正逆着人流朝摄影机快步跑来。摄影师挤在人群里，面对着她倒退。她急着穿过这条街，却总忍不住越过旁人的肩膀往回看。全片只跟着她走这几步，始终看不见让她害怕的东西。采用王家卫式夜景抽帧摄影，人物的脚步急，影像的节拍慢；摄影机能跟住她朝前跑，却来不及跟住她突然回头。
@@ -2055,10 +2055,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-white-suit-snowboarder-carve-jump"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-white-suit-snowboarder-carve-jump.jpg" alt="蓝调雪场白衣单板腾空横滑" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-white-suit-snowboarder-carve-jump">蓝调雪场白衣单板腾空横滑</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#冬日雪景 #运动 #电影感</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-white-suit-snowboarder-carve-jump"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-white-suit-snowboarder-carve-jump"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-white-suit-snowboarder-carve-jump.jpg" alt="蓝调雪场白衣单板腾空横滑" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-white-suit-snowboarder-carve-jump">蓝调雪场白衣单板腾空横滑</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#冬日雪景 #运动 #电影感</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-white-suit-snowboarder-carve-jump"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成 11.10 秒的图生视频，竖屏 9:16，720×1280，30 帧每秒，共 333 帧。表现同一位白衣单板滑手在蓝调雪场上的连续动作。开场从参考图里的近距离背影开始，跟着人绕到正面，抱在胸前的双手打开，一只手套抬高。画面约 2.27 秒硬切到侧后方下坡机位，随后一路跟拍，依次表现贴雪滑行、压低身体、小幅腾空、落地吸收、连续两次低弧转向，以及最后一臂斜举、一手贴雪的低位横滑。以下时间以第一张画面为零点，左右均按观众看屏幕的方向。  【首帧定位】  首帧使用参考图的完整构图。滑手背对镜头，白色外套背部填满中下部，头低在两肩之间，只看见肩线中央圆鼓鼓的白色帽兜轮廓。两肘屈起并向外撑开，肘外侧撑宽肩部，两只黑手套出现在画面纵向约百分之四十一处。左手套在横向约百分之二十一，右手套在约百分之七十四，两只手略有前后差。白色袖管从肩部斜托上去，右侧后摆鼓出一角。白裤双膝弯曲分开，裤腿往下延伸到边缘，框底截在小腿附近，低处可见两块深浅相间的裤腿补片。将脸、镜片和雪板的首次露出安排在身体随镜头移动之后。以左上角为位置原点，外套背部中轴贴近横向一点过半的位置，鼓起的帽顶约在纵向百分之四十二。白衣的两个袖弯跨过大半画幅，背中间的宽褶向下接到左、右腰胯。画面右侧下摆离体更远，形成被蓝影包住的小尖角。两膝之间能看见窄窄的雪地，人物在截断处还有继续向下的裤腿。以这些边缘作为起步时的遮挡关系，滑手转开后才逐次露出领口、板面和两只固定脚。  上半部是由深蓝向淡蓝和粉橙渐变的暮色天空，几条细深色缆索从画面左上斜向右下，左缘有被裁掉一截的吊椅。暖光只在山脊附近形成窄带，远方是层层积雪山面，山谷灯点从白上衣两边透出来。人物右侧远处有几个站着或滑行的小剪影，左下远处有一名暖红上衣的人低坐在雪上。蓝白的雪地和较深的山体沿着参考图轮廓延伸。首帧的白布处于蓝影，帽面、背部、袖口和裤腿仍靠褶纹与阴影分出厚度。首张画面一入片便处在抬臂滑行中，接着从当前姿势自然继续。缆索的斜度贯穿首帧近半幅天空，左方的粉色小云及下缘雪场的将暗未暗的灯光给天空留出清楚的层次。暖橙天际与人物手背处在相近的高度，黑色手套保有干净的剪影，雪坡的亮灯主要集中在一个低于两肩的位置。  【人物、装备、场地与摄影】  始终是同一位成年滑手。宽松纯白连帽雪服有蓬松的肩、肘和袖管，拉链在前襟偏开，正面可见纯白圆领打底和外套里缘。衣领在脸旁翻开，连帽随肩胛转动和滑行惯性摆动。长白裤有较宽的腿围和自然堆褶，外侧现出浅灰布片与低对比的护片纹理。膝弯处白色布面挤出深一点的蓝灰折影。黑色面罩覆盖鼻口与下脸，深蓝镜面雪镜在眉眼上方有弧面反光，正面近景能见到镜片下方一窄条眉眼。手套为黑色，雪靴和固定器也为深色。双脚卡在同一块长条单板上，板面深灰黑，有局部浅斑和粘雪，两头微翘，板和双脚的距离与朝向在滑行、抬板和着雪时保持物理连续。  坡面有顺坡和交叉划过的细雪纹，红橙护网、远处杆灯、吊厢和谷底建筑在同一山谷里分层。开场绕到正面时，红灯和红网从滑手身后扫过。下坡跟拍里可见一串白色灯点沿远处雪坡排上山，天空深蓝带薄云，山脊一线窄橙余晖时隐时现。近处雪地受坡灯照成清冷蓝白，灯侧的白雪服亮起来，背光侧有自然蓝灰阴影。跟拍相机接近手持广角运动视角，随人物转向有小幅滚转。近处雪纹向框底快速流动，杆灯、围网和远处建筑扫得较慢，远山始终作为背景参照。快速转向时灯点和雪纹可有短拖影，人物的白衣外缘、黑手套和深色雪板仍可辨认。正面的白衣近景比起始背面亮，人物与背后照雪的灯光共同起落。整片维持枝状山沟和坡道灯线的方向，后方山坡的亮点围绕画幅中段变化。靠近杆灯时衣领和眼区的照度略升，背对灯的胳膊内侧、裤腿后缝继续带冷色阴影。以肤色小区域、深蓝雪镜和白色前襟的三种亮度并置，区别柔软布面与硬镜壳。  【0.00–2.27 秒，背影绕到正面】  0.00–0.30 秒。接住参考图中弯膝、背向镜头的姿势。两只手套从肩上抬起的位置稍往两边打开，白袖与后摆向外鼓，身体顺坡往前。镜头在近处随滑手跟进并开始绕向一侧，右方外衣摆朝外掀起一点，白裤在膝后形成两三道受力横褶。缆索、雪山和左侧晚霞在后方产生平滑的横向视差。  0.30–0.68 秒。两条手臂向身体收，膝深弯一点，滑手从完整背影转为偏侧背。头从白色帽兜前方露出，黑色头部和深蓝镜片先出现在躯干靠画面左侧，脸仍偏向坡道。近侧黑手套没入胸前，另一臂从身旁回弯，白外套的下摆被转肩带起后自然落回。镜头保持很近，底边有几帧掠过靴尖和裤脚，雪粒在前景轻微拖动。  0.68–1.36 秒。两只前臂在胸前交叉抱近，黑手套压在对侧白袖上，肩收拢。滑手从侧面往镜头转头，镜头沿原来的绕拍方向继续移向正面。约 1.1 秒后，深蓝雪镜和黑面罩逐渐转到画面中心，眼睛开始对视，身体略前俯。红色灯光从背后出现，绕到头侧后方，雪地宽度从人物两边展开。白色棉服占画面中下部，领口与帽边叠出软褶。  1.36–1.83 秒。面部已大体正对镜头。先把交叉的手从胸前解除，一只手向下经过衣摆，另一只也松开，手套在白色内搭前短暂交错。拉开的衣襟露出纯白打底，躯干随开手稍站高，头仍看着镜头。双臂从贴身过渡到向左右张开，转身速度略快，手套、袖沿和背景杆灯带出轻薄拖影。画面近景截到裤腿上段。  1.83–2.27 秒。滑手面向镜头把双臂打开到框边。约 2.0 秒两侧白袖撑开，外套前面呈两条松散的竖线。随后画面右侧手肘弯起，黑手套向右上方举到头顶附近，掌面略向镜头，画面左侧的手仍张开在较低处。雪镜保持朝前，红灯落在头的远后方。第 67 帧仍在这组高低手位上，紧接着第 68 帧硬切到侧后方下坡。切前的近镜取到眼睛和展臂，胸口白色内搭靠在画面中央。切后第一张能看出侧后朝向和贴雪滑动的距离，人的头靠画幅顶端下方约五分之一，雪板伸进下缘附近。切点只有这一处明显视角跳变，手掌还在回收的中途，下一镜就从已经顺坡滑起来接续。  【2.27–11.10 秒，跟拍、起跳和低位横滑】  2.27–3.05 秒。切换后雪场一下铺宽，摄影者处于滑手侧后方。白衣滑手偏在中右，双脚和单板很快全部进入下半画面，板头斜指向右下。滑手肩朝随坡前进的方向，头略回看侧后方，手从胸下方松下。右后远处有绿色外套的滑客在坡上经过，白色坡道灯沿雪山向上排开，近处雪纹从雪板下面向镜头流来。  3.05–4.14 秒。身体侧向继续下滑，双膝柔和屈伸。靠近脸的黑手套短暂抬到面罩与雪镜附近，另一手低低垂在身侧。头低下看雪道，白色帽兜从后颈凸出，外套微微往后摆。雪板由较贴顺下坡的方向渐渐斜横，摄影者跟着往侧面移，山谷灯点和头顶远处的缆车短暂掠过。约 4 秒后近脸的手开始降下，肘弯落回前胸以下。  4.14–5.25 秒。逐渐压低重心。两臂放低，一只前探，一只接近膝盖，后背白衣压出弯弧，白裤在髋膝处折起来。雪板平贴雪面走弧线，板端在左下前景变得清楚。雪地灯把滑手和板影向画面右边拉得很长，影子随摄影位置滑动。约 4.7–5.1 秒维持较深的蹲姿，板在脚下、膝在板上、帽子在胸前偏前。5.17 秒后肘往上收，腰胯开始伸展，板的一端轻抬。  5.25–5.85 秒。把压缩的姿势释放成一次紧凑的小跳。约 5.3 秒双腿由深屈膝转为向上，雪板先斜抬一端，5.37–5.70 秒整板短暂离开雪面，双脚同时随固定器提高。膝盖回收，板两头略斜、板底的深浅纹理显露，板下阴影清楚分离。肩、臀和板作幅度很小的随动，黑手套靠身体前方维持平衡，白色袖子和衣摆略被带起。到约 5.77 秒，板面朝回雪面，腿在落地前先弯一点。起跳过程中相机主体落在胸和腰胯之间，伸腿时帽顶能在镜头里上升，收腿时板身被带进画幅中下部。离雪的几帧保有一点蓝色间隙，板底斜对镜头，雪面纹路从下方迅速扫过，远坡灯点相对较稳。到着雪前，两侧雪裤膝褶鼓起，靠近右边的影子收缩回黑板附近，做出滑手仍沿坡向前的感觉。  5.85–6.55 秒。雪板接地，双膝继续向下折，腰胯沉下去吸收力量。板后扬起短促的薄雪粉，近侧黑手套下探到膝边，另一只沿着身体前方回收。衣摆落下来遮住裤腰，脚、固定器和板成为连在一起的斜向轮廓。影子重新和板底接近，白裤的膝褶随重心最低点堆叠。之后滑手慢慢把身子抬高一点，持续沿坡走，机位跟上侧后轮廓。  6.55–7.58 秒。滑手向下一道弧转去，先露较多背面，再横出侧身。约 6.85–7.35 秒膝盖深弯，臀更低，板甩到画面右下方，脚前的翘端从袖口前下方探出。两手分工不同，一只朝前伸，另一只靠脸侧抬一小下。白色外套和胳膊的形状靠明暗分离，深板刮出贴地细粉。板和腿向右延伸时，躯干位于更靠画面左上的位置，远方灯带稳定向后掠过。  7.58–8.27 秒。结束上一道横向弧线，缓缓从低位回高，手臂收拢，身体回到板的上方。板由横向变为指向坡下的斜向，白裤两腿从较深的折叠逐渐伸开。摄影者沿弧线追随，远处楼房和一束站立的杆灯划过背景，斜坡上的橙色地平线和深蓝云层时而入画。到 8 秒以后，滑手再次伏低，靠雪面一侧的手先从膝边垂下，准备进入更长的低弧。  8.27–9.67 秒。滑手压入一段贴地的长弧，前倾的上身向画面右侧送，板身在下方接近横向，从身体偏右位置朝左后拖开。手套从靠近雪面的高度逐渐擦过身侧的雪，另一臂短时伸向背后和上方，随后带回身体。雪粉在板后成一条窄而长的蓝白尾迹，板刃刻出的线留在坡面。约 8.9–9.5 秒保持深蹲并沿弧低滑，衣服仍能读出背、肩与两只袖管的厚度，长影与薄粉随滑动向旁边移开。此时相机离人有一段距离，人在画幅中部偏下，板身横向占下一小段长度，前面还留几道延伸到镜头前的弯雪纹。触雪手的黑色轮廓在板前方与地面相交，粉雪只在贴地处盖过一小段板沿。  9.67–10.17 秒。低位略抬，肩胯顺着换刃转开。先让贴雪的手离开雪面，另一条胳膊往画面右侧前方伸，随后沿斜弧向上。摄影者随转势快速横跟，背景雪山、灯列和建筑在画幅内斜着走，近处板刃依旧贴着雪。约 9.95 秒后白衣上身再次前压，身体从较正的侧背转至背向偏侧，板转往右侧延伸，为最后一个靠雪的动作做过渡。  10.17–11.10 秒。滑手沉进最后一个低位横滑姿势。一只黑手套随着白袖向上举，手臂从斜伸转为近乎竖直，另一手落回雪面旁协助平衡。约 10.33 秒板已侧横，向画面右边伸出，臀和膝靠近坡面，低手贴雪，身后只扬起薄薄一层粉尾。上举的手和深蓝雪镜在白服上方清楚可见，冷蓝阴影压住外套褶沟。镜头沿弯道跟过一小段，人物渐往画面中央靠并稍缩小，雪板与地面继续相对移动。保持抬臂的动势到第 332 帧，在横滑还在延续的瞬间直接结束。结尾画幅下半部有大量带纹理的前景雪面，中间的滑手与雪面成低斜线，黑板伸向右下。上举的手较早一拍到顶，后续只随滑行略向左倾。低手的黑色压痕沿坡面移动，远山和灯线从人物背后缓慢扫过。末段的停留感由身体保持低位、机位沿坡减速</pre>
@@ -2067,20 +2067,20 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/retro-ferry-porthole-pink-hair-breeze-cinematic.jpg" alt="复古渡轮舷窗粉发海风随拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic">复古渡轮舷窗粉发海风随拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>1:1</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #胶片 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/retro-ferry-porthole-pink-hair-breeze-cinematic.jpg" alt="复古渡轮舷窗粉发海风随拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic">复古渡轮舷窗粉发海风随拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>1:1</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #胶片 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=retro-ferry-porthole-pink-hair-breeze-cinematic"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【人物、妆发与着装】  全片为同一位年轻成年东亚女性。脸型偏窄的椭圆，从颧部向下收得自然，下巴小而圆。内双或浅双眼皮，眼睛略长，深棕瞳仁在窗口光里有小片柔和反光。眉毛是低眉峰的细长深米棕，眼线贴着睫毛根部，到眼尾做一小段细长收尖。鼻梁顺，鼻尖和颧部有轻柔的亮度变化，嘴唇保留柔和的豆沙暖粉，上下唇合上时有一条自然的弧线。肤色偏中性暖白，窗侧亮，远窗侧有轻淡的灰棕影。眼下、鼻翼和唇周保有真实的皮肤质地，近景有少量毛孔和细发，甩发时皮肤的短暂柔焦由真实移动造成。开头松唇轻开、随后合唇，中段以眼神控制表情，风廊镜头转侧脸时微微笑开，结尾安静垂眼。  头发是腰长的雾玫瑰粉，近中分。发根略深，为灰玫瑰粉，主体是能明显辨认出粉色的低饱和玫瑰，发尾在冷蓝光下偏淡粉，在暖光下带一点桃调。头顶有顺着头形自然隆起的体积，两片修饰脸型的发束从鬓角垂到下颌附近，细丝有长短落差。窗边大束发丝垂到腰，部分随着歪头分到一边前胸。风廊里主发束随头部甩动划弧，外围细碎发更轻，在主发束之后半拍追上。粉色在各镜头都由染发本身呈现，根部暗、受光面亮，背面阴影较灰，发丝依然分层。细金链和米粒大小的吊坠贴在锁骨下，近耳处短暂露一枚小白色耳饰，画面左手腕在托窗这一镜能见一圈窄黑腕绳。  上衣为黑色真丝缎面细肩带，采用与人物身形相合的利落剪裁。两根细黑肩带顺着肩头自然下落，前领口是浅方弧形，衣身沿着胸口与腰部贴合，外层有细软的顺丝光，里面有稳定的遮蔽内衬。缎面基础色是干净的黑，受窗外的冷蓝反光时是暗蓝灰细亮边，靠室内铜灯的部分只有一小道暖亮纹。领口、腋下和腰横褶随坐姿与扭肩挤出窄而斜的亮暗面。在宽镜里下摆自然落到牛仔裤腰线附近，前缘轻收进裤腰一小截。丝缎光泽像一层柔窄的反射，手移动、头发扫过时，反射在对应折面上短暂出现和消失。  裤子是靛蓝水洗牛仔裤，高腰、直筒，腰身服帖，腿部略松。保留蓝色斜纹和适度的旧化，袋口有细金棕车线，前中一枚小古铜扣和纵向明缝，口袋角很轻的磨白在近镜能认出。裤腰随着坐姿在髋边堆一两道横褶，站进船舱门廊时前侧纹路纵向拉平，重心靠一条腿时，另一侧裤面自然起斜折。腰线最清楚的两拍在前一组双腕搭窗和门廊推近前，一个是坐姿松褶，一个是站姿落布。裤前片近腹股沟会有浅立体磨白，口袋边的铜扣和线迹比磨白更细。偏暗处依然有靛色斜纹，亮面只沿膝前和外侧车线抬亮。前两镜只在下缘逐渐露出裤腰与上段裤腿。第三镜近取人物胸腰，牛仔布在画底露一点。风廊的起始构图里，两条靛蓝裤腿从腰盖到画幅底边，向前跟拍后由大腿上部慢慢裁到裤腰。主色在各镜都是黑丝缎、靛蓝牛仔布、柔粉长发，受蓝暖两种光时仍辨别得出材料。  【港湾渡轮的空间和调色】  前三镜和最后一镜共用一间复古渡轮客舱。舱壁是偏浅的暖灰绿烤漆金属，下半部有同色压边和窄窄的横缝。画面左侧设一扇横向宽大的圆角舷窗，窗上角圆得很轻，框宽约一指，亚光铜边上有一点磨损。窗的下三分之一是一条较宽的横杆，横杆的一端有扁平的旧卡扣，下方有可以自然搭手的浅灰绿窗沿。第一镜与末镜在画面右缘露出一点栗棕皮革座背和船舱壁，压住边缘。第二镜能看到窗框全貌和少许下方壁板，第三镜收一点，让窗沿只从人物腰肩的后面穿过去。窗框相对于机位稳定，代表船内的固定结构。  船在水面缓缓驶过有灯的旧港口。窗外由近处的码头栏杆、泊位立桩、水面滑动反光和远处水际灯构成。最贴窗的栏杆横向掠得最快，码头岸边的仓房和铜黄小灯在中景拖短线，远处港岸和蓝灰天际缓慢移动。开场窗里先有较浅的蓝绿水光，随后几根离船较近的竖栏投出轻微明暗带。第二镜窗外层次看得更宽，岸边暗线有规律地扫过，暖灯在上方和水里的小倒影之间断续出现。第三镜与末镜的窗口背景更柔，海面灰蓝和暖金灯带形成比较连续的水平流动，远处天际只占窗上部一小条。外部运动沿同一侧方向贯穿。在四个舷窗镜头里，岸景主要从画面左向右划过。较近的立桩以窄竖形先进入窗左，扫过中段再从右端出去，远港灯更慢，下面海面的倒影沿水纹略有垂向断裂。浅色窗沿、深色密封条和旧金属卡扣稳定在舱内，决定哪些光点在玻璃外，哪些小反光在玻璃上。窗上段留一点窄通风缝，发丝的浮动来自这里的侧风。场景中大块窗外亮色保持克制，既看出速度和水际，也方便读窗前的侧脸。  第四镜进入同一艘船舱与观景廊之间的风廊。门洞狭长，侧边涂深墨青，接近黑色的金属板上有低反光。门框边缘是老化的窄暗铜线，楣上横过一条偏铜棕的小结构。画面右侧下部有一根向外弯的金属扶手，末端进入暗处，另一边有不太显眼的短扶边。人物站在门廊内侧，身体后方是比前景亮一级的蓝色水际和舱道浅光，远处甲板小暖灯及护栏在亮缝中一闪而过。风从门廊侧面进入，把粉发向脸旁、上方和右后方相继带动。由同一船体的漆面、铜边和蓝暖光关系建立空间连续。门框和扶手的铜色很深，近处几道常接触的弧面有窄而暖的细亮，后方较高的海蓝窗光从透空处来，人的轮廓在两束光之间。门洞右侧暗板留完整的大面，左侧承接室内暖灰绿壁色，亮处通过门缝落到观景廊甲板，形成一段看得见方向的浅冷光。用这组亮缝给人物的前后距离一个参照，风廊的斜角与走廊纵深在全镜一致。  整体是蓝调时刻仍能看清肤色的真实影像。舷窗为冷蓝侧光，船内有不抢眼的琥珀色漫反射，脸的窗侧眼窝和鼻梁读得清，两种光在下巴和半边脸上柔和交接。海面反光掠过时，眼下、锁骨和粉发靠窗的边短时变亮，随后恢复原来的暗面深度。黑丝缎在窗边呈柔亮的丝纹，门廊里整体更低调，靠背光留下的细边交代肩带和肩线。牛仔裤保持深靛蓝的布色和织物质地。镜头带轻微手持感，画面可见细颗粒、真实的景深和很薄的运动拖影。五镜各自完成一次情绪或姿势转换，窗边保持相对水平，只有风廊明确采用倾斜构图。  【0.00–1.13 秒，侧面近景】  0.00–0.23 秒。直接从人物在窗边坐好的近景进入。她大致在画面右侧三分之二处，脸朝镜头偏左，肩胛靠近右端座背，鼻梁落在画面横向六成附近。头顶从画面上方约五分之一开始，最下面截到胸前黑色缎面，牛仔裤此时在框底下。浅粉长发顺面颊、肩前和背后分开，靠窗的一缕落得更直。有几根细发贴近鼻梁，较近耳朵露小白耳饰。眼睛以微微半睁的状态望向镜头旁近处，嘴唇留一条浅缝。左侧窗口的灰蓝水光和几处柔糊的铜黄岸灯已在横向移动。  0.23–0.53 秒。先轻轻合上嘴唇，再把瞳仁慢慢从镜头邻近带到画面左侧窗外，头转得很小。下巴往上提少许，上眼皮抬开，使眼睛看起来比首帧更清楚。正脸的一小半还保留在镜头里，粉发贴着靠窗的肩顺肩滑一下。窗外略亮的间隙经过，在侧额和鼻尖上出现一块窄亮面，细金链在锁骨下短闪。右侧皮革背靠呈柔暗的栗棕，窗下横杆和人物肩保持近乎水平的关系。相机轻微随船身起伏，脸的位置只有一小段位移。  0.53–0.87 秒。她的目光稍抬向左上方，像正顺着窗口外一处远灯看去。脸朝向仍略偏左，膝下保持在画框以下，肩头随着呼吸轻轻上升。几绺浅粉面边发随着视点改变从眉尾附近分开，头发的大块重量自然垂到框下。窗外栏杆经过时在眼下落不到一拍的灰影，随后端口的水光重新照到左脸。脸明暗相对柔和，变化呈现经过灯带和阴影区的光照规律。嘴唇合着，神情自持而松弛。  0.87–1.13 秒。让起初向窗外的眼神微微回到镜头前方一点，眼珠先动，侧脸轮廓仍留出鼻梁下方的阴影。肩靠原位置，粉发前端贴着黑衣肩带，头微小地回正。过窗的岸景从较亮的水际带进较暗的码头背面，半张脸的光落深一点。第 33 帧仍是右侧近景。下一帧切到完整舷窗的较宽镜位，人物双腕直接已经在窗台上，保持像在同一航程中被剪进下一个姿势。  【1.13–2.13 秒，双腕搭窗台】  1.13–1.40 秒。第 34 帧换成从略远正面偏侧看她的镜头，以圆角大窗作取景框。主人物靠中间偏右，从头顶拍到腰下和大腿上部。她稍往后挨窗台，双肘各向一边弯，靠画面左侧的前臂较开，腕骨自然搭在窗横杆之后，手掌和四指向内侧下垂。画面右侧的手靠着腰外和窗沿相接，只露一小段前臂。粉发从两侧披落，较大一束垂到画面左半胸前。黑丝缎下缘停在高腰牛仔裤上方，裤扣在窄亮带里露出。  1.40–1.65 秒。托窗的动作保持松，腕口的黑色细圈靠着窗横档，指尖受重力轻弯，手掌和窗沿有小小的接触影。她把头更加转向画面左侧，窗边微亮的肩头随之稍走前一点，近侧头发从颊边滑到领口。少量发丝掠向画面右侧，样子像过窗气流带了一下。船外暖灯与岸边栏杆交错滑过，较亮条纹短暂分隔头发边缘和近侧肩带。画面下缘见牛仔裤裤腰及靠前的大腿，布纹跟着坐姿起一点横褶。  1.65–1.91 秒。她从略侧向变成更完整的向左看窗外，下巴轻抬，眼珠追随远处的亮点。左侧手从放松的指尖开始垂得更低一点，右侧手仍回弯在窗边。身体基本面对镜头，胸口只有一次小幅呼吸，面部和肩之间形成清楚的反向扭转。粉发主束保持在画面左前侧，靠右细发稍向外撇。窗本身的角框在四比三画幅里完整，栏杆、暖光与水面横向流过。  1.91–2.13 秒。侧脸对着画面左边再停一小拍，眼睛微微上移，嘴唇仍接近合上。发丝与窗前亮色叠合，窗台水平线依次从两只手下面经过。约 2.10 秒两肘仍分开搭着，画面底部刚见牛仔裤大腿上端的深蓝和浅旧化。到第 64 帧直接切成上半身正面近一些的画面，两手放下，头发分配到屏幕右方，让切镜的动作变化清楚落在原节拍上。  【2.13–3.07 秒，正面视线】  2.13–2.37 秒。切后头顶仍有一小段余量，肩和胸口离镜头更近，人物位于横向中央稍右，身体面对镜头，下身主要截在腰口。双臂沿身体自然垂下，桌沿附近有少量前臂轮廓。头轻向画面右侧歪，发缝也顺势偏一点，粉发的大束从屏幕右肩落到胸前，窗侧少量细发绕在肩后。用深棕瞳仁对着镜头，唇合成柔和的弧，脸左侧被窗光照出浅亮轮廓。  2.37–2.63 秒。下巴小幅内收，眼珠继续停在镜头，只在靠近 2.55 秒微微向下。眉头姿态松，眼皮从较松的睁眼变成更有专注感的直视。黑色肩带贴服，两侧肩头在画面里近似水平，丝缎前片的冷亮叠影由领口滑到一侧腰线。靠画面右边的发束因气流向外浮起细半寸，远海灯光软成横向浅带。  2.63–2.90 秒。目光略挪向画面一侧再回到镜头，头倾的角度一点点收回，外眼角跟着动一厘。胸前主发束从外缘落回肩前，几根细丝擦过右边颈侧。下半身只有很小一截牛仔裤腰线和上衣下摆露在边缘。相机在比较稳的视角中随船的轻摆，窗下横杆和胸口衣领两条线相互平行。保持动作的弹性，让这个眼神段短而清楚。  2.90–3.07 秒。留一拍较静的正面眼神，她的下巴在收住的位置，嘴角只带最小的一点弧。右胸发帘受窗侧光补亮一条浅粉边，露出从皮肤到黑缎再到发丝的前后顺序。背景外的码头灯影继续轻快掠过，人物没有迎着窗动太多。在第 91 帧的窗边正面之后，紧接第 92 帧切进较暗而有倾角的船舱门廊。  【3.07–5.53 秒，倾斜门廊与甩发】  3.07–3.34 秒。进到风廊的一刻先给出稍远的斜向中景，门洞的两条长边从画面左上斜向右下，倾角约二十度。门楣的短横线一端抬高，将暗墨青的前景与门洞里的冷亮海色分开。她站在门洞内部的浅光区域，头低着，长发沿两边颊侧包下，尖端沾着一圈海蓝背光。一只手在画面右侧垂到身体外沿，指尖轻搭固定的弯扶手，另一只手垂在门边暗处。双肩稍靠前，裤腰和两条靛蓝大腿进入画面下部，两腿有前后的站位差，将体重压在较靠门外的一边。镜头沿门框轻轻向前，人物仍完整在门洞内，船舱暗面包住前景左右两侧。  3.34–3.61 秒。她从垂脸状态略往前挪重心，领口和吊坠跟着向镜头近一点。画面右边的手顺着扶手的方向自然贴住，拇指在上、余指在下，腕关节放松。转头之前头颈先绕出很小的弧，下巴仍低，鬓发和前侧发束相对脸先浮起来。风让一侧浅粉发往后送，面中央的发片落在眉眼边，锁骨和黑缎肩带从阴影里露出来。两肩随着头部微偏形成一高一低，裤腿的位置相对稳定，衣身动势主要来自头、肩及腰胯那一小次前移。镜头推进到能看清高腰扣和手指的位置。  3.61–3.85 秒。第一下头发横摆开始。她把头从稍偏一侧拨近正下方，下巴贴近胸前，靠耳边的发片先松开一点。粉发主束从脸两侧同时抬起，轻的细丝先飘，靠画面左边的一整片长发过去得更快，短暂扫到眉眼前方和颈边。画面右边将要甩出去的一束还在肩后蓄势。左边那条门边透进的冷光打亮了发缝和颊侧，背光的发内层呈深玫瑰灰。记住手的落点在右侧下方，牛仔裤腰与黑缎下缘仍在同一条线上，整个身体以很小的惯性偏转承托这一下发束移动。  3.85–4.07 秒。头继续压低并开始向画面左侧拧出预备转向，前发从颧骨上掠过一瞬，眼区被柔暗的粉发局部遮挡。最先甩起的发梢到画面左上侧略弹起，主发束正从颈后脱开。夹在黑缎肩带和发尾中间的明暗分界快速移动，前后光泽真实连在同一块丝料上。右臂从肩到扶手沿门框方向形成长斜线，手肘压低。前一瞬镜头较暗，约 4 秒后随着她脸侧抬起，暖铜门框内的蓝色光落在颈侧和下巴一带，准备接到下一拍更明显的转头。  4.07–4.33 秒。主要发势在这里完成。她把下巴抬起并向画面左边转，露出鼻尖、颊弧、下颌线和干净的右侧颈线。约 4.13–4.22 秒主发束沿后脑向画面右上方甩出去，几缕在顶端划出弯弧，稍重的一束从右肩后方横过，较细的发丝沿弧的外沿扬起。以她脸朝左、发尾向右后方的对向姿势作为风廊镜头的主画面。粉发亮边从深玫瑰灰粉泛到浅桃粉，发中仍有丰富的深浅。嘴角顺着转脸抬一点，眼睛半眯，近侧锁骨在黑缎上方出现一条很薄的亮线。摄影者轻推到腰胸偏近，视线仍沿斜门洞进入。对照这一拍的投影位置，门洞左边在上半幅约四成宽内，脸转到门洞偏左，肩带以下的上衣构成低处深色主形，右边手臂落在暖铜和青黑之间。甩出去的发丝从脸的遮挡后分出，最高的一束接近门楣下沿，其余沿右窗光分成几层。焦点跟在脸的侧线和靠近的发根，甩至前景的细丝在过镜时略松焦，发梢回到后肩时又能看到根根细线。  4.33–4.68 秒。延长刚转完头的那拍，脸保留朝画面左侧的三分之二侧面，下巴比起势时高，短暂出现轻松的小笑。头顶周围有一小片粉发仍向右后悬开，发梢的弧线沿风向向右滑，重的发束比轻丝回落快。面部、肩线和搭在扶手上的低手在构图中仍各自清楚，镜头近距离能读到真实发丝掠过亮天空的变软。黑缎上衣前片沿呼吸轻微鼓动，靠领口的光面在肩转之后才倾过来，裤腰铜扣和深蓝布纹露在画面底缘。门楣近边呈暖铜，右侧大暗面和泄进来的蓝色光缝有明显层次。这个短停顿保住三处点位，脸在画幅偏左上，右侧腕骨在较低外侧，门洞后亮缝沿着背面的发尾。任意两处之间的距离只随手持前后轻晃微变。发尾仍有一点快于身体的余势，尾尖经过冷光时亮一下即可。  4.68–5.10 秒。保持左侧脸的停留，甩开的粉发从头上渐落到右后肩，发梢在暖灯投来的边上短暂亮起细粉线。约 4.8 秒空气中还见几根高的长丝，4.95 秒后大束已经压回肩背，留下几绺再慢慢落下。她的唇角还有一点浅弧，头的方向与手搭扶杆的开合角度只有极小调整，胸口回到正面的分量比脸更大。衣摆褶纹因抬头后的肩部回舒而均匀放松，牛仔裤腰线对着相机位置略微与门框交斜。镜头继续沿原来的倾角观察，窄亮门廊让脸的侧轮廓和浅粉发尾更有分离感。  5.10–5.53 秒。把剩下的发势收小，画面右边的头发沿耳后和肩胛落定，仅在门口海风中轻抖。她仍朝画面左边看，下巴轻收，由小笑过渡到安静的唇线。画面右侧手指在斜扶手边保持弯曲，肩随船的轻晃回正一点。构图在斜斜的船舱门边停足一拍，暗色门板和铜角线清楚，人物从发顶到蓝色裤腰都在主要光带上。靠近 5.50 秒有一绺细发在后肩浮起后落下，随即在第 166 帧硬切回近距离的水平舷窗。以“左侧脸的抬头”接“窗边的低头”，给最后的安静一段留出节奏反差。  【5.53–7.30 秒，窗边低头收尾】  5.53–5.83 秒。室内画幅回到较亮而柔的水平侧窗，机位更接近第一镜稍前方的位置。她坐在窗框右边，画面中上部偏右首先看见粉发的柔弧，头低向左下，视线落在框外的手边或膝上。黑色上衣的领口与左肩带在窗边反光里清楚，较厚的一片粉发从画面右肩垂在胸前，细发被气流抬向画面右侧。两只手在胸以下自然放松，身体靠窗边而非门框。海港的水平暖光在窗外滑过，海蓝天光从她窗侧脸颊边、耳后发缘一路过到锁骨。切回时动作速度从风廊的发势回到低头这一个小动作。  5.83–6.20 秒。眼皮在向下看的位置轻轻合一下，再松一点，嘴唇保持贴合，唇色从暖影里显出来。头向画面左边多倾一小角，额前两三根短发与主发帘分开，其中一根贴着脸颊下落。屏幕右边的细发尾沿窗框的外缘伸出去，以微弧摆起来，再自然向下。主发束仍沉沉压住黑色缎面前片，肩下侧的织物亮点与头发之间有短而清楚的遮挡纹路。靠亮窗口呈现干净的空气感，外面栏杆与暖金灯光因船体速度形成的细长模糊。刚切回来时窗里先经过一团较大的浅光，随后近岸灯逐步拉成更明显的水平亮带。灯纹沿着窗框内侧掠过去，窗景在人物身后，发梢的浅粉反光比窗口亮点更宽、更软，衣肩线和下垂的眼睫依然看得清。  6.20–6.55 秒。保持轻俯的姿势。头在画面里下移一点，上睫毛顺着低垂的眼皮覆下来，嘴角变成很浅的一点笑，紧接着又松回安静。窗沿横杆透过身后沿画面左边露出，两道较淡的港灯反光从横杆上方滑向远边。她的右侧粉发被一阵轻短气流向画面右上方吹出几根，起在耳后而不是整个发根同时抬起。发尾等气流变弱时回垂，胸前的黑缎照旧贴着身体平顺下落，裤腰若在底部出现，只留一小块深蓝暗形。  6.55–6.90 秒。把低头的姿态安静停住，脸的方向斜向左下，眼神保持在镜头外侧。影与亮在侧鼻和颊顶发生轻小变化，后方一段较近的码头廊柱扫过去，使窗里的亮与暗交替一次。发丝的一点弹性沿右肩到发梢逐段传过去，几根末端有半拍的惯性摆动。她的身体只有胸口轻微呼吸，衣领和肩头的位置很稳，主要运动来自窗景和发梢。耳侧饰物和细金链偶尔被发遮住，使人物轮廓清楚而表情很收。  6.90–7.30 秒。末段镜头稍有船舱起伏感，人物依旧在画面右半，窗中水色和远灯照常横移。约 7.00 秒一小束细粉发往右过窗框，呈较长的弧，之后逐渐落回肩线。她仍垂着眼睛，唇角的笑弱到几乎消失，呼吸令肩头轻微回落。画面在最后一刻看清发缝、垂睫和黑衣肩带，人物坐在冷蓝窗光和暖灰绿舱壁之间。最后一帧是头朝左下、粉色发梢还在轻扬、窗外灯影还在行进的状态。到 7.30 秒直接结束。  【构图与速度对照】  以画幅左上角作为画面位置的起点。第一镜窗占左边大半幅，人物脸在宽度约六成处，发顶在高度约五分之一处，肩在横向窗沿前面，裤子从底边裁掉。第二镜相机退到能读取全窗和完整双手的位置。圆角窗的左缘约在宽度一成，右缘在八成附近，脸在宽度五成上下，大腿上缘被画底横截，拉开人物与背景的比例差。第三镜收近到头顶只剩少量空气，脸略靠右，窗口滑动的大色块占左半，前后发束的分布从左胸换到右胸。门廊镜头开始时暗前景在左右两侧较宽，亮门缝偏中央，跟推的过程中侧面亮缝和窄铜边逐步滑向画框两侧，人从头到腿的构图收成上半身。结尾又还原一块明显的左侧舷窗留白，发顶较第三镜低一小截，给低头与向右飘的发尾留下空间。  船舱内的窗框和固定扶手相对镜头稳定，画框的变化来自各镜位和真实的轻微摇摆。第一、二镜外景以较靠窗的栏杆和窗外中景立桩做速度对照。第三与第五镜以更近的景别看向同一扇窗，窗外同样的移动在画面上更容易形成柔带。风廊以约二十度的斜竖线和小幅前推改变视觉重心，推进量集中在她起势和转脸之前后。4.33 秒以后仍有运动，但头、手和鞋下重心的变动都比起势时小，主要让转向后的侧脸和发梢在空中多停留几拍。第五镜的画幅回到水平，动势由门廊里竖向、斜向的发弧变成水平景色与轻发丝。  织物与发丝按真实遮挡推进。窗边的粉发覆盖肩带时，黑缎的细光沿发束边缘消失；头一转，遮住的肩带又从外侧露出一条。第一镜一侧发帘随近肩下垂，第二镜发量更多堆在屏幕左胸，第三镜切成右边较重的一束，切回结尾时顺着左低头的方向落在右胸。甩发的最亮一帧靠背光显出逐缕分开的发丝和松散弧线，发根紧贴头形，过一拍之后才由发梢逐根回落。手搭窗和扶栏的位置在同一镜内相互连续，分开的手指各自有短而真实的阴影。牛仔裤的口袋、铜扣及直筒垂感在坐与站之间都能认出来，丝缎的表面反射跟随动作背光侧的凹褶，和靛蓝牛仔的哑光斜纹分得清。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=veiled-on-the-clouds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/veiled-on-the-clouds.jpg" alt="云端蒙纱" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=veiled-on-the-clouds">云端蒙纱</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#电影感 #创意风格 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=veiled-on-the-clouds"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=veiled-on-the-clouds"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/veiled-on-the-clouds.jpg" alt="云端蒙纱" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=veiled-on-the-clouds">云端蒙纱</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#电影感 #创意风格 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=veiled-on-the-clouds"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>人物
@@ -2115,10 +2115,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vertical-poster-concept"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vertical-poster-concept.jpg" alt="竖版海报概念" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vertical-poster-concept">竖版海报概念</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>9:16</code></sub><br/><sub>#电商海报 #创意风格</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=vertical-poster-concept"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vertical-poster-concept"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/vertical-poster-concept.jpg" alt="竖版海报概念" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vertical-poster-concept">竖版海报概念</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>9:16</code></sub><br/><sub>#电商海报 #创意风格</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=vertical-poster-concept"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>为一部以土耳其为背景的独立科幻电影设计一张竖版海报。构思一个简短易记的土耳其语片名，并准确地将其呈现。构建一个独特的电影概念，而非模仿现有的系列作品。运用一个强有力的中心视觉元素，控制留白，采用写实的摄影风格，简洁的制作人员名单，以及统一的色彩调校。片名必须是海报中最清晰的文字元素。</pre>
@@ -2127,10 +2127,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=old-master-portrait-look"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/old-master-portrait-look.jpg" alt="古典肖像感" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=old-master-portrait-look">古典肖像感</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>1:1</code></sub><br/><sub>#古典油画 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=old-master-portrait-look"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=old-master-portrait-look"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/old-master-portrait-look.jpg" alt="古典肖像感" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=old-master-portrait-look">古典肖像感</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>1:1</code></sub><br/><sub>#古典油画 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=old-master-portrait-look"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>一位年轻女子斜倚在一张深栗色皮革制成的超大复古翼背扶手椅上，姿态慵懒优雅，构图宛如一幅古典大师肖像画。她身着一件浅奶油色丝绸连衣裙，饰以柔和的灰粉色和鼠尾草绿色花卉图案。她深色的头发向后梳起，露出略显苍白的棱角分明的脸庞；深红色的嘴唇和坚定的目光直视着观者。磨损的皮革在黄铜铆钉的缝线和卷曲的扶手上散发出光泽。
@@ -2139,20 +2139,20 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=renaissance-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/renaissance-portrait.jpg" alt="文艺复兴古典肖像" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=renaissance-portrait">文艺复兴古典肖像</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>1:1</code></sub><br/><sub>#古典油画 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=renaissance-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=renaissance-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/renaissance-portrait.jpg" alt="文艺复兴古典肖像" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=renaissance-portrait">文艺复兴古典肖像</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>1:1</code></sub><br/><sub>#古典油画 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=renaissance-portrait"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>在保留人物容貌和特征的前提下，创作一幅古典文艺复兴时期肖像画，画中人物身着华丽的文艺复兴时期服饰：厚重的天鹅绒斗篷、高领束腰外衣和飘逸的长袍。保留人物的发型和标志性配饰。人物面向右侧，摆出古典肖像画的姿势。将画作装裱后悬挂在美术馆的墙上。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=claymation-character"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/claymation-character.jpg" alt="橡皮泥黏土动画风" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=claymation-character">橡皮泥黏土动画风</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>1:1</code></sub><br/><sub>#创意风格 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=claymation-character"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=claymation-character"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/claymation-character.jpg" alt="橡皮泥黏土动画风" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=claymation-character">橡皮泥黏土动画风</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>1:1</code></sub><br/><sub>#创意风格 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=claymation-character"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>将输入图像中的主体转化为生动有趣的黏土动画角色，并保持其相似度。采用手工橡皮泥风格，画面简洁，哑光黏土材质，带有指纹痕迹，大而富有表现力的眼睛，圆润的五官，温暖的摄影棚灯光，柔和的粉彩色背景。</pre>
@@ -2161,30 +2161,30 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=photo-with-my-future-self"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/photo-with-my-future-self.jpg" alt="与30年后的自己合影" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=photo-with-my-future-self">与30年后的自己合影</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>1:1</code></sub><br/><sub>#创意风格 #人像 #怀旧</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=photo-with-my-future-self"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=photo-with-my-future-self"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/photo-with-my-future-self.jpg" alt="与30年后的自己合影" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=photo-with-my-future-self">与30年后的自己合影</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>1:1</code></sub><br/><sub>#创意风格 #人像 #怀旧</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=photo-with-my-future-self"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一张我和30年后的自己的照片，我们都看着镜头，头微微向对方倾斜。让未来的自己穿上不同的衣服，更符合年龄，但也要和我现在的衣服搭配。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=ferry-window-light"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/ferry-window-light.jpg" alt="渡轮窗光 · 忧郁回眸" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=ferry-window-light">渡轮窗光 · 忧郁回眸</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code></sub><br/><sub>#电影感 #情绪特写 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=ferry-window-light"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=ferry-window-light"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/ferry-window-light.jpg" alt="渡轮窗光 · 忧郁回眸" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=ferry-window-light">渡轮窗光 · 忧郁回眸</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code></sub><br/><sub>#电影感 #情绪特写 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=ferry-window-light"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>一段时长10秒的电影感视频，一位美丽的年轻亚裔女子身着格子围巾，站在行驶的渡轮上。自然的阳光透过船舱窗户洒入，映照在窗外的水面上。她穿着米色风衣和一件厚厚的宽松外套。镜头以中景开始，展现了船舱内略带忧郁的氛围，背景中模糊的乘客身影。镜头缓缓推进，最终聚焦于女子的面部特写，细节丰富。微风轻拂，吹乱了她凌乱的头发，衬托出她忧郁、深邃而沉思的眼神。全程无声。在视频的最后几秒，她缓缓转过头，目光深邃地直视镜头。手持拍摄的质感，4K分辨率，照片级的真实感，电影级的光线运用，以及略带忧郁的色彩调校，堪称杰作。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=close-up-chat"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/close-up-chat.jpg" alt="贴脸近聊 · 想你了没" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=close-up-chat">贴脸近聊 · 想你了没</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code></sub><br/><sub>#情绪特写 #生活实拍 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=close-up-chat"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=close-up-chat"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/close-up-chat.jpg" alt="贴脸近聊 · 想你了没" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=close-up-chat">贴脸近聊 · 想你了没</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code></sub><br/><sub>#情绪特写 #生活实拍 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=close-up-chat"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>请使用上传的图片生成一段10秒的写实近距离互动视频。竖屏，9:16画面比例。保持参考图中同一位成年女生的面容、棕色短发、浅蓝色T恤、牛仔裤、浅色背景及柔和自然光。
@@ -2218,10 +2218,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=lipstick-e-commerce"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/lipstick-e-commerce.jpg" alt="口红电商图" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=lipstick-e-commerce">口红电商图</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Image</a> · <code>9:16</code></sub><br/><sub>#电商海报 #产品静物</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=lipstick-e-commerce"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=lipstick-e-commerce"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/lipstick-e-commerce.jpg" alt="口红电商图" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=lipstick-e-commerce">口红电商图</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Image</a> · <code>9:16</code></sub><br/><sub>#电商海报 #产品静物</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=lipstick-e-commerce"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>韩国美女模特口红电商宣传图</pre>
@@ -2236,6 +2236,6 @@ I make the sun rise
 
 <div align="center">
 
-由 **[MusePrompts](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs)** 整理维护 · 按次计费、无需订阅 · [访问官网提示词库 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs)
+由 **[MusePrompts](https://caiwnls.github.io/muse-prompts/gallery.html)** 整理维护 · 按次计费、无需订阅 · [访问官网提示词库 →](https://caiwnls.github.io/muse-prompts/gallery.html)
 
 </div>
