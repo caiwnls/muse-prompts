@@ -253,6 +253,19 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
 .price .btn{display:block;width:fit-content;min-width:168px;margin:0 auto;text-align:center}
 .buy-packs{grid-template-columns:repeat(2,1fr)}
 @media(min-width:560px){.buy-packs{grid-template-columns:repeat(4,1fr)}}
+
+/* auth modal: centered, fixed size, no jitter */
+html{scrollbar-gutter:stable}
+.modal.auth-modal{display:flex;align-items:center;justify-content:center;padding:18px;overflow:hidden;background:#160b2ad9;backdrop-filter:none;-webkit-backdrop-filter:none}
+.sheet.auth-sheet{width:min(420px,100%);max-width:420px;min-height:292px;margin:0;flex:0 1 420px;transform:translateZ(0);backface-visibility:hidden;will-change:transform,opacity;animation:auth-sheet-in .18s ease-out both}
+@keyframes auth-sheet-in{from{opacity:0;transform:translate3d(0,8px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.auth-body{min-height:292px;padding:34px 28px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.auth-body h3{margin:0 0 10px}
+.auth-lead{margin:0;max-width:320px}
+.google-wrap{width:min(320px,100%);height:44px;min-height:44px;flex:0 0 44px;margin:20px auto 0;overflow:hidden}
+.google-wrap iframe{display:block;margin:0 auto}
+@media(max-width:560px){.modal.auth-modal{padding:16px}.sheet.auth-sheet,.auth-body{min-height:284px}.auth-body{padding:32px 22px 28px}}
+@media(prefers-reduced-motion:reduce){.sheet.auth-sheet{animation:none}}
 </style></head>
 <body>
 <header class="topbar">
@@ -544,7 +557,7 @@ function openPrompt(slug){
  $('modal').classList.remove('hidden');document.body.style.overflow='hidden';
 }
 function setLang(l){lang=l;$('tabZh').classList.toggle('on',l==='zh');$('tabEn').classList.toggle('on',l==='en');$('promptText').textContent=l==='zh'?curPrompt.promptZh:curPrompt.promptEn}
-function closeModal(){$('modal').classList.add('hidden');$('sheet').innerHTML='';document.body.style.overflow=''}
+function closeModal(){$('modal').classList.add('hidden');$('modal').classList.remove('auth-modal');$('sheet').classList.remove('auth-sheet');$('sheet').innerHTML='';document.body.style.overflow=''}
 async function copyText(text,msg){
  try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}
  toast(msg||'已复制');
@@ -559,8 +572,9 @@ function setMe(d){me=d;if(d.token){token=d.token;localStorage.setItem('g_token',
 async function refreshMe(){if(!token)return;try{setMe(await api('/api/me'))}catch(e){token='';localStorage.removeItem('g_token')}}
 const GOOGLE_CLIENT_ID='125724160853-8np2bd6j7edghtql6507m14oujmbc9jh.apps.googleusercontent.com';let googleInited=false;
 async function handleGoogleCredential(resp){try{if(!resp||!resp.credential)throw new Error(T('Google登录未完成','Google sign-in was not completed'));const d=await api('/api/google',{method:'POST',body:JSON.stringify({credential:resp.credential})});setMe(d);closeModal();toast(T('Google登录成功，当前积分 ','Signed in with Google. Credits: ')+d.credits)}catch(e){toast(e.message)}}
-function renderGoogleButton(mode){const el=$('googleBtn');if(!el)return;let tries=0;const draw=()=>{if(!$('googleBtn'))return;if(window.google&&google.accounts&&google.accounts.id){if(!googleInited){google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:handleGoogleCredential,auto_select:false});googleInited=true}$('googleBtn').innerHTML='';google.accounts.id.renderButton($('googleBtn'),{theme:'outline',size:'large',shape:'pill',width:Math.min(320,Math.max(240,($('sheet').clientWidth||360)-64)),text:mode==='register'?'signup_with':'continue_with',locale:lang==='en'?'en':'zh_CN'})}else if(++tries<=40){setTimeout(draw,150)}else{$('googleBtn').innerHTML='<span class="g-fallback">'+T('Google 登录暂时加载不了，请刷新页面重试','Google sign-in could not load. Please refresh and try again.')+'</span>'}};draw()}
+function renderGoogleButton(mode){const el=$('googleBtn');if(!el)return;let tries=0;const draw=()=>{if(!$('googleBtn'))return;if(window.google&&google.accounts&&google.accounts.id){if(!googleInited){google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:handleGoogleCredential,auto_select:false});googleInited=true}$('googleBtn').innerHTML='';google.accounts.id.renderButton($('googleBtn'),{theme:'outline',size:'large',shape:'pill',width:Math.min(320,Math.max(200,$('googleBtn').clientWidth||320)),text:mode==='register'?'signup_with':'continue_with',locale:lang==='en'?'en':'zh_CN'})}else if(++tries<=40){setTimeout(draw,150)}else{$('googleBtn').innerHTML='<span class="g-fallback">'+T('Google 登录暂时加载不了，请刷新页面重试','Google sign-in could not load. Please refresh and try again.')+'</span>'}};draw()}
 function authModal(mode){$('menuPop').classList.add('hidden');if(me&&mode==='login'){api('/api/logout',{method:'POST'}).finally(()=>{token='';me=null;localStorage.removeItem('g_token');location.reload()});return}
+ $('modal').classList.add('auth-modal');$('sheet').classList.add('auth-sheet');
  $('sheet').innerHTML=`<button class="close" onclick="closeModal()">✕</button><div class="body auth-body"><h3>${T('谷歌一键登录','Sign in with Google')}</h3>
  <p class="auth-lead">${T('谷歌一键登录送5积分，每天首次登录再送 2 积分。','Sign in with Google in one tap and get 5 free credits, plus 2 more on your first login each day.')}</p>
  <div class="google-wrap" id="googleBtn"><span class="g-fallback">${T('Google 登录加载中…','Loading Google sign-in…')}</span></div></div></div>`;
