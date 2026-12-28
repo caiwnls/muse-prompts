@@ -76,9 +76,9 @@ footer{text-align:center;color:#7a6d96;padding:0 18px 44px;line-height:1.8;font-
   <div class="logo">✦</div>
   <div class="brand"><span class="grad">提示词</span>画廊</div>
   <div class="spacer"></div>
-  <button class="credits" onclick="staticNote()">⚡ 54</button>
-  <button class="login" onclick="staticNote()">登录</button>
-  <button class="register" onclick="staticNote()">注册</button>
+  <button class="credits" id="creditsBtn" onclick="account()">⚡ 0</button>
+  <button class="login" id="loginBtn" onclick="authModal('login')">登录</button>
+  <button class="register" id="regBtn" onclick="authModal('register')">注册</button>
   <button class="menu" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">☰</button>
 </header>
 <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
@@ -108,7 +108,7 @@ footer{text-align:center;color:#7a6d96;padding:0 18px 44px;line-height:1.8;font-
     <div class="grid" id="grid"></div>
   </section>
 </main>
-<footer>提示词画廊 · 132 条精选提示词 · 9 个专题 · 120 个视频 + 12 张图片<br>浏览器版为静态展示：提示词可免费查看复制，登录/注册与在线生成请联系客服 QQ 2480778723 开通。</footer>
+<footer>提示词画廊 · 132 条精选提示词 · 9 个专题 · 120 个视频 + 12 张图片<br>登录注册送5积分，每天登录+2；卡密激活后在线生成图片/视频。客服 QQ 2480778723。</footer>
 <div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast"></div>
 <script>
@@ -157,7 +157,7 @@ function openPrompt(slug){
   <div class="prompt" id="promptText">${esc(p.promptZh)}</div>
   <div class="actions">
    <button class="btn" onclick="copyPrompt()">一键复制提示词</button>
-   <button class="btn ghost" onclick="staticNote()">在线生成</button>
+   <button class="btn ghost" onclick="generate()">在线生成（图片1积分/视频10积分）</button>
   </div></div>`;
  $('modal').classList.remove('hidden');document.body.style.overflow='hidden';
 }
@@ -169,7 +169,26 @@ async function copyText(text,msg){
 }
 function copyPrompt(){copyText(lang==='zh'?curPrompt.promptZh:curPrompt.promptEn,'提示词已复制')}
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3200)}
-function staticNote(){toast('浏览器版为静态展示，登录/注册与在线生成请联系客服 QQ 2480778723 开通卡密')}
+
+const API='https://prompt-gallery-api.caiwnls.workers.dev';
+let token=localStorage.getItem('g_token')||'',me=null;
+async function api(path,opt={}){const r=await fetch(API+path,{...opt,headers:{'content-type':'application/json',authorization:'Bearer '+token}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'请求失败');return d}
+function setMe(d){me=d;if(d.token){token=d.token;localStorage.setItem('g_token',token)}document.getElementById('creditsBtn').textContent='⚡ '+(d.credits??0);document.getElementById('loginBtn').textContent=d.email?'退出':'登录';document.getElementById('regBtn').style.display=d.email?'none':''}
+async function refreshMe(){if(!token)return;try{setMe(await api('/api/me'))}catch(e){token='';localStorage.removeItem('g_token')}}
+function authModal(mode){if(me&&mode==='login'){api('/api/logout',{method:'POST'}).finally(()=>{token='';me=null;localStorage.removeItem('g_token');location.reload()});return}
+ $('sheet').innerHTML=`<div class="body"><button class="close" onclick="closeModal()">✕</button><h3>${mode==='register'?'注册送5积分':'登录'}</h3><input class="search" id="email" placeholder="邮箱"><input class="search" id="pw" type="password" placeholder="密码至少6位"><div class="actions"><button class="btn" onclick="doAuth('${mode}')">${mode==='register'?'注册':'登录'}</button></div></div>`;$('modal').classList.remove('hidden')}
+async function doAuth(mode){try{const d=await api('/api/'+mode,{method:'POST',body:JSON.stringify({email:$('email').value,password:$('pw').value})});setMe(d);closeModal();toast('成功，当前积分 '+d.credits)}catch(e){toast(e.message)}}
+function account(){if(!me)return authModal('login');
+ $('sheet').innerHTML=`<div class="body"><button class="close" onclick="closeModal()">✕</button><h3>我的积分 ⚡ ${me.credits}</h3><p>${esc(me.email)}</p><input class="search" id="cardkey" placeholder="输入卡密激活"><div class="actions"><button class="btn" onclick="redeem()">激活卡密</button><button class="btn ghost" onclick="buyNote()">购买卡密 QQ</button></div><div id="genResult"></div></div>`;$('modal').classList.remove('hidden')}
+async function redeem(){try{const d=await api('/api/redeem',{method:'POST',body:JSON.stringify({key:$('cardkey').value})});me.credits=d.credits;setMe(me);toast('激活成功 +'+d.added+'积分');account()}catch(e){toast(e.message)}}
+async function generate(){if(!me)return authModal('login');const kind=curPrompt.kind;toast(kind==='video'?'视频生成中，请稍等…':'图片生成中…');
+ try{const d=await api('/api/generate',{method:'POST',body:JSON.stringify({kind,prompt:lang==='zh'?curPrompt.promptZh:curPrompt.promptEn})});me.credits=d.credits;setMe(me);
+  if(kind==='image'){showGen(`<img class="media" src="${d.url}"><div class="body"><h3>生成完成</h3><a class="btn" href="${d.url}" target="_blank">打开/下载图片</a></div>`)}
+  else{for(let i=0;i<60;i++){await new Promise(r=>setTimeout(r,5000));const s=await api('/api/task?id='+encodeURIComponent(d.taskId));if(s.status==='SUCCESS'){showGen(`<video class="media" src="${s.url}" controls playsinline></video><div class="body"><h3>生成完成</h3><a class="btn" href="${s.url}" target="_blank">打开/下载视频</a></div>`);return}if(s.status==='FAIL')throw new Error(s.error)}throw new Error('视频生成超时，请稍后重试')}
+ }catch(e){toast(e.message);refreshMe()}}
+function showGen(h){$('sheet').innerHTML=h;$('modal').classList.remove('hidden')}
+refreshMe();
+
 function buyNote(){copyText('2480778723','QQ号已复制，加客服购买卡密')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 const params=new URLSearchParams(location.search);
