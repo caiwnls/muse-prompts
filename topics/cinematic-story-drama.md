@@ -2,9 +2,9 @@
 
 # Cinematic Story & Drama
 
-[← Back to README](../README.en.md) &nbsp;·&nbsp; [简体中文](./cinematic-story-drama.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama)**
+[← Back to README](../README.en.md) &nbsp;·&nbsp; [简体中文](./cinematic-story-drama.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama)**
 
-<a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="260" /></a>
+<a href="https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="260" /></a>
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
@@ -17,10 +17,10 @@ Film-grade AI prompts focused on dramatic storytelling, expressive character act
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Retro #Close-Up</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Retro #Close-Up</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Style: cinematic realism, one continuous take, no cuts throughout, slow and steady camera movement. Soft diffused overcast light, fine drizzle, a thin veil of mist over the fields, fresh and warm color grading with a hint of 1990s southern-Chinese countryside nostalgia.
@@ -43,10 +43,10 @@ Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character cli
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="Windblown Hair by the Pine: Three Gazes" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes">Windblown Hair by the Pine: Three Gazes</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Portrait #Close-Up</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="Windblown Hair by the Pine: Three Gazes" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes">Windblown Hair by the Pine: Three Gazes</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Portrait #Close-Up</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Create a 10s live-action cinematic short, 4:3 landscape, 960x720, 30fps, 300 frames numbered from 0.
@@ -101,10 +101,10 @@ Avoid face drift, sudden pupil-size changes, mismatched eye direction, over-beau
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="Kamakura Seaside Tram Station Girl Glances Back" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back">Kamakura Seaside Tram Station Girl Glances Back</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Handheld #Coast</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="Kamakura Seaside Tram Station Girl Glances Back" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back">Kamakura Seaside Tram Station Girl Glances Back</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Handheld #Coast</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a 10-second live-action realistic youth-film street video, 16:9 horizontal, 1280×720, 24fps.
@@ -151,20 +151,20 @@ No face swap, identity drift, changing features, sudden eye-size change, abnorma
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 seconds, her downcast eyes remain exactly as in the first frame—dry cheeks, still lips, holding it together. At 3 seconds, she raises only her eyes to meet the camera as a single bright tear instantly spills over her lower eyelid and races down her cheek in the same motion. Eye contact releases the tear; it visibly rolls down as her eyes widen, catching the bright side light and reaching the side of her nose within half a second. She holds the camera's gaze with a quiet, composed, unreadable expression and one glistening tear track. No sobbing, frowning, lip movement, or new tears; her head barely moves. Maintain the bright warm light from frame left, black cap, freckles, fine blowing snow, and dark green background throughout. Fixed framing, no cuts, text, or speech.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="Blue Hour Snow Mountain Cinematic Portrait" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait">Blue Hour Snow Mountain Cinematic Portrait</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Winter Snow #Portrait</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="Blue Hour Snow Mountain Cinematic Portrait" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait">Blue Hour Snow Mountain Cinematic Portrait</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Winter Snow #Portrait</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>[Overall Style] Live-action cinematic feel, 35mm film grain, 16:9 widescreen, blue hour after sunset at a snow mountain ski resort. Deep cobalt blue sky with a lingering wisp of pinkish-purple afterglow on the horizon; cool blue tones, quiet, restrained, carrying faint melancholy and solitude.
@@ -192,10 +192,10 @@ beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fin
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Coast #Cinematic #Portrait</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Coast #Cinematic #Portrait</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a ~10-second live-action realistic youth short film, native 16:9 widescreen, 1280×720, 24fps. Sanya summer beach vacation atmosphere, Japanese youth cinema aesthetic, natural and authentic with slight handheld feel. Centered on sea breeze blowing long hair and subtle shifts in gaze; quiet, free, and slightly pensive mood. Use @Image1 as the first frame, strictly preserving facial features, long black hair, white spaghetti-strap dress, seashell necklace, coconut palm, and coastline composition. Start naturally from the downward-gazing pose in the reference image as wind blows her hair, then slowly look up into the camera. Authentic smartphone-shot look.
@@ -214,10 +214,10 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Coast #Sunset</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Coast #Sunset</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a 10-second realistic cinematic video, 4:3 aspect ratio, real-time speed, natural continuous long take.
@@ -228,10 +228,10 @@ The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-g
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Close-Up #Cinematic</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Portrait #Close-Up #Cinematic</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a 10.00-second live-action motion picture, horizontal 4:3 aspect ratio, 960 × 720 pixels, 30 frames per second, 300 frames total (frame numbering starts from 0). From frame 0, enter directly at the edge of tree shadows along a forest path. The camera is very close to a young adult East Asian woman, swaying gently with the breeze. At first her eyes are lowered; a large lock of jet-black long hair clings to her cheek and dress when the wind suddenly curls several strands across her eyes. She gazes at the lens through the strands; for a very brief moment, her eyes are fully revealed. Behind her, deep green tree shadows sway gently while her gaze stays calm. Daylight suddenly floods in, the shot widens, she turns toward the woods on the left side of the frame, and the wind sweeps her long hair back behind her head. Then a direct cut closer: with her chin lowered, she looks at the lens again. The wind sweeps away from her brow, her face gradually clears, she lifts her head, the frame pulls back slightly, and the shot dissolves before the movement finishes.

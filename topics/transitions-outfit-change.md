@@ -2,9 +2,9 @@
 
 # Transitions & Outfit Changes
 
-[← Back to README](../README.en.md) &nbsp;·&nbsp; [简体中文](./transitions-outfit-change.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change)**
+[← Back to README](../README.en.md) &nbsp;·&nbsp; [简体中文](./transitions-outfit-change.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change)**
 
-<a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="260" /></a>
+<a href="https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="260" /></a>
 
 Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
@@ -17,10 +17,10 @@ Creative AI prompts for seamless one-take transitions, instant outfit changes, a
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="Whip-Pan Transition Street Style Under the Overpass" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style">Whip-Pan Transition Street Style Under the Overpass</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Selfie Vlog #Fashion #Handheld</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="Whip-Pan Transition Street Style Under the Overpass" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style">Whip-Pan Transition Street Style Under the Overpass</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Selfie Vlog #Fashion #Handheld</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Character:
@@ -58,10 +58,10 @@ Negative prompt: face swap, outfit change, character changes after the transitio
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="Pajamas to Black Dress Hard-Cut Outfit Change" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change">Pajamas to Black Dress Hard-Cut Outfit Change</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Fashion #Creative Style</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="Pajamas to Black Dress Hard-Cut Outfit Change" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change">Pajamas to Black Dress Hard-Cut Outfit Change</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Portrait #Fashion #Creative Style</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>All left/right are from viewer's perspective. Real-time 1x speed, no slow motion. Use the provided first frame as frame 0; generate an approx. 5s 9:16 vertical outfit-change video. Fixed camera throughout, no digital zoom, no pan/tilt/dolly; phone vertical direct-output look; indoor warm light from upper left; slight high-ISO grain in shadows; no HDR sharpening.
@@ -81,10 +81,10 @@ Audio: no Chinese lyrics or narration, only strong electronic drum beat, with a 
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="Rooftop A Cappella: Snap to Sunrise" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise">Rooftop A Cappella: Snap to Sunrise</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Creative Style #Hand Gestures</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="Rooftop A Cappella: Snap to Sunrise" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise">Rooftop A Cappella: Snap to Sunrise</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Portrait #Creative Style #Hand Gestures</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Use the uploaded image as the video's first frame and character reference to create a realistic, natural, slice-of-life live-action music short video.
@@ -114,10 +114,10 @@ One continuous shot throughout. Keep facial features, hairstyle, outfit, and bui
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="Hair-Flip Outfit Change: Seaside Red Dress" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress">Hair-Flip Outfit Change: Seaside Red Dress</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Cinematic #Film #Coast</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="Hair-Flip Outfit Change: Seaside Red Dress" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress">Hair-Flip Outfit Change: Seaside Red Dress</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Cinematic #Film #Coast</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Vertical 9:16, 10 sec, one-take outfit-change short.
@@ -138,10 +138,10 @@ Overall: filtered look, slow-motion ending; same person before and after outfit 
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="Red-Lit Kitchen Makeover Transition" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition">Red-Lit Kitchen Makeover Transition</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#Portrait #Handheld #Fashion</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="Red-Lit Kitchen Makeover Transition" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition">Red-Lit Kitchen Makeover Transition</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#Portrait #Handheld #Fashion</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><strong>▶ Watch HD & Try →</strong></a></sub>
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Create a 10-second 9:16 vertical realistic phone-video makeover transition. Connect two scenes with one concealed hard cut at ~3.90s. No reference image needed.

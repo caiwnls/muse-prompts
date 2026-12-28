@@ -2,9 +2,9 @@
 
 # 电影感剧情短片
 
-[← 返回总目录](../README.md) &nbsp;·&nbsp; [English Version](./cinematic-story-drama.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama)**
+[← 返回总目录](../README.md) &nbsp;·&nbsp; [English Version](./cinematic-story-drama.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama)**
 
-<a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="260" /></a>
+<a href="https://caiwnls.github.io/muse-prompts/gallery.html#cinematic-story-drama"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="260" /></a>
 
 聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。
 
@@ -17,10 +17,10 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。
@@ -43,10 +43,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="松树旁风吹发丝与三次对视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes">松树旁风吹发丝与三次对视</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #人像 #情绪特写</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=windblown-hair-pine-three-gazes"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/windblown-hair-pine-three-gazes.jpg" alt="松树旁风吹发丝与三次对视" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes">松树旁风吹发丝与三次对视</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #人像 #情绪特写</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=windblown-hair-pine-three-gazes"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一支10秒的真人实拍风格电影短片，横屏4:3画幅，分辨率960×720，帧率30fps，总计300帧（从第0帧开始编号）。
@@ -114,10 +114,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="镰仓海边电车站少女回眸短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back">镰仓海边电车站少女回眸短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #生活实拍 #海边</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="镰仓海边电车站少女回眸短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back">镰仓海边电车站少女回眸短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #生活实拍 #海边</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=kamakura-seaside-tram-station-girl-glances-back"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段10秒的真人写实青春电影街拍短片，横屏16:9，1280×720，24fps。
@@ -422,20 +422,20 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>固定机位电影感16:9极近特写，连续10秒一镜到底。前3秒，她保持与首帧完全一致的低垂眼神，脸颊干燥，双唇静止，克制情绪。第3秒时，她仅抬眼直视镜头，与此同时一滴晶莹的泪水瞬间溢出下眼睑，顺着脸颊迅速滑落。眼神接触释放了泪水：随着双眼睁大，泪珠清晰地向下滚动，折射出明亮的侧光，半秒内滑落至鼻翼旁。她保持注视镜头，神情平静克制、难以捉摸，脸颊留下一道晶莹泪痕。无抽泣、无皱眉、无嘴唇动作、无新泪水，头部几乎不动。全程保持画面左侧明亮的暖光、黑色帽子、雀斑、细密飘雪及深绿背景。固定构图，无剪辑、无文字、无对白。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>【整体风格】 真人实拍的电影质感,35mm 胶片颗粒,16:9 宽银幕,雪山滑雪场日落后的蓝调时刻。深钴蓝的天空,地平线残留一缕粉紫色霞光,整体冷蓝色调,画面安静、克制,带着淡淡的怅惘与孤独。
@@ -463,10 +463,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=sanya-beach-white-dress-youth-film"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#海边 #电影感 #人像</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=sanya-beach-white-dress-youth-film"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段约10秒的真人写实青春电影短片，原生16:9横屏，1280×720，24fps。三亚海边夏日度假氛围，日系青春电影质感，真实自然，带轻微的手持摄影感。全片以海风吹动长发和人物眼神变化为核心，情绪安静、自由，带一点若有所思的感觉。以@图片1作为视频首帧，严格保持人物五官、黑色长发、白色吊带裙、贝壳项链、椰树及海岸线构图。从参考图中低头垂眼的状态自然开始，海风持续吹动发丝，随后缓缓抬眼直视镜头。保持真实手机拍摄质感。
@@ -485,10 +485,10 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #海边 #日落</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=southern-old-fishing-harbor-summer-stroll"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #海边 #日落</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=southern-old-fishing-harbor-summer-stroll"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段10秒的写实电影感视频，4:3画幅，正常速度，自然连贯的长镜头。
@@ -499,10 +499,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/forest-breeze-two-glances.jpg" alt="林间微风中的两次对视" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances">林间微风中的两次对视</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>4:3</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #情绪特写 #电影感</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=forest-breeze-two-glances"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/forest-breeze-two-glances.jpg" alt="林间微风中的两次对视" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances">林间微风中的两次对视</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>4:3</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #情绪特写 #电影感</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=forest-breeze-two-glances"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段长 10.00 秒的真人动态影像，横向 4∶3 画幅，960 × 720 像素，每秒 30 帧，共 300 帧（画面帧编号从 0 起算）。从第一帧直接进入森林小径的树影边。镜头离一位年轻成年东亚女性很近，跟着微风一起轻轻摇晃。她起初低着眼睛，一大束乌黑长发贴在脸颊和衣裙上，风突然把几绺头发卷到她眼前。她隔着发丝望向镜头，很短的时间里，眼睛完全露出来。身后浓绿的树影轻轻摇曳，她的目光却很安静。日光骤然漫进来，景别拉开，她转向画面左侧的林间，风将长发掀到脑后。随后直接切近，她低着下巴再次看向镜头。风从眉心卷走，脸渐渐露清，她抬起头，画面往下退开一点，在动作尚未结束时叠化。

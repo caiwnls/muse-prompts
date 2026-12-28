@@ -2,9 +2,9 @@
 
 # 转场与变装特效
 
-[← 返回总目录](../README.md) &nbsp;·&nbsp; [English Version](./transitions-outfit-change.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change)**
+[← 返回总目录](../README.md) &nbsp;·&nbsp; [English Version](./transitions-outfit-change.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change)**
 
-<a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="260" /></a>
+<a href="https://caiwnls.github.io/muse-prompts/gallery.html#transitions-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="260" /></a>
 
 精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。
 
@@ -17,10 +17,10 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="高架桥下甩镜转场街拍" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style">高架桥下甩镜转场街拍</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#自拍Vlog #时尚街拍 #生活实拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=overpass-whip-pan-transition-street-style"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="高架桥下甩镜转场街拍" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style">高架桥下甩镜转场街拍</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#自拍Vlog #时尚街拍 #生活实拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=overpass-whip-pan-transition-street-style"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>人物：
@@ -58,10 +58,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>所有左右均以观看者视角为准。实时 1 倍速，无慢放。以提供的首帧图作为开场第 0 帧，生成约 5 秒、9:16 竖屏变装视频。全程固定机位、禁数字变焦、禁推拉摇移，手机竖屏直出质感，室内暖光从左上方打下，暗部带轻微高感颗粒，禁 HDR 锐化。
@@ -81,10 +81,10 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>16:9</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>16:9</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>使用上传图片作为视频首帧和人物参考，生成一段真实自然、具有生活感的真人音乐短视频。
@@ -123,10 +123,10 @@ I make the sun rise
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#电影感 #胶片 #海边</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#电影感 #胶片 #海边</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=hair-flip-outfit-change-seaside-red-dress"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>竖屏 9:16，10 秒，一镜到底的变装短片。
@@ -147,10 +147,10 @@ I make the sun rise
       </details>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="厨房红光变装转场" width="100%" /></a><br/>
-      <strong><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition">厨房红光变装转场</a></strong><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">Muse Video</a> · <code>9:16</code> · <a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs">x.com</a></sub><br/><sub>#人像 #生活实拍 #时尚街拍</sub><br/>
-      <sub><a href="https://muse.ai/s/ti-shi-ci-hua-lang-kxv7no90q8exs/F-z5q3ZUDrJGegRr7l0koJKeCDucKmabRH9MpavAJNs?prompt=red-lit-kitchen-makeover-transition"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><img src="https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="厨房红光变装转场" width="100%" /></a><br/>
+      <strong><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition">厨房红光变装转场</a></strong><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html">Muse Video</a> · <code>9:16</code> · <a href="https://caiwnls.github.io/muse-prompts/gallery.html">x.com</a></sub><br/><sub>#人像 #生活实拍 #时尚街拍</sub><br/>
+      <sub><a href="https://caiwnls.github.io/muse-prompts/gallery.html?prompt=red-lit-kitchen-makeover-transition"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>创建一段10秒、9:16竖屏、真实手机拍摄质感的变装转场视频。用一次隐藏硬切在约3.90秒处连接两个场景。无需参考图。
