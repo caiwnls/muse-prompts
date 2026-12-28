@@ -34,6 +34,9 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
   </tr>
 </table>
 
+> **getimg.ai**：40+ 全球先进模型在线生成图片/视频，新用户首购 85 折 → https://refer.getimg.ai/c-l-jack （联盟链接）
+
+
 
 ## 🗂️ Topic Collections (9)
 
